@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-05T11:04:51.413821Z",
+  "generated_at": "2026-12-06T11:04:33.842170Z",
   "window_hours": 48,
   "sources": {
     "youtube": {
       "overlanding": [
         {
-          "creator": "Life Style Overland",
-          "handle": "@LifeStyleOverland",
-          "channel_id": "UCJSHfhZHP8-iChAVCrXWTyA",
+          "creator": "TrailRecon",
+          "handle": "@TrailRecon",
+          "channel_id": "UCEEgz9PD6iTRSB0VXNbWvRw",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "VentureToRoam",
+          "handle": "@VentureToRoam",
+          "channel_id": "UCfAtRPIM8OOVhyVXWHnvaIQ",
           "videos": [],
           "error": null
         },
@@ -26,17 +33,17 @@
           "error": null
         },
         {
+          "creator": "Life Style Overland",
+          "handle": "@LifeStyleOverland",
+          "channel_id": "UCJSHfhZHP8-iChAVCrXWTyA",
+          "videos": [],
+          "error": null
+        },
+        {
           "creator": "Casey 250",
           "handle": "@Casey250",
           "channel_id": "UCaE68iLdChFimyvhXy2XPWA",
-          "videos": [
-            {
-              "title": "I Found a Power Station That Changes EVERYTHING...",
-              "url": "https://www.youtube.com/watch?v=qefAPTrYkaw",
-              "published": "2026-12-03T23:00:37Z",
-              "description": "I think I've finally found a portable power station that changes EVERYTHING! After testing countless power stations from EcoFlow, Bluetti, Anker, and others, the COMVOLT 4200 has some features that genuinely surprised me.\n\n⚡ **Check out the COMVOLT 4200:** https://bit.ly/4fcfCgm\n\nWith a massive 4,200Wh battery, up to 120 amps of 12V DC output, built-in battery heating for cold-weather camping, and an included alternator charger, this might be the ultimate power station for truck camping, overlan"
-            }
-          ],
+          "videos": [],
           "error": null
         },
         {
@@ -44,34 +51,6 @@
           "handle": "@ThisStoryTillNow",
           "channel_id": "UC_QteyvNZKtK5qPWlPbrl-Q",
           "videos": [],
-          "error": null
-        },
-        {
-          "creator": "LetsGetLost",
-          "handle": "@LetsGetLost",
-          "channel_id": "UCwiFE-kz0FZR8JJv3DTlocQ",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "VentureToRoam",
-          "handle": "@VentureToRoam",
-          "channel_id": "UCfAtRPIM8OOVhyVXWHnvaIQ",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "TrailRecon",
-          "handle": "@TrailRecon",
-          "channel_id": "UCEEgz9PD6iTRSB0VXNbWvRw",
-          "videos": [
-            {
-              "title": "What Happens When You Put a 470 HP Jeep on a Dyno?",
-              "url": "https://www.youtube.com/watch?v=6V2BcQmv89U",
-              "published": "2026-12-04T01:37:20Z",
-              "description": "Jeep says the 392 makes 470 horsepower. We put Project Mulligan on the dyno at MagnaFlow to find out what actually reaches the wheels, then bolted on a Street Series exhaust and ran it again.\n\nRich from MagnaFlow walks me through how to set up a repeatable dyno pull, why a 470 hp Jeep shows about 363 at the tires, and what changes when you let a 6.4L breathe. We also get into mass air flow vs. speed density, and what a set of 37s will cost you on the dyno.\n\nThe exhaust is the MagnaFlow Street Se"
-            }
-          ],
           "error": null
         },
         {
@@ -95,9 +74,9 @@
           "error": null
         },
         {
-          "creator": "Craving.Outdoors",
-          "handle": "@Craving.Outdoors",
-          "channel_id": "UCzHx4YhJTwZ_HG_D-Q1lpSA",
+          "creator": "LetsGetLost",
+          "handle": "@LetsGetLost",
+          "channel_id": "UCwiFE-kz0FZR8JJv3DTlocQ",
           "videos": [],
           "error": null
         },
@@ -107,9 +86,36 @@
           "channel_id": "UCI5nuVPmxCt4VwSprm-gpAg",
           "videos": [],
           "error": null
+        },
+        {
+          "creator": "Craving.Outdoors",
+          "handle": "@Craving.Outdoors",
+          "channel_id": "UCzHx4YhJTwZ_HG_D-Q1lpSA",
+          "videos": [],
+          "error": null
         }
       ],
       "power_platform": [
+        {
+          "creator": "DamoBird365",
+          "handle": "@DamoBird365",
+          "channel_id": "UC-NCKrEw6CM8fidaIk-yrUQ",
+          "videos": [
+            {
+              "title": "Copilot Studio Agent vs Agent Builder: Only One Can Actually Do the Work",
+              "url": "https://www.youtube.com/watch?v=ADzE6-FU4mw",
+              "published": "2026-12-05T13:00:10Z",
+              "description": "Episode 5 of 6 in a free Power Platform course: https://www.youtube.com/playlist?list=PLXr-imKBfm5U\n\nCopilot Studio agent vs Agent Builder: the agent from episode 4 answers from your files but can't change a thing, so this time you build a Copilot Studio agent that reads two systems, finds a problem and fixes it after you say yes.\n\nAt Glen Damo, a small Scottish whisky distillery, Scotch has to spend at least three years in oak. The bottling requests live in a SharePoint list and the casks live "
+            },
+            {
+              "title": "HubSpot CRM Tutorial for Beginners: Set Up Your Sales Pipeline Step by Step",
+              "url": "https://www.youtube.com/watch?v=s6Ss1GV9J78",
+              "published": "2026-12-05T11:11:04Z",
+              "description": "Set up HubSpot CRM from an empty account, step by step, with the free plan: contacts, companies and a sales pipeline with real deals moving through it.\n\nYou'll see how to set your account defaults, import contacts and companies from a spreadsheet (and fix the import error that caught me out), add a customer by hand, rename and trim your pipeline stages, add deals, log calls, notes and follow-up tasks, save a view you can check every morning, and find your sales dashboard.\n\nEverything is recorded"
+            }
+          ],
+          "error": null
+        },
         {
           "creator": "Matthew Devaney",
           "handle": "@MatthewDevaney",
@@ -118,9 +124,9 @@
           "error": null
         },
         {
-          "creator": "Shane Young",
-          "handle": "@ShanesCows",
-          "channel_id": "UC7_OGRP8BYvtGB8eZdPG6Ng",
+          "creator": "April Dunnam",
+          "handle": "@AprilDunnam",
+          "channel_id": "UCz_x76EBX5UXsV27drGNh6w",
           "videos": [],
           "error": null
         },
@@ -139,58 +145,24 @@
           "error": null
         },
         {
-          "creator": "April Dunnam",
-          "handle": "@AprilDunnam",
-          "channel_id": "UCz_x76EBX5UXsV27drGNh6w",
+          "creator": "Shane Young",
+          "handle": "@ShanesCows",
+          "channel_id": "UC7_OGRP8BYvtGB8eZdPG6Ng",
           "videos": [],
-          "error": null
-        },
-        {
-          "creator": "DamoBird365",
-          "handle": "@DamoBird365",
-          "channel_id": "UC-NCKrEw6CM8fidaIk-yrUQ",
-          "videos": [
-            {
-              "title": "Canvas vs Model-Driven Power Apps: We Built Both. Here's When to Use Each",
-              "url": "https://www.youtube.com/watch?v=nuncPQ8Hsco",
-              "published": "2026-12-03T13:00:10Z",
-              "description": "Episode 4 of 6 in a free Power Platform course: https://www.youtube.com/playlist?list=PLXr-imKBfm5U\n\nCanvas vs model-driven Power Apps: in the last episode we built a canvas app, so this time you build your first model-driven app from the Dataverse tables you already have, and see when to pick each one.\n\nAt Glen Damo, a small Scottish whisky distillery, Morag keeps her cask register in four Dataverse tables. In Power Apps she picks View and form, ticks the tables, and gets a working app with all"
-            },
-            {
-              "title": "Copilot Studio Agent vs Agent Builder: Only One Can Actually Do the Work",
-              "url": "https://www.youtube.com/watch?v=ADzE6-FU4mw",
-              "published": "2026-12-03T12:41:08Z",
-              "description": "Episode 5 of 6 in a free Power Platform course: https://www.youtube.com/playlist?list=PLXr-imKBfm5U\n\nCopilot Studio agent vs Agent Builder: the agent from episode 4 answers from your files but can't change a thing, so this time you build a Copilot Studio agent that reads two systems, finds a problem and fixes it after you say yes.\n\nAt Glen Damo, a small Scottish whisky distillery, Scotch has to spend at least three years in oak. The bottling requests live in a SharePoint list and the casks live "
-            }
-          ],
           "error": null
         },
         {
           "creator": "Sean Astrakhan",
           "handle": "@Untethered365",
           "channel_id": "UCEYgG-Fw0ghmP1Vnw_M3oGQ",
-          "videos": [
-            {
-              "title": "Make Them Hire You ASAP: Power Platform Architect Interview",
-              "url": "https://www.youtube.com/watch?v=mvebWQujUMg",
-              "published": "2026-12-04T04:31:22Z",
-              "description": "Answer Power Platform interview questions like an architect, not a developer, and get paid like one.\n\nJoin our team / Open Power Platform Architect Positions\nhttps://www.untethered365.com/join-our-team?utm_source=youtube&amp;utm_medium=social&amp;utm_campaign=join_our_team&amp;utm_content=solutions_architect_interview\n\nFree & Live AI for Architects Crash Course\nhttps://www.untethered365.com/freetraining?utm_source=youtube&amp;utm_medium=social&amp;utm_campaign=free_training&amp;utm_content=solut"
-            }
-          ],
+          "videos": [],
           "error": null
         },
         {
           "creator": "Daniel Anderson",
           "handle": "@DanielAndersonAU",
           "channel_id": "UCsYYpxfrYrZaKwFPGM7shtQ",
-          "videos": [
-            {
-              "title": "Your Microsoft Teams Files Can Tag Themselves (SharePoint Metadata)",
-              "url": "https://www.youtube.com/watch?v=MxFTjWMxI8Y",
-              "published": "2026-12-03T23:08:34Z",
-              "description": "Every team in Microsoft Teams has a SharePoint site behind it, and every standard channel is a folder in its document library. That means you can get real metadata on your Teams files without asking anyone to fill in a column.\n\nIn this video I set default column values on the folders behind each channel, so a file dragged into Teams lands with the client and document type already set. Then I put that metadata to work.\n\nYou'll see:\n- How Teams channels map to folders in SharePoint\n- Creating the "
-            }
-          ],
+          "videos": [],
           "error": null
         },
         {
@@ -208,31 +180,17 @@
           "error": null
         },
         {
-          "creator": "Steve Corey",
-          "handle": "@stevecorey365",
-          "channel_id": "UCOZthH-jESHnUuH2HDyYONg",
-          "videos": [
-            {
-              "title": "Inside Copilot Studio Agent Accounts w/Thomas Abel from Microsoft",
-              "url": "https://www.youtube.com/watch?v=6pFU6uujGgs",
-              "published": "2026-12-03T18:33:41Z",
-              "description": "Steve Corey talks with Thomas Abel from Microsoft about Agent Accounts in Copilot Studio. They explain how Agent Accounts can give an agent a persistent identity, support email and memory, and make the agent available to multiple people across shared business processes. The episode also covers Agent 365 Business Analytics, frontier tuning, and the importance of choosing agent capabilities according to the business need.\n\nTopics Covered\n\n• Agent 365 Business Analytics and manager-level views\n• Fr"
-            }
-          ],
-          "error": null
-        },
-        {
           "creator": "Power Squared",
           "handle": "@PowerSquared",
           "channel_id": "UCoDxmKfgtkGeXezviLXUGIw",
-          "videos": [
-            {
-              "title": "Copilot Studio Fixed Our Broken App. Are We Impressed Yet?",
-              "url": "https://www.youtube.com/watch?v=tMNbX1J39Bs",
-              "published": "2026-12-03T12:00:04Z",
-              "description": "Fixing an app in Copilot Studio means checking Copilot credits, file uploads and SharePoint, so Josh and I went back to our IT helpdesk app to see how far we could get.\n\nWe left Part 2 with attachments that wouldn't save. Before touching them, we hit something simpler: we couldn't find a button to start a new conversation, and loading the app again to get a nearly fresh one used 23 credits. Josh found a handy answer to the cost question. Type /cost in the chat and it shows the credits used so fa"
-            }
-          ],
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Steve Corey",
+          "handle": "@stevecorey365",
+          "channel_id": "UCOZthH-jESHnUuH2HDyYONg",
+          "videos": [],
           "error": null
         },
         {
@@ -245,38 +203,17 @@
       ],
       "fabric_powerbi": [
         {
-          "creator": "RADACAD",
-          "handle": "@RADACAD",
-          "channel_id": "UCsOfIwAXj1fT6LDqEDEAb4g",
-          "videos": [
-            {
-              "title": "AI Agents Explained by Dona Sarkar: Start, Govern and Scale Agents | Fabric Insider Ep. 31",
-              "url": "https://www.youtube.com/watch?v=PDiPUwaQi-w",
-              "published": "2026-12-04T01:10:54Z",
-              "description": "🎙️ Fabric Insider Episode 31 is with Dona Sarkar, who runs the Enterprise AI Advocacy team at Microsoft and has been at Microsoft for almost 22 years. I recorded this conversation at Microsoft Ignite 2026. We talk about what AI agents really are, how to start building your first agent, how to deal with the fear of missing out, why agent governance matters, what happens to developer and data professional jobs in the age of AI, and Dona's favorite announcement from Ignite. We also talk about how s"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "How to Power BI",
-          "handle": "@HowtoPowerBI",
-          "channel_id": "UCcfngi7_ASuo5jdWX0bNauQ",
-          "videos": [
-            {
-              "title": "Find Your Expensive Fabric Item | Microsoft Fabric Capacity Metrics",
-              "url": "https://www.youtube.com/shorts/pIXdhXcKR-4",
-              "published": "2026-12-03T17:51:25Z",
-              "description": "The most fundamental way to monitor your Fabric capacity consumption. \n\n👉 Need help with Fabric, AI or Power BI development? \nSee more:\nFabric: https://datatraining.io/fabric-consulting\nAI: https://datatraining.io/ai-consulting\nPower BI: https://datatraining.io/powerbi-consulting\n\n👉 Join my Power BI Design Transformation Program to learn how my team builds reports: https://datatraining.io/powerbidesigntransformation\n\n--------------------------------\n📊 TRAININGS 📊 \n-------------------------------"
-            }
-          ],
-          "error": null
-        },
-        {
           "creator": "Guy in a Cube",
           "handle": "@GuyInACube",
           "channel_id": "UCFp1vaKzpfvoGai0vE5VJ0w",
-          "videos": [],
+          "videos": [
+            {
+              "title": "Direct Lake calculated columns are powerful, but they're not free. #PowerBI #microsoftfabric",
+              "url": "https://www.youtube.com/shorts/xQm-eRR9zWY",
+              "published": "2026-12-05T15:00:24Z",
+              "description": "📢 Join a community of data professionals: https://guyinacube.com/memberships\n\nLET'S CONNECT!\n- Official website: https://guyinacube.com\n- LinkedIn: https://www.linkedin.com/company/guyinacube\n- X: http://twitter.com/guyinacube\n- Facebook: http://www.facebook.com/guyinacube\n- Bluesky: https://bsky.app/profile/guyinacube.bsky.social\n\n#GuyInACube #PowerBI #MicrosoftFabric"
+            }
+          ],
           "error": null
         },
         {
@@ -287,10 +224,65 @@
           "error": null
         },
         {
+          "creator": "How to Power BI",
+          "handle": "@HowtoPowerBI",
+          "channel_id": "UCcfngi7_ASuo5jdWX0bNauQ",
+          "videos": [],
+          "error": null
+        },
+        {
           "creator": "Power BI Tips",
           "handle": "@PowerBITips",
           "channel_id": "UCPwPrIpZwlfIKcoUpRwl9OQ",
           "videos": [
+            {
+              "title": "583 - If you don't get on board with AI, you're gone",
+              "url": "https://www.youtube.com/shorts/5PcJ4mvu7Ro",
+              "published": "2026-12-06T03:11:36Z",
+              "description": "583 - PowerBI.tips opened reports to everyone. Agents are about to do that for apps, and one kind of leader won't wait for the team to catch up.\n\nhttps://buff.ly/Q7Ivcx2\n\n#aiadoption #leadership #powerbi #apps"
+            },
+            {
+              "title": "583 - The barrier from idea to product got very small",
+              "url": "https://www.youtube.com/shorts/gWBcOQS887k",
+              "published": "2026-12-06T01:27:26Z",
+              "description": "583 - A lot of leaders already have a coding subscription open. The people who can describe the workflow clearly are sitting in a sweet spot.\n\nhttps://buff.ly/Q7Ivcx2\n\n#aiagents #appbuilding #leadership #product"
+            },
+            {
+              "title": "583 - Leadership can now build a full working app",
+              "url": "https://www.youtube.com/shorts/GAtMnkZX0jc",
+              "published": "2026-12-05T23:47:39Z",
+              "description": "583 - Leadership can now build the full working app and hand it over with one line: do that. So what does the BI handoff even look like after that?\n\nhttps://buff.ly/Q7Ivcx2\n\n#leadership #businessintelligence #powerbi #ai"
+            },
+            {
+              "title": "582 - Agents now write the software and the tests",
+              "url": "https://www.youtube.com/shorts/7LnP1kS-90Y",
+              "published": "2026-12-05T21:19:30Z",
+              "description": "582 - Agents are building full software now, tests included. A few companies already have people across the company shipping tools for themselves. We're early, and the open problem is how you teach those agents your patterns without losing control.\n\n#aiagents #software #governance #testing"
+            },
+            {
+              "title": "582 - Everyone in the company will start writing code",
+              "url": "https://www.youtube.com/shorts/eU_Suab8x_Q",
+              "published": "2026-12-05T18:13:41Z",
+              "description": "582 - The people who can name the problem and carry a software idea all the way to done just got a lot more power. It reaches past IT. Picture a director opening a laptop and writing the code themselves.\n\n#aicoding #software #leadership #aiagents"
+            },
+            {
+              "title": "582 - BI teams are the most ready for AI",
+              "url": "https://www.youtube.com/shorts/ng56QNsLuz8",
+              "published": "2026-12-05T16:37:31Z",
+              "description": "582 - Years in BI were practice for this. You sat between the data and the business while people built shadow reports around you. The overlap with an AI rollout is wider than most teams expect.\n\n#businessintelligence #shadowbi #aiadoption #data"
+            },
+            {
+              "title": "582 - AI is how we start building apps for everyone",
+              "url": "https://www.youtube.com/shorts/0u53BTMNsnU",
+              "published": "2026-12-05T15:41:37Z",
+              "description": "582 - Satya Nadella is talking about the software factory. Your daily process becomes an app you run to do the job faster. We still don't know how many of those apps a business is missing.\n\n#softwarefactory #apps #ai #powerbi"
+            },
+            {
+              "title": "582 - Will you punish a twenty dollar Claude account",
+              "url": "https://www.youtube.com/shorts/utcMivgNZ5U",
+              "published": "2026-12-05T13:23:33Z",
+              "description": "582 - Write someone up over a twenty dollar Claude account? That's a rough plan once you catch them using it. A blocked website still leaves their phone wide open.\n\n#claude #shadowai #security #policy"
+            },
             {
               "title": "582 - He left and we had to rebuild his report",
               "url": "https://www.youtube.com/shorts/PVP8X2PSWws",
@@ -332,56 +324,15 @@
               "url": "https://www.youtube.com/shorts/OWG397kQvl0",
               "published": "2026-12-04T15:41:31Z",
               "description": "582 - Every time the software breaks, you tell the AI what failed and it fixes it faster than you can. Maintenance stops being the objection. The open question is where the company will actually let AI work.\n\n#aiagents #software #maintenance #leadership"
-            },
-            {
-              "title": "582 - A temporary Claude license is hard to unwind",
-              "url": "https://www.youtube.com/shorts/K2yOYNrSJ1w",
-              "published": "2026-12-04T13:23:36Z",
-              "description": "582 - The easy move is a temporary Claude subscription so the team can work today. Then the company stands up its own agent. If that agent is weaker, who actually switches back?\n\n#claude #aiagents #aigovernance #enterprise"
-            },
-            {
-              "title": "581 - Every new Fabric UI ships with an agent skill",
-              "url": "https://www.youtube.com/shorts/CVqDAUnBj0E",
-              "published": "2026-12-04T12:59:50Z",
-              "description": "581 - Database Hub opens with a big green square for agent skills. Right now those skills are as thin as the hub itself. Every new Fabric UI is showing up with an agent packed in.\n\n#fabric #databasehub #aiagents #microsoft"
-            },
-            {
-              "title": "582 - Saying no to AI still has a cost",
-              "url": "https://www.youtube.com/shorts/kIlnsYTyZPQ",
-              "published": "2026-12-04T03:11:31Z",
-              "description": "582 - Company data on a personal AI account sits on someone else's servers, and those platforms have already been hacked. Then there's the quiet cost of saying no. Friends at other companies are using the tools and your people can tell.\n\n#shadowai #security #aipolicy #workplace"
-            },
-            {
-              "title": "Building PBI reports with Agents - Ep.586 - Power BI tips",
-              "url": "https://www.youtube.com/watch?v=v74vT2qb2mw",
-              "published": "2026-12-04T02:21:43Z",
-              "description": "Follow Us\nMike: https://www.linkedin.com/in/michaelcarlo/\nTommy: https://www.linkedin.com/in/tommypuglia/"
-            },
-            {
-              "title": "582 - Let AI handle the DAX so you tell the story",
-              "url": "https://www.youtube.com/shorts/t1TI8HS6MYU",
-              "published": "2026-12-04T01:27:28Z",
-              "description": "582 - Building the dashboard used to mean hours of DAX and dragging visuals around. A leader tries Claude once and likes the speed. That one win is usually when they ask how to get it to everyone else.\n\n#dax #claude #powerbi #dashboards"
-            },
-            {
-              "title": "582 - If you have E5, you already have Power BI",
-              "url": "https://www.youtube.com/shorts/P3rJZln4fWk",
-              "published": "2026-12-03T23:47:26Z",
-              "description": "582 - The aha moment always started with one question: do you already have an E5? That license means every user quietly has Power BI Pro. Larger companies were sitting on a full reporting tool and had no idea.\n\n#powerbi #e5 #microsoft #licensing"
-            },
-            {
-              "title": "582 - Most people will not wait for AI approval",
-              "url": "https://www.youtube.com/shorts/jQ9-nKmr3Do",
-              "published": "2026-12-03T21:19:30Z",
-              "description": "582 - A lot of companies still say the data can't go public, so Foundry and a homegrown agent are on hold. They're still vetting. When the answer is wait, do people really go back to doing the work by hand?\n\n#foundry #shadowai #aigovernance #enterprise"
-            },
-            {
-              "title": "582 - Two weeks with BI or a Claude dashboard",
-              "url": "https://www.youtube.com/shorts/2B2JIchtl80",
-              "published": "2026-12-03T18:13:25Z",
-              "description": "582 - A report from the BI team still starts with a discovery call and about two weeks of building. There's a Claude dashboard sitting right there. Guess which path people take when they just need the numbers.\n\n#powerbi #claude #reporting #businessintelligence"
             }
           ],
+          "error": null
+        },
+        {
+          "creator": "RADACAD",
+          "handle": "@RADACAD",
+          "channel_id": "UCsOfIwAXj1fT6LDqEDEAb4g",
+          "videos": [],
           "error": null
         }
       ],
@@ -392,22 +343,16 @@
           "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
           "videos": [
             {
+              "title": "How to hack the world (theoretically) #cybersecurity #math #computerscience",
+              "url": "https://www.youtube.com/shorts/J2__mDyrqs8",
+              "published": "2026-12-05T15:00:37Z",
+              "description": "My Links 🔗 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones\n\nThe P versus NP problem is the final boss of math that keeps the internet secure.\n\nMost modern encryption relies on the assumption that verifying an answer is much easier than finding one, but we are still searching for a definitive proof. This breakdown explores the computational complexity behind your d"
+            },
+            {
               "title": "If You're Scared AI Will End Humanity, Watch This",
               "url": "https://www.youtube.com/watch?v=D5Ozt3W4CI0",
               "published": "2026-12-04T15:00:37Z",
               "description": "The future of AI and humanity: I expect AI to get much more powerful, and I still think human extinction is vanishingly unlikely. Being smart isn't the same as being in control, and what AI can do depends on the systems we build around it.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/future-of-ai-and-humanity?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=future-of-ai-and-humanity-launch&amp;utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI yo"
-            },
-            {
-              "title": "Did AI just break encryption? ⚠️  What the NSA warning means for you. #ai #quantum #cybersecurity",
-              "url": "https://www.youtube.com/shorts/05sM59UnZa0",
-              "published": "2026-12-04T03:18:40Z",
-              "description": "The NSA told organizations to move to post-quantum encryption right away, after AI companies privately reported discoveries that affect some of the encryption we use today. Nobody has said publicly what they found.\n\nI break down the two locks most of the web runs on. RSA is a multiplication puzzle. The key is two prime numbers multiplied together, and it holds because working backward to those two primes is very hard. Elliptic curves are a jumping puzzle. You hop along a curve and keep the numbe"
-            },
-            {
-              "title": "Why we need to rebuild the internet #tech #quantum #innovation",
-              "url": "https://www.youtube.com/shorts/ya5GKwNIWqQ",
-              "published": "2026-12-03T16:54:54Z",
-              "description": "Post-quantum encryption is becoming a necessity as current internet standards face new vulnerabilities. Learn how this shift secures your digital life.\n\nMost of the data we rely on daily, from bank transactions to private emails, is protected by math problems that computers are quickly becoming strong enough to solve. The NSA has issued a clear warning that we must move toward post-quantum encryption to stay ahead of these emerging threats. This video explains why the transition is happening now"
             }
           ],
           "error": null
@@ -422,44 +367,6 @@
               "url": "https://www.youtube.com/watch?v=qxXKQhnBJyk",
               "published": "2026-12-04T18:23:11Z",
               "description": "Check out the Hubspot Smart CRM! https://clickhubspot.com/e59f8f\n\nFollow my Instagram! http://instagram.com/alexfinnai\nGet instant access to the Grok Bot bootcamp: https://www.skool.com/vibe-coding-academy\nMASSIVE database of AI agent use cases: https://agentusecases.ai/\nSign up for my free newsletter: https://www.shipitweekly.com/\nFollow my X: https://x.com/AlexFinn\nHenry Intelligent Machines (my new startup): https://meethenry.ai\nMy $300k/yr AI app: https://www.creatorbuddy.io/\n\nTimestamps:\n0:"
-            },
-            {
-              "title": "Hermes Agent just had a MASSIVE update",
-              "url": "https://www.youtube.com/watch?v=OtcBaPBcCJA",
-              "published": "2026-12-03T21:17:45Z",
-              "description": "This new Hermes Agent update is awesome\n\nJoin the Vibe Coding Academy: https://www.skool.com/vibe-coding-academy\nFollow my Instagram! http://instagram.com/alexfinnai\nMASSIVE database of AI agent use cases: https://agentusecases.ai/\nSign up for my free newsletter: https://www.shipitweekly.com/\nFollow my X: https://x.com/AlexFinn\nHenry Intelligent Machines (my new startup): https://meethenry.ai\nMy $300k/yr AI app: https://www.creatorbuddy.io/"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "Nate Herk",
-          "handle": "@NateHerk",
-          "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-          "videos": [
-            {
-              "title": "Scared to Let AI Make Decisions? Watch This.",
-              "url": "https://www.youtube.com/shorts/IexHFMKgfKE",
-              "published": "2026-12-04T20:26:15Z",
-              "description": "Scared to let AI make decisions? 'Progressive Trust' is the answer.\n\nTools like Fusion Claw from @Oracle have it built-in with 3 modes:\n\nAI Assist, where you're in full control.\n\nDeep Research, where the AI does more while you guide it.\n\nFull Auto, where the AI runs on its own.\n\nYou pick the mode and go Full Auto only for processes where the AI has earned the trust.\n\nThe whole point is the right mix of governance and automation.\n\nTo have scale and control, all at once."
-            },
-            {
-              "title": "39 Essential Claude Code Tricks in Just 17 Minutes",
-              "url": "https://www.youtube.com/watch?v=hdFfDdPXRVk",
-              "published": "2026-12-04T13:00:47Z",
-              "description": "500 Free Clay Leads: http://clay.link/l00nE7F\nFREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=39-claude-code-tricks&amp;sl=yt_39-claude-code-tricks\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=39-claude-code-tricks&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools💻\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www."
-            },
-            {
-              "title": "AI Just Changed the Rules of the Internet.",
-              "url": "https://www.youtube.com/watch?v=csuqL67z0iE",
-              "published": "2026-12-03T14:04:42Z",
-              "description": "Official statement: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\nFREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=post-quantum-crypto&amp;sl=yt_post-quantum-crypto\nHow I built an AI agency from 0 to over the million per year: https://www.skool.com/ai-automation-society-plus/about?el=post-quantum-crypto&amp;hcategory=youtube-videos&amp;utm_campaign=pl"
-            },
-            {
-              "title": "Unfortunately, Never HItting Your Claude Limit is Too Easy",
-              "url": "https://www.youtube.com/shorts/sljH_6ptzrI",
-              "published": "2026-12-03T12:00:38Z",
-              "description": ""
             }
           ],
           "error": null
@@ -479,6 +386,20 @@
           "error": null
         },
         {
+          "creator": "Chase AI",
+          "handle": "@ChaseAI",
+          "channel_id": "UCoy6cTJ7Tg0dqS-DI-_REsA",
+          "videos": [
+            {
+              "title": "The Secret Workflow That Makes Claude a 3D Genius",
+              "url": "https://www.youtube.com/watch?v=H5YzNSF2j0U",
+              "published": "2026-12-04T18:27:38Z",
+              "description": "🔥 70% OFF Higgsfield: https://higgsfield.ai/ab/rlxmts\n⚡Master Claude Code: https://chaseai.io/plus\n🔥FREE community: https://chaseai.io/community\n💻Get 1:1 help: https://chaseai.io\n\nClaude built a 252-part jet engine in Blender, rendered a 22-second test-fire film on rented GPUs, and put the same engine live in a Three.js web page.\nI didn't model a single part by hand.\n\nIn this video I break down the exact six-step workflow that turns Claude into a 3D genius: a gallery of concepts, flat views turn"
+            }
+          ],
+          "error": null
+        },
+        {
           "creator": "AI Daily Brief",
           "handle": "@AIDailyBrief",
           "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
@@ -488,18 +409,32 @@
               "url": "https://www.youtube.com/watch?v=hYZuc-i-7Js",
               "published": "2026-12-05T00:34:50Z",
               "description": "The AI Daily Brief helps you understand the most important news and discussions in AI. \nSubscribe to the podcast version of The AI Daily Brief wherever you listen: https://pod.link/1680633614\nGet it ad free at http://patreon.com/aidailybrief\nLearn more about the show https://aidailybrief.ai/"
+            }
+          ],
+          "error": null
+        },
+        {
+          "creator": "Nate Herk",
+          "handle": "@NateHerk",
+          "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+          "videos": [
+            {
+              "title": "SpaceX Engineer Explains: The New Rules of Building With AI",
+              "url": "https://www.youtube.com/watch?v=M7DZS0WnrGA",
+              "published": "2026-12-05T14:10:40Z",
+              "description": "FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=ai-verification-rules&amp;sl=yt_ai-verification-rules\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=ai-verification-rules&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=ai-verification-rules&amp;hcategory=youtube-video"
             },
             {
-              "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
-              "url": "https://www.youtube.com/watch?v=n9X9Lbudu9M",
-              "published": "2026-12-03T21:06:15Z",
-              "description": "The AI Daily Brief helps you understand the most important news and discussions in AI. \nSubscribe to the podcast version of The AI Daily Brief wherever you listen: https://pod.link/1680633614\nGet it ad free at http://patreon.com/aidailybrief\nLearn more about the show https://aidailybrief.ai/"
+              "title": "Scared to Let AI Make Decisions? Watch This.",
+              "url": "https://www.youtube.com/shorts/IexHFMKgfKE",
+              "published": "2026-12-04T20:26:15Z",
+              "description": "Scared to let AI make decisions? 'Progressive Trust' is the answer.\n\nTools like Fusion Claw from @Oracle have it built-in with 3 modes:\n\nAI Assist, where you're in full control.\n\nDeep Research, where the AI does more while you guide it.\n\nFull Auto, where the AI runs on its own.\n\nYou pick the mode and go Full Auto only for processes where the AI has earned the trust.\n\nThe whole point is the right mix of governance and automation.\n\nTo have scale and control, all at once."
             },
             {
-              "title": "How People Are Using AI to Build Personal Software",
-              "url": "https://www.youtube.com/watch?v=Ibq4998Mujs",
-              "published": "2026-12-03T13:30:11Z",
-              "description": "People are using AI to build software that fits the way they work, from a CRM that updates itself from emails and meetings to a studio built around a single podcast. Drawing on 14 real-world examples, NLW explains how to spot a recurring task worth building a tool around and what it takes to keep that tool working when your coworkers start relying on it.\n\nThe AI Daily Brief helps you understand the most important news and discussions in AI. \nSubscribe to the podcast version of The AI Daily Brief"
+              "title": "39 Essential Claude Code Tricks in Just 17 Minutes",
+              "url": "https://www.youtube.com/watch?v=hdFfDdPXRVk",
+              "published": "2026-12-04T13:00:47Z",
+              "description": "500 Free Clay Leads: http://clay.link/l00nE7F\nFREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=39-claude-code-tricks&amp;sl=yt_39-claude-code-tricks\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=39-claude-code-tricks&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools💻\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www."
             }
           ],
           "error": null
@@ -510,44 +445,10 @@
           "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
           "videos": [
             {
-              "title": "Anthropic Just Rewrote the Claude Rulebook",
-              "url": "https://www.youtube.com/watch?v=BO23yu3MjWs",
-              "published": "2026-12-03T23:16:20Z",
-              "description": "This video is sponsored by Swamp Club (try it free): https://fandf.co/4idOAHu\n🚀 My community: https://skool.com/scrapes\n👀 SEO & AI search execution layer for agents: https://dub.sh/rankspot-yt\nDon’t miss the next build - https://www.youtube.com/@simonscrapes?sub_confirmation=1\n\nAnthropic just rewrote the rules for working with Claude. Lydia Hallie from the Claude Code team shows how the same prompt can give you three different results that all look fine. In this video I go through the 6 rules sh"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "John Savill's Technical Training",
-          "handle": "@NTFAQGuy",
-          "channel_id": "UCpIn7ox7j7bH_OFj7tYouOQ",
-          "videos": [
-            {
-              "title": "Azure Weekly Update - 4th December 2026",
-              "url": "https://www.youtube.com/watch?v=H48lWXcFkHg",
-              "published": "2026-12-04T09:03:55Z",
-              "description": "Quick update from Mexico City!\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n0:00 - Introduction\n0:22 - New videos\n1:11 - Azure Virtual network routing appliance shared capacity \n2:10 - Azure File Sync new regions\n2:58 - Azure Storage IPv6 support\n3:55 - Database for MySQL major upgrade validation 8.0 to 8.4\n4:27 - SQL Hyperscale 4 geo-replica support\n5:07 - PostgreSQL PITR immutability\n5:51 - Azure Moni"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "Chase AI",
-          "handle": "@ChaseAI",
-          "channel_id": "UCoy6cTJ7Tg0dqS-DI-_REsA",
-          "videos": [
-            {
-              "title": "The Secret Workflow That Makes Claude a 3D Genius",
-              "url": "https://www.youtube.com/watch?v=H5YzNSF2j0U",
-              "published": "2026-12-04T18:27:38Z",
-              "description": "🔥 70% OFF Higgsfield: https://higgsfield.ai/ab/rlxmts\n⚡Master Claude Code: https://chaseai.io/plus\n🔥FREE community: https://chaseai.io/community\n💻Get 1:1 help: https://chaseai.io\n\nClaude built a 252-part jet engine in Blender, rendered a 22-second test-fire film on rented GPUs, and put the same engine live in a Three.js web page.\nI didn't model a single part by hand.\n\nIn this video I break down the exact six-step workflow that turns Claude into a 3D genius: a gallery of concepts, flat views turn"
-            },
-            {
-              "title": "The NEW Claude OS Is Disgustingly Good (Here's How To Build It)",
-              "url": "https://www.youtube.com/watch?v=rS8NQr95Ddo",
-              "published": "2026-12-03T18:26:46Z",
-              "description": "⚡Master Claude Code: https://chaseai.io/plus\n🔥FREE community: https://chaseai.io/community\n💻Get 1:1 help: https://chaseai.io\n\nThis is my Claude OS: a Jarvis-style command center that runs my whole day.\n\nI talk to it, it knows my schedule, and it hands real work to Claude Code.\n\nIn this video I break down the three layers it's built on: a custom skill library, an Obsidian second brain, and the interface that ties them together, with live voice, a built-in terminal, my own dashboard metrics, and o"
+              "title": "28 Life-Changing Concepts to Use in Claude in 2027",
+              "url": "https://www.youtube.com/watch?v=_QZPcKw8eRo",
+              "published": "2026-12-05T17:00:03Z",
+              "description": "This video is sponsored by Anthropic, get started on a Max or Ultra plan: http://clau.de/SimonScrapes\n\nDoc with all 28 prompts provided here: https://www.skool.com/scrapesai\n\nIf you're still using Claude Code like a chat window, these are 28 upgrades that save you money, take jobs off your plate for good, or let you do things you couldn't do before. Each one comes from a real person who did it, from digital store owners replacing their paid apps to a barbecue restaurant that cut 30 hours of spre"
             }
           ],
           "error": null
@@ -558,121 +459,154 @@
           "channel_id": "UCSxb0EDb5vw4pRcgW0hQ8Ug",
           "videos": [],
           "error": null
+        },
+        {
+          "creator": "John Savill's Technical Training",
+          "handle": "@NTFAQGuy",
+          "channel_id": "UCpIn7ox7j7bH_OFj7tYouOQ",
+          "videos": [],
+          "error": null
         }
       ]
     },
     "newsletters": {
-      "power_platform_dev_weekly": {
-        "name": "Power Platform Dev Weekly",
-        "issue_number": 304,
-        "issue_date": "2026-11-25",
-        "url": "https://www.ppdevweekly.com/p/304",
+      "power_bi_weekly": {
+        "name": "Power BI Weekly",
+        "issue_number": 386,
+        "issue_date": null,
+        "url": "https://powerbiweekly.info/issue-386.html",
         "is_new": false,
         "sections": {
-          "🥇 Cover Story": [
+          "Issue 386": [
             {
-              "title": "The Timeline Doesn’t Have to Look Like This",
-              "url": "https://crmkeeper.com/2026/11/18/dataverse-timeline-pcf-control/"
-            }
-          ],
-          "💎 Model Driven Apps & Dataverse": [
-            {
-              "title": "How to Navigate to and from Generative Pages using Client API in Model-Driven Apps/ Dynamics 365",
-              "url": "https://debajmecrm.com/navigate-to-from-generative-pages-client-api-model-driven-apps-dynamics-365"
+              "title": "Power BI Modeling MCP Server in VS Code: Dos and Don'ts",
+              "url": "https://endjin.com/blog/power-bi-mcp-server-in-vs-code-dos-and-donts"
             },
             {
-              "title": "Keep your users in context with Xrm.App.sidePanes in Model-Driven Apps/ Dynamics 365",
-              "url": "https://debajmecrm.com/xrm-app-sidepanes-side-panes-model-driven-apps-dynamics-365/"
-            }
-          ],
-          "🏋️‍♂️ Canvas Apps": [
-            {
-              "title": "Power Apps Metrics Card Modern Control: Build KPI Dashboards",
-              "url": "https://www.inogic.com/blog/2026/11/build-cleaner-kpi-tiles-in-canvas-apps-with-the-new-metrics-card-modern-control/"
-            }
-          ],
-          "🌎 Power Pages": [
-            {
-              "title": "Deploy React SPA to Power Pages Using PAC CLI",
-              "url": "https://www.inogic.com/blog/2026/11/deploying-a-react-single-page-application-to-power-pages-with-pac-cli/"
+              "title": "Testing AI Changes to Power BI Semantic Models",
+              "url": "https://endjin.com/blog/testing-ai-changes-to-power-bi-semantic-models"
             },
             {
-              "title": "Display AI Summary for Custom Table in Power Pages",
-              "url": "https://himbap.com/blog/?p=4816"
+              "title": "why a Power BI report built on an Excel file in OneDrive can still ask for a gateway",
+              "url": "https://biinsight.com/excel-is-in-onedrive-so-why-does-power-bi-need-a-gateway/"
+            },
+            {
+              "title": "the new way to schedule Power BI refreshes",
+              "url": "https://www.youtube.com/watch?v=JnXxW4nGzz8"
             }
           ],
-          "🤖 Copilot": [
+          "Data Prep": [
             {
-              "title": "How To Use Agent Hooks In Copilot Studio",
-              "url": "https://www.matthewdevaney.com/how-to-use-agent-hooks-in-copilot-studio/"
+              "title": "Business Central Mirroring to Microsoft Fabric: What It Is and Why It Changes BC Reporting",
+              "url": "https://excelfort.com/business-central-mirroring-microsoft-fabric/"
+            },
+            {
+              "title": "What If Excel Could Combine Every New Sheet You Add?",
+              "url": "https://www.youtube.com/watch?v=NWXSwyMeS6o"
+            },
+            {
+              "title": "New Power Query Experience: 7 Changes You Need to Know",
+              "url": "https://www.youtube.com/watch?v=4iNcg8ixbsA"
+            },
+            {
+              "title": "Handling Errors Action Sequences In Dataflows Gen2",
+              "url": "https://blog.crossjoin.co.uk/2026/11/29/handling-errors-action-sequences-in-dataflows-gen2/"
             }
           ],
-          "🔨 Tools & Components": [
+          "Data Modeling": [
             {
-              "title": "Power Platform Connector Explorer: Find the Right Connector",
-              "url": "https://elliskarim.com/2026/11/11/power-platform-connector-explorer/"
+              "title": "Power BI Modeling MCP Server in VS Code: Dos and Don'ts",
+              "url": "https://endjin.com/blog/power-bi-mcp-server-in-vs-code-dos-and-donts"
+            },
+            {
+              "title": "Testing AI Changes to Power BI Semantic Models",
+              "url": "https://endjin.com/blog/testing-ai-changes-to-power-bi-semantic-models"
+            },
+            {
+              "title": "Handling blank dates in DAX",
+              "url": "https://www.sqlbi.com/articles/handling-blank-dates-in-dax/"
+            },
+            {
+              "title": "Stop Hard-Coding Power BI Categories in DAX",
+              "url": "https://alanconlon.com/posts/stop-hard-coding-categories/"
+            },
+            {
+              "title": "Semantic views vs semantic models in Microsoft Fabric",
+              "url": "https://datatraining.io/blog/semantic-views-vs-semantic-models"
+            },
+            {
+              "title": "Detecting Outliers in Power BI using Z-Score",
+              "url": "https://www.sqlservercentral.com/articles/detecting-outliers-in-power-bi-using-z-score"
             }
           ],
-          "⛅ Around Azure": [
+          "Report Authoring and Interactivity": [
             {
-              "title": "Azure Speech Service – Convert text to audio files using C#",
-              "url": "https://rajeevpentyala.com/2026/11/13/azure-speech-service-convert-text-to-audio-files-using-c/"
+              "title": "Power BI Card Visuals are Trending",
+              "url": "https://evaluationcontext.com/posts/Card-Trend-Charts/?utm_source=rss-feed&utm_medium=RSS&utm_campaign=blog-syndication"
+            },
+            {
+              "title": "Power BI Desktop for Apps",
+              "url": "https://evaluationcontext.com/posts/Power-BI-Desktop-For-Apps/?utm_source=rss-feed&utm_medium=RSS&utm_campaign=blog-syndication"
+            },
+            {
+              "title": "L’IA peut construire vos rapports Power BI… de A à Z (Partie 3) [French]",
+              "url": "https://www.lecfomasque.com/lia-peut-construire-vos-rapports-power-bi-de-a-a-z-partie-3/"
+            },
+            {
+              "title": "Reports, Org Apps or Fabric Apps? | Fabric for the PBI Analyst Ep 1",
+              "url": "https://www.youtube.com/watch?v=L3E2fjVvHS0"
+            },
+            {
+              "title": "Your Power BI KPI Cards Can Show a Trend Now (Line, Column, Bar & Map)",
+              "url": "https://www.youtube.com/watch?v=-s3lAURU8p4"
+            },
+            {
+              "title": "Power BI Desktop for Apps: Build a Full Report App with One Prompt (AI + GitHub Copilot)",
+              "url": "https://www.youtube.com/watch?v=Y1yyKz6ARrw"
+            },
+            {
+              "title": "Power BI Desktop for Apps Has a Big Flaw",
+              "url": "https://www.youtube.com/watch?v=klr9JQQzKT0"
+            },
+            {
+              "title": "Azure Map: Switch from Fix to Gradient Marker Colors when drilling down",
+              "url": "https://www.youtube.com/watch?v=pYpgtK5VpdE"
             }
           ],
-          "👍 Everything else in Power Platform": [
+          "Deployment, Security and Operations": [
             {
-              "title": "Build a React Native Mobile App with an AI Agent Using Power Apps Native Apps",
-              "url": "https://www.inogic.com/blog/2026/11/build-a-react-native-mobile-app-with-an-ai-agent-using-power-apps-native-apps/"
+              "title": "Share Links That Show the Model: Link Unfurling on PBIX.info",
+              "url": "https://www.pbixray.com/posts/pbix-info-link-unfurling/"
+            },
+            {
+              "title": "The New Way to Schedule Power BI Refreshes (Analysts Must Watch)",
+              "url": "https://www.youtube.com/watch?v=JnXxW4nGzz8"
+            },
+            {
+              "title": "How to Review Power BI Changes in a Pull Request with PBIP and Git",
+              "url": "https://excelfort.com/review-power-bi-changes-pull-request-pbip-git/"
+            },
+            {
+              "title": "Excel Is in OneDrive, So Why Does Power BI Need a Gateway?",
+              "url": "https://biinsight.com/excel-is-in-onedrive-so-why-does-power-bi-need-a-gateway/"
+            },
+            {
+              "title": "Power BI Git: Protect Main with Azure DevOps Branch Policies",
+              "url": "https://www.youtube.com/watch?v=v8pK3lkDeHY"
             }
           ],
-          "🎮 Other Interesting Articles": [
+          "General": [
             {
-              "title": "What are Generative Pages in Model-Driven Apps and How Do You Create One?",
-              "url": "https://debajmecrm.com/what-are-generative-pages-model-driven-apps-how-to-create/"
+              "title": "Análisis de comunidad de YouTube en Power BI paso a paso | RETRANSMISIÓN [Spanish]",
+              "url": "https://www.youtube.com/watch?v=yh8p-asd8ek"
             },
             {
-              "title": "How to Add File Upload to Customer Insights – Journeys Forms Using Power Automate",
-              "url": "https://www.inogic.com/blog/2026/11/how-to-add-file-upload-to-customer-insights-journeys-forms-using-power-automate/"
+              "title": "Power BI desde cero: creamos un dashboard de principio a fin [Spanish]",
+              "url": "https://www.youtube.com/watch?v=3nV0VVncQvY"
             },
             {
-              "title": "Why Email Activity Parties Still Resolve to Unexpected Records Even After Changing an Email Column to Text",
-              "url": "https://linnzawwin.blogspot.com/2026/11/why-email-activity-parties-still.html"
-            },
-            {
-              "title": "Add Unlicensed Users to Activity Recipient Fields in Dynamics 365 (Dataverse)",
-              "url": "https://nishantrana.me/2026/11/17/add-unlicensed-users-to-activity-recipient-fields-in-dynamics-365-and-dataverse/"
-            }
-          ],
-          "📢 Call for Speakers": [
-            {
-              "title": "Agent & Copilot Summit - USA",
-              "url": "https://aisummitna.com/call-for-speakers/"
-            },
-            {
-              "title": "Global Power Platform Bootcamp Germany - Online",
-              "url": "https://sessionize.com/global-power-platform-bootcamp-germany-2027/"
-            },
-            {
-              "title": "Global Power Platform & Agent Bootcamp Polish Edition - Online",
-              "url": "https://sessionize.com/gppb2027pl"
-            },
-            {
-              "title": "European Power Platform Conference - Ireland",
-              "url": "https://sessionize.com/eppc27/"
-            }
-          ],
-          "📺 Videos": [
-            {
-              "title": "Power Platform ToolBox - Release v1.2.8",
-              "url": "https://www.youtube.com/watch?v=M106FOMTTnQ"
-            },
-            {
-              "title": "Power Apps Development Will Never Be the Same",
-              "url": "https://www.youtube.com/watch?v=-bv9WLqJsEE"
-            },
-            {
-              "title": "Power Apps Start with Data: Build a Modern Responsive Canvas App in Minutes (SharePoint, Dataverse)",
-              "url": "https://www.youtube.com/watch?v=3HC0qMxjo7k"
+              "title": "Building PBI reports with Agents - Ep.586 - Power BI tips",
+              "url": "https://www.youtube.com/watch?v=v74vT2qb2mw"
             }
           ]
         },
@@ -826,143 +760,117 @@
         },
         "error": null
       },
-      "power_bi_weekly": {
-        "name": "Power BI Weekly",
-        "issue_number": 386,
-        "issue_date": null,
-        "url": "https://powerbiweekly.info/issue-386.html",
+      "power_platform_dev_weekly": {
+        "name": "Power Platform Dev Weekly",
+        "issue_number": 304,
+        "issue_date": "2026-11-25",
+        "url": "https://www.ppdevweekly.com/p/304",
         "is_new": false,
         "sections": {
-          "Issue 386": [
+          "🥇 Cover Story": [
             {
-              "title": "Power BI Modeling MCP Server in VS Code: Dos and Don'ts",
-              "url": "https://endjin.com/blog/power-bi-mcp-server-in-vs-code-dos-and-donts"
-            },
-            {
-              "title": "Testing AI Changes to Power BI Semantic Models",
-              "url": "https://endjin.com/blog/testing-ai-changes-to-power-bi-semantic-models"
-            },
-            {
-              "title": "why a Power BI report built on an Excel file in OneDrive can still ask for a gateway",
-              "url": "https://biinsight.com/excel-is-in-onedrive-so-why-does-power-bi-need-a-gateway/"
-            },
-            {
-              "title": "the new way to schedule Power BI refreshes",
-              "url": "https://www.youtube.com/watch?v=JnXxW4nGzz8"
+              "title": "The Timeline Doesn’t Have to Look Like This",
+              "url": "https://crmkeeper.com/2026/11/18/dataverse-timeline-pcf-control/"
             }
           ],
-          "Data Prep": [
+          "💎 Model Driven Apps & Dataverse": [
             {
-              "title": "Business Central Mirroring to Microsoft Fabric: What It Is and Why It Changes BC Reporting",
-              "url": "https://excelfort.com/business-central-mirroring-microsoft-fabric/"
+              "title": "How to Navigate to and from Generative Pages using Client API in Model-Driven Apps/ Dynamics 365",
+              "url": "https://debajmecrm.com/navigate-to-from-generative-pages-client-api-model-driven-apps-dynamics-365"
             },
             {
-              "title": "What If Excel Could Combine Every New Sheet You Add?",
-              "url": "https://www.youtube.com/watch?v=NWXSwyMeS6o"
-            },
-            {
-              "title": "New Power Query Experience: 7 Changes You Need to Know",
-              "url": "https://www.youtube.com/watch?v=4iNcg8ixbsA"
-            },
-            {
-              "title": "Handling Errors Action Sequences In Dataflows Gen2",
-              "url": "https://blog.crossjoin.co.uk/2026/11/29/handling-errors-action-sequences-in-dataflows-gen2/"
+              "title": "Keep your users in context with Xrm.App.sidePanes in Model-Driven Apps/ Dynamics 365",
+              "url": "https://debajmecrm.com/xrm-app-sidepanes-side-panes-model-driven-apps-dynamics-365/"
             }
           ],
-          "Data Modeling": [
+          "🏋️‍♂️ Canvas Apps": [
             {
-              "title": "Power BI Modeling MCP Server in VS Code: Dos and Don'ts",
-              "url": "https://endjin.com/blog/power-bi-mcp-server-in-vs-code-dos-and-donts"
-            },
-            {
-              "title": "Testing AI Changes to Power BI Semantic Models",
-              "url": "https://endjin.com/blog/testing-ai-changes-to-power-bi-semantic-models"
-            },
-            {
-              "title": "Handling blank dates in DAX",
-              "url": "https://www.sqlbi.com/articles/handling-blank-dates-in-dax/"
-            },
-            {
-              "title": "Stop Hard-Coding Power BI Categories in DAX",
-              "url": "https://alanconlon.com/posts/stop-hard-coding-categories/"
-            },
-            {
-              "title": "Semantic views vs semantic models in Microsoft Fabric",
-              "url": "https://datatraining.io/blog/semantic-views-vs-semantic-models"
-            },
-            {
-              "title": "Detecting Outliers in Power BI using Z-Score",
-              "url": "https://www.sqlservercentral.com/articles/detecting-outliers-in-power-bi-using-z-score"
+              "title": "Power Apps Metrics Card Modern Control: Build KPI Dashboards",
+              "url": "https://www.inogic.com/blog/2026/11/build-cleaner-kpi-tiles-in-canvas-apps-with-the-new-metrics-card-modern-control/"
             }
           ],
-          "Report Authoring and Interactivity": [
+          "🌎 Power Pages": [
             {
-              "title": "Power BI Card Visuals are Trending",
-              "url": "https://evaluationcontext.com/posts/Card-Trend-Charts/?utm_source=rss-feed&utm_medium=RSS&utm_campaign=blog-syndication"
+              "title": "Deploy React SPA to Power Pages Using PAC CLI",
+              "url": "https://www.inogic.com/blog/2026/11/deploying-a-react-single-page-application-to-power-pages-with-pac-cli/"
             },
             {
-              "title": "Power BI Desktop for Apps",
-              "url": "https://evaluationcontext.com/posts/Power-BI-Desktop-For-Apps/?utm_source=rss-feed&utm_medium=RSS&utm_campaign=blog-syndication"
-            },
-            {
-              "title": "L’IA peut construire vos rapports Power BI… de A à Z (Partie 3) [French]",
-              "url": "https://www.lecfomasque.com/lia-peut-construire-vos-rapports-power-bi-de-a-a-z-partie-3/"
-            },
-            {
-              "title": "Reports, Org Apps or Fabric Apps? | Fabric for the PBI Analyst Ep 1",
-              "url": "https://www.youtube.com/watch?v=L3E2fjVvHS0"
-            },
-            {
-              "title": "Your Power BI KPI Cards Can Show a Trend Now (Line, Column, Bar & Map)",
-              "url": "https://www.youtube.com/watch?v=-s3lAURU8p4"
-            },
-            {
-              "title": "Power BI Desktop for Apps: Build a Full Report App with One Prompt (AI + GitHub Copilot)",
-              "url": "https://www.youtube.com/watch?v=Y1yyKz6ARrw"
-            },
-            {
-              "title": "Power BI Desktop for Apps Has a Big Flaw",
-              "url": "https://www.youtube.com/watch?v=klr9JQQzKT0"
-            },
-            {
-              "title": "Azure Map: Switch from Fix to Gradient Marker Colors when drilling down",
-              "url": "https://www.youtube.com/watch?v=pYpgtK5VpdE"
+              "title": "Display AI Summary for Custom Table in Power Pages",
+              "url": "https://himbap.com/blog/?p=4816"
             }
           ],
-          "Deployment, Security and Operations": [
+          "🤖 Copilot": [
             {
-              "title": "Share Links That Show the Model: Link Unfurling on PBIX.info",
-              "url": "https://www.pbixray.com/posts/pbix-info-link-unfurling/"
-            },
-            {
-              "title": "The New Way to Schedule Power BI Refreshes (Analysts Must Watch)",
-              "url": "https://www.youtube.com/watch?v=JnXxW4nGzz8"
-            },
-            {
-              "title": "How to Review Power BI Changes in a Pull Request with PBIP and Git",
-              "url": "https://excelfort.com/review-power-bi-changes-pull-request-pbip-git/"
-            },
-            {
-              "title": "Excel Is in OneDrive, So Why Does Power BI Need a Gateway?",
-              "url": "https://biinsight.com/excel-is-in-onedrive-so-why-does-power-bi-need-a-gateway/"
-            },
-            {
-              "title": "Power BI Git: Protect Main with Azure DevOps Branch Policies",
-              "url": "https://www.youtube.com/watch?v=v8pK3lkDeHY"
+              "title": "How To Use Agent Hooks In Copilot Studio",
+              "url": "https://www.matthewdevaney.com/how-to-use-agent-hooks-in-copilot-studio/"
             }
           ],
-          "General": [
+          "🔨 Tools & Components": [
             {
-              "title": "Análisis de comunidad de YouTube en Power BI paso a paso | RETRANSMISIÓN [Spanish]",
-              "url": "https://www.youtube.com/watch?v=yh8p-asd8ek"
+              "title": "Power Platform Connector Explorer: Find the Right Connector",
+              "url": "https://elliskarim.com/2026/11/11/power-platform-connector-explorer/"
+            }
+          ],
+          "⛅ Around Azure": [
+            {
+              "title": "Azure Speech Service – Convert text to audio files using C#",
+              "url": "https://rajeevpentyala.com/2026/11/13/azure-speech-service-convert-text-to-audio-files-using-c/"
+            }
+          ],
+          "👍 Everything else in Power Platform": [
+            {
+              "title": "Build a React Native Mobile App with an AI Agent Using Power Apps Native Apps",
+              "url": "https://www.inogic.com/blog/2026/11/build-a-react-native-mobile-app-with-an-ai-agent-using-power-apps-native-apps/"
+            }
+          ],
+          "🎮 Other Interesting Articles": [
+            {
+              "title": "What are Generative Pages in Model-Driven Apps and How Do You Create One?",
+              "url": "https://debajmecrm.com/what-are-generative-pages-model-driven-apps-how-to-create/"
             },
             {
-              "title": "Power BI desde cero: creamos un dashboard de principio a fin [Spanish]",
-              "url": "https://www.youtube.com/watch?v=3nV0VVncQvY"
+              "title": "How to Add File Upload to Customer Insights – Journeys Forms Using Power Automate",
+              "url": "https://www.inogic.com/blog/2026/11/how-to-add-file-upload-to-customer-insights-journeys-forms-using-power-automate/"
             },
             {
-              "title": "Building PBI reports with Agents - Ep.586 - Power BI tips",
-              "url": "https://www.youtube.com/watch?v=v74vT2qb2mw"
+              "title": "Why Email Activity Parties Still Resolve to Unexpected Records Even After Changing an Email Column to Text",
+              "url": "https://linnzawwin.blogspot.com/2026/11/why-email-activity-parties-still.html"
+            },
+            {
+              "title": "Add Unlicensed Users to Activity Recipient Fields in Dynamics 365 (Dataverse)",
+              "url": "https://nishantrana.me/2026/11/17/add-unlicensed-users-to-activity-recipient-fields-in-dynamics-365-and-dataverse/"
+            }
+          ],
+          "📢 Call for Speakers": [
+            {
+              "title": "Agent & Copilot Summit - USA",
+              "url": "https://aisummitna.com/call-for-speakers/"
+            },
+            {
+              "title": "Global Power Platform Bootcamp Germany - Online",
+              "url": "https://sessionize.com/global-power-platform-bootcamp-germany-2027/"
+            },
+            {
+              "title": "Global Power Platform & Agent Bootcamp Polish Edition - Online",
+              "url": "https://sessionize.com/gppb2027pl"
+            },
+            {
+              "title": "European Power Platform Conference - Ireland",
+              "url": "https://sessionize.com/eppc27/"
+            }
+          ],
+          "📺 Videos": [
+            {
+              "title": "Power Platform ToolBox - Release v1.2.8",
+              "url": "https://www.youtube.com/watch?v=M106FOMTTnQ"
+            },
+            {
+              "title": "Power Apps Development Will Never Be the Same",
+              "url": "https://www.youtube.com/watch?v=-bv9WLqJsEE"
+            },
+            {
+              "title": "Power Apps Start with Data: Build a Modern Responsive Canvas App in Minutes (SharePoint, Dataverse)",
+              "url": "https://www.youtube.com/watch?v=3HC0qMxjo7k"
             }
           ]
         },
@@ -2141,7 +2049,7 @@
           "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
           "description": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent.",
           "status": "In development",
-          "change_type": "new",
+          "change_type": "updated",
           "created": "2026-12-04T00:17:04",
           "modified": "2026-12-04T23:09:23",
           "ga_date": "January CY2027",
@@ -2185,1052 +2093,9 @@
             "DoD"
           ],
           "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582706"
-        },
-        {
-          "id": 582705,
-          "title": "Outlook: Calendar Lock Screen Widget for iOS",
-          "description": "Stay on top of your day with the new Outlook calendar widget for the iPhone and iPad lock screen. See what your next meeting is, when it starts, and where it is at a glance, without opening Outlook. Tap the widget to go straight to the meeting or your calendar.",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "",
-          "products": [
-            "Outlook"
-          ],
-          "platforms": [
-            "iOS"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)",
-            "GCC",
-            "GCC High"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582705"
-        },
-        {
-          "id": 582703,
-          "title": "Outlook: Prepare with Copilot from a Meeting Invitation",
-          "description": "Get ready for your meetings without leaving your inbox. When you open an email with a meeting invitation, you'll see a Copilot card at the top of the message. Tap it to get a short meeting brief of 3–4 key points based on related emails, documents and chats you can access. If you want more detail, you can continue the conversation in chat.",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "",
-          "products": [
-            "Outlook"
-          ],
-          "platforms": [
-            "Android",
-            "iOS",
-            "Mac"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)",
-            "GCC",
-            "GCC High"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582703"
-        },
-        {
-          "id": 582586,
-          "title": "Microsoft Edge: “Fix an issue” experience in Edge Settings",
-          "description": "Microsoft Edge is introducing a new troubleshooting experience in Settings. Enterprise users signed into Edge with a personal Microsoft Account (MSA) can describe an issue and, with their consent, Edge can use relevant browser diagnostic and settings information to identify potential causes and suggest next steps. Admins can control availability to this feature using the PreventDataCollectionForResolvingBrowsingIssues policy.",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "",
-          "products": [
-            "Microsoft Edge"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582586"
-        },
-        {
-          "id": 582585,
-          "title": "Outlook: Custom MailTips",
-          "description": "Outlook for iOS and Android will support custom MailTips configured by your organization in Exchange Online. These messages provide users with additional information about recipients while composing an email, helping them make informed decisions before sending.",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "",
-          "products": [
-            "Outlook"
-          ],
-          "platforms": [
-            "Android",
-            "iOS"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)",
-            "GCC",
-            "GCC High",
-            "DoD"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582585"
-        },
-        {
-          "id": 582584,
-          "title": "Dynamics 365 Project Operations: Subcontract PO enhancement - Reversals ",
-          "description": "This enhancement improves subcontract reversal processing in Project Operations integrated with Finance. When a subcontract-related project actual is reversed, the system handles the associated subcontract receipt and product receipt based on their current processing status. This includes removing or correcting receipt information when applicable and preventing downstream receipt or invoice processing when the underlying project actual has been reversed. The enhancement also introduces validatio",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "March CY2027",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Project Operations"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582584"
-        },
-        {
-          "id": 582576,
-          "title": "Dynamics 365 Project Operations: Shorten or extend bookings for project team members",
-          "description": "Overview\nThis feature enables project managers and resource managers to easily extend or shorten existing resource bookings when project timelines change.\nThe system automatically adjusts booked hours for the updated date range, considering the resource's working calendar, availability, and booking allocation method.\nHow to Use the Feature\n\nNavigate to Projects &gt; Team and select one or more project team members.\nSelect Extend  or Shorten Bookings.\nSpecify the updated booking dates.\nFor extens",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "September CY2027",
-          "preview_date": "February CY2027",
-          "products": [
-            "Dynamics 365 Project Operations"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582576"
-        },
-        {
-          "id": 582575,
-          "title": "Dynamics 365 Project Operations: Update booking duration for project team members",
-          "description": "Overview\nThis feature enables project managers and resource managers to increase or decrease the booked hours of project team members (keeping booking dates unchanged) directly from the Team tab of a project.\nUsers can specify a new total duration, choose how hours should be redistributed, and preview the impact before applying changes.\nHow to Use the Feature\n\nNavigate to Projects &gt; Team and select a project team member.\nSelect Update Duration to view the existing booked hours.\nEnter the new ",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "September CY2027",
-          "preview_date": "February CY2027",
-          "products": [
-            "Dynamics 365 Project Operations"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582575"
-        },
-        {
-          "id": 582566,
-          "title": "Dynamics 365 Contact Center: Contact Center actions on AI agent non-responsiveness",
-          "description": "Conversation continuity for Digital Messaging – AI agent non-response timeout rules\nThis feature keeps messaging conversations from stalling when an AI agent has a glitch or fails to respond. Admins set a timer for Contact Center to monitor responsiveness from an AI agent. If an AI agent fails to respond to the customer within the allocated time, Contact Center can send informational messages and then route the conversation to human support or end it.\nWhat it covers: Supports Copilot Studio and ",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "October CY2026",
-          "preview_date": "January CY2027",
-          "products": [
-            "Dynamics 365 Contact Center"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)",
-            "GCC"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582566"
-        },
-        {
-          "id": 582559,
-          "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
-          "description": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot &amp; Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content that has already been classified with matching SITs is excluded from Cowork grounding, even when i",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "January CY2027",
-          "products": [
-            "Microsoft Purview"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582559"
-        },
-        {
-          "id": 582260,
-          "title": "Microsoft Edge: Private on-device translation for webpages",
-          "description": "Microsoft Edge can now translate webpages on your device. Users choose supported language pairs in Settings &gt; Languages and download the language models. For the selected pairs, webpage text and translated output stay on the device. Admins can manage this with the TranslateEnabled policy and the new TranslationAllowedTypes policy.",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "February CY2027",
-          "preview_date": "",
-          "products": [
-            "Microsoft Edge"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582260"
-        },
-        {
-          "id": 582257,
-          "title": "Microsoft Edge: Qualified website identity information",
-          "description": "Microsoft Edge will support Qualified Website Authentication Certificates (QWACs), allowing users to view verified organization identity information in Page Info for websites that successfully complete qualified certificate verification. This provides additional website identity information alongside existing HTTPS connection security.",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "",
-          "products": [
-            "Microsoft Edge"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582257"
-        },
-        {
-          "id": 580873,
-          "title": "Dynamics 365 Contact Center: View performance metrics from QAA and impact on business KPIs ",
-          "description": "See how the Quality Assurance Agent is performing across your contact center. Supervisors and admins get metrics such as the number of conversations evaluated, the average quality score, and the conversations that fall below the quality threshold and need attention. These insights help teams track quality over time and focus on the conversations that matter most.",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "December CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Contact Center"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=580873"
-        },
-        {
-          "id": 579976,
-          "title": "Microsoft Copilot (Microsoft 365): Business Skill learning from your system ",
-          "description": "Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization—not generic templates. Instead of building every business skill from scratch, you can unlock the knowledge you’ve already invested in and put it to work for your agents. And you always stay in control: review each suggestion",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-04T00:17:04",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "February CY2027",
-          "preview_date": "November CY2026",
-          "products": [
-            "Power Apps",
-            "Microsoft Copilot (Microsoft 365)",
-            "Work IQ"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=579976"
-        },
-        {
-          "id": 581720,
-          "title": "Microsoft Teams: Raise your hand to speak up at large events with up to 100,000 attendees",
-          "description": "Ask your questions live and take part in the conversation, even at events with up to 100,000 attendees. In events this size, attendees can now raise their hand in Teams when they have a question. Organizers can then let people with a raised hand turn on their mic and camera to ask their question or speak during the event.",
-          "status": "Rolling out",
-          "change_type": "updated",
-          "created": "2026-11-24T00:13:11",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "December CY2026",
-          "preview_date": "",
-          "products": [
-            "Microsoft Teams"
-          ],
-          "platforms": [
-            "Android",
-            "Desktop",
-            "iOS",
-            "Mac",
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=581720"
-        },
-        {
-          "id": 570867,
-          "title": "Work IQ: Listen ",
-          "description": "Enable agents to listen for supported Work IQ events and respond as relevant changes occur.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-11-20T23:20:27",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "December CY2026",
-          "products": [
-            "Work IQ",
-            "Microsoft Copilot (Microsoft 365)"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570867"
-        },
-        {
-          "id": 570671,
-          "title": "Work IQ: Granular MCP policies",
-          "description": "Provide granular policies that restrict MCP access to trusted platforms, workloads, and supported operations.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-11-17T19:53:11",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "February CY2027",
-          "preview_date": "January CY2027",
-          "products": [
-            "Work IQ",
-            "Microsoft Copilot (Microsoft 365)"
-          ],
-          "platforms": [
-            "Developer"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570671"
-        },
-        {
-          "id": 570866,
-          "title": "Work IQ: Execute (Recipes)",
-          "description": "Enable agents to execute reusable Work IQ recipes that coordinate supported tools and actions.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-11-06T23:04:41",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "February CY2027",
-          "preview_date": "January CY2027",
-          "products": [
-            "Work IQ",
-            "Microsoft Copilot (Microsoft 365)"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570866"
-        },
-        {
-          "id": 570672,
-          "title": "Work IQ: Human in the loop",
-          "description": "Allow agents and agent flows to pause for human input or approval before continuing.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-10-19T23:15:15",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "December CY2026",
-          "products": [
-            "Work IQ",
-            "Microsoft Copilot (Microsoft 365)"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570672"
-        },
-        {
-          "id": 570651,
-          "title": "Work IQ: Real Time Transcripts",
-          "description": "Enable applications and agents to access Microsoft Teams meeting transcripts in real time for assistance and insights.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-10-19T23:15:15",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "December CY2026",
-          "preview_date": "December CY2026",
-          "products": [
-            "Microsoft Teams",
-            "Microsoft Copilot (Microsoft 365)",
-            "Work IQ"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570651"
-        },
-        {
-          "id": 570852,
-          "title": "Work IQ: A2A and MCP elicitation",
-          "description": "Enable A2A and MCP tasks to request missing information or authorization and then resume.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-10-13T23:01:05",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "December CY2026",
-          "products": [
-            "Work IQ",
-            "Microsoft Copilot (Microsoft 365)"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570852"
-        },
-        {
-          "id": 570851,
-          "title": "Work IQ: A2A and MCP long running tasks",
-          "description": "Enable durable long-running A2A and MCP tasks with progress tracking, later result retrieval, and cancellation.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-10-13T23:01:05",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "December CY2026",
-          "products": [
-            "Work IQ",
-            "Microsoft Copilot (Microsoft 365)"
-          ],
-          "platforms": [
-            "Developer"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570851"
-        },
-        {
-          "id": 570673,
-          "title": "Work IQ: Retrieve",
-          "description": "Enable agents to retrieve relevant Microsoft 365 content and context through Work IQ.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-10-13T23:01:05",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "October CY2026",
-          "products": [
-            "Work IQ",
-            "Microsoft Copilot (Microsoft 365)"
-          ],
-          "platforms": [
-            "Developer"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570673"
-        },
-        {
-          "id": 570850,
-          "title": "Work IQ: Upload",
-          "description": "Enable agents to upload files and content to supported Microsoft 365 destinations.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-10-12T23:01:05",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "October CY2026",
-          "products": [
-            "Work IQ"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570850"
-        },
-        {
-          "id": 570966,
-          "title": "Microsoft Copilot (Microsoft 365): Audio Overview updates in Copilot Notebooks",
-          "description": "We're rolling out new capabilities for Copilot Notebook audio overview that make it easier to navigate longer content with topic-based episodes, new audio formats such as Critique and Debate, support enterprise information protection with sensitivity labels, and expand audio overview context to more content types.",
-          "status": "Rolling out",
-          "change_type": "updated",
-          "created": "2026-10-08T23:04:12",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "October CY2026",
-          "preview_date": "October CY2026",
-          "products": [
-            "Microsoft 365",
-            "OneNote",
-            "Microsoft Copilot (Microsoft 365)"
-          ],
-          "platforms": [
-            "Desktop",
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570966"
-        },
-        {
-          "id": 571301,
-          "title": "Dynamics 365 Customer Service: Quality evaluation supports custom Case-like records evaluation",
-          "description": "Quality evaluation now supports on-demand evaluations for case-like custom entities in public preview. Organizations can extend evaluation capabilities beyond the standard case entity to supported custom Dataverse entities that follow a case-like service workflow. This enables teams to evaluate additional business records using the quality evaluation framework, while giving admins flexibility to configure evaluation entry points for their custom scenarios.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-10-06T22:56:31",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "October CY2026",
-          "products": [
-            "Dynamics 365 Customer Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=571301"
-        },
-        {
-          "id": 570856,
-          "title": "Dynamics 365 Field Service: Capture project expenses directly from Field Service Work Orders",
-          "description": "Technicians can create, update, and submit project-related expenses directly from a Work Order in Field Service web and mobile when the Field Service and Project Operations integration is enabled. Expenses remain connected to the related project and follow the standard Project Operations approval process, helping teams capture field costs with less context switching and better financial traceability.\nAvailability\n\n\n\nField\nValue\n\n\n\n\nRelease Channel\nNot applicable\n\n\nVersion\n3.0.3606.9\n\n\nApplies to",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-10-06T22:56:31",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "November CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Field Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570856"
-        },
-        {
-          "id": 570853,
-          "title": "Work IQ: Custom agents + 3P calls",
-          "description": "Enable Work IQ to invoke custom agents and agents that call supported third-party tools.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-29T23:05:21",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "December CY2026",
-          "products": [
-            "Work IQ",
-            "Microsoft Copilot (Microsoft 365)"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570853"
-        },
-        {
-          "id": 570857,
-          "title": "Dynamics 365 Field Service: Track costs for non-billable field work",
-          "description": "Organizations often use the same field teams for both customer work and internal operational work, such as maintenance, inspections, or asset-related activities that are not billed to an external customer. These scenarios still require scheduling, technician execution, and accurate tracking of the labor, materials, and other costs associated with the work.\nWith this capability, Field Service Work Orders can be connected to a project that serves as the financial container for the work. Technician",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-28T22:58:08",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "November CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Field Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570857"
-        },
-        {
-          "id": 570862,
-          "title": "Dynamics 365 Field Service: Support multiple payers across Work Order lines",
-          "description": "Field work does not always have a single payer. A customer may be responsible for the primary service while another party, such as a warranty provider, manufacturer, partner, or other eligible billing customer, is responsible for specific products or services performed during the same visit.\nThis capability gives service teams more flexibility during execution by allowing the billing responsibility to be determined at the individual Work Order line level rather than just requiring every transact",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-25T22:37:50",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "November CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Field Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570862"
-        },
-        {
-          "id": 570859,
-          "title": "Dynamics 365 Field Service: Enhanced visibility into work order financial performance",
-          "description": "The new Work Order Cost Summary gives field teams a clearer view of how project-related work is performing by bringing estimated and actual costs, sales, and project task progress together in one place. Teams can quickly compare what was planned with what was actually delivered across products, services, and expenses.\nWhen the Work Order is associated with a Project Task, the summary also shows planned and completed task effort, allowing users to review financial performance and execution progre",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-24T22:58:55",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "November CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Field Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570859"
-        },
-        {
-          "id": 570858,
-          "title": "Dynamics 365 Field Service: Support multiple warehouse assignments for field technicians",
-          "description": "Field technicians often source parts from more than one warehouse. Limiting a technician to a single warehouse can make it harder to reflect how materials are actually sourced across field operations.\nWith this capability, administrators can assign multiple warehouses to a Bookable Resource and designate a preferred/default warehouse for the applicable legal entity. When a technician records material consumption, the warehouse can be automatically populated based on the Work Order legal entity a",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-24T22:58:55",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "November CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Field Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570858"
-        },
-        {
-          "id": 570861,
-          "title": "Dynamics 365 Field Service: Choose how work order services flow into project financials",
-          "description": "Organizations can now control how work order services contribute to project financials when using Dynamics 365 Field Service and Project Operations together. A new administrator-level setting lets organizations choose whether work order services flow as time or material transactions based on how they manage field execution and technician labor.\nAvailability\n\n\n\nField\nValue\n\n\n\n\nRelease Channel\nNot applicable\n\n\nVersion\n3.0.3606.9\n\n\nApplies to\nModel-driven apps\n\n\nFeature Scope\nAdmins or makers\n\n\nDep",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-22T22:57:16",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "November CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Field Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570861"
-        },
-        {
-          "id": 571302,
-          "title": "Dynamics 365 Customer Service: Quality evaluation supports knowledge source in criteria",
-          "description": "Criteria questions can now use knowledge sources to help evaluate customer interactions. This allows organizations to ground evaluation criteria in approved knowledge content, policies, or guidance so quality checks can better reflect expected handling standards. This preview capability is scoped to case and on-demand evaluations.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-21T23:04:49",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "January CY2027",
-          "preview_date": "September CY2026",
-          "products": [
-            "Dynamics 365 Contact Center",
-            "Dynamics 365 Customer Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=571302"
-        },
-        {
-          "id": 571193,
-          "title": "Dynamics 365 Customer Service: Inactivate quality evaluation records",
-          "description": "Quality managers can now inactivate evaluation records that should no longer contribute to scoring or reporting. Inactive evaluations are preserved for traceability but excluded from overall score calculations and analytics. This helps teams correct reporting outcomes when evaluations were created in error, used the wrong criteria, were duplicates, or should otherwise be removed from active quality results.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-21T23:04:49",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "September CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Contact Center",
-            "Dynamics 365 Customer Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=571193"
-        },
-        {
-          "id": 571192,
-          "title": "Dynamics 365 Customer Service: Support Not Applicable answer option for quality evaluation criteria",
-          "description": "Criteria questions now support a Not Applicable answer option. When a question is marked as not applicable, it is excluded from scoring instead of negatively affecting the evaluation score. This helps ensure evaluations remain accurate when a specific criterion does not apply to the case, interaction, or business scenario being reviewed.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-21T23:04:49",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "September CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Contact Center",
-            "Dynamics 365 Customer Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=571192"
-        },
-        {
-          "id": 571191,
-          "title": "Dynamics 365 Customer Service: Detailed quality evaluation score breakdown",
-          "description": "Evaluation details now include a scoring breakdown at the overall, section, and question level. Users can see how the final evaluation score was calculated, including how individual question outcomes contribute to section scores and the overall score. This improves transparency, helps quality teams validate results, and makes it easier to identify areas for coaching, calibration, and process improvement.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-21T23:04:49",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "September CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Contact Center",
-            "Dynamics 365 Customer Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=571191"
-        },
-        {
-          "id": 571300,
-          "title": "Dynamics 365 Field Service: Manage rental service demand with work order requests",
-          "description": "Rental organizations need to coordinate commercial rental activity, equipment availability, asset condition, and service execution across multiple teams and applications. Service needs can arise while equipment is in stock, in transit, at a customer site, or being returned, but those needs don’t always require an immediate work order.\nThis feature connects rental operations in Dynamics 365 Finance and Supply Chain Management with Dynamics 365 Field Service by introducing fleet items and work ord",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-17T23:00:45",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "December CY2027",
-          "preview_date": "October CY2026",
-          "products": [
-            "Dynamics 365 Field Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=571300"
-        },
-        {
-          "id": 571298,
-          "title": "Microsoft Teams: Customize blocked file extensions for Weaponizable File Protection",
-          "description": "Microsoft Teams is expanding admin controls for Weaponizable File Protection. Administrators will be able to customize which file types are blocked in Teams to align with their organization's security requirements or continue using the Microsoft-recommended default list. This added flexibility helps organizations tailor file protection policies while maintaining a secure collaboration environment.",
-          "status": "Rolling out",
-          "change_type": "updated",
-          "created": "2026-09-16T22:57:03",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "December CY2026",
-          "preview_date": "",
-          "products": [
-            "Microsoft Teams"
-          ],
-          "platforms": [
-            "Android",
-            "Desktop",
-            "iOS",
-            "Mac",
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Targeted Release"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=571298"
-        },
-        {
-          "id": 570860,
-          "title": "Dynamics 365 Field Service: Automatically complete Project Tasks when field work is finished",
-          "description": "Keep project plans aligned with field execution by automatically completing a linked Project Task when its Work Order is completed.\nWhen project work is carried out through Field Service, the Work Order often represents the execution of a specific Project Task. With this capability, organizations can configure Work Order Types so that completing the Work Order also completes the associated Project Task.\nAvailability\n\n\n\nField\nValue\n\n\n\n\nRelease Channel\nNot applicable\n\n\nVersion\n3.0.3606.9\n\n\nApplies",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-16T22:57:03",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "November CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Field Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570860"
-        },
-        {
-          "id": 570855,
-          "title": "Dynamics 365 Field Service: Bring project material plans into field execution",
-          "description": "When the Field Service and Project Operations integration is enabled, material estimates created in a project plan can now create connected Work Order Products on the related Field Service work order. This allows project-planned materials to flow into Field Service without requiring project and field teams to recreate material lines, keeping both teams aligned on the same material plan.\nAs before, Work Order Products can create material estimates when materials are added from Field Service durin",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-09-16T22:57:03",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "November CY2026",
-          "preview_date": "",
-          "products": [
-            "Dynamics 365 Field Service"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570855"
-        },
-        {
-          "id": 561208,
-          "title": "Microsoft Purview: Data Lifecycle Management – Archive SharePoint files under retention",
-          "description": "We are introducing file archiving support in SharePoint Online, utilizing this feature administrators can seamlessly include archiving actions within their existing data retention policies. This means that, in addition to keeping or deleting data, admins can now leverage Purview DLM to archive files according to organizational requirements, ensuring comprehensive governance across all stages of the content lifecycle in SharePoint Online. Retention based file archiving moves inactive content to l",
-          "status": "Rolling out",
-          "change_type": "updated",
-          "created": "2026-05-05T23:00:02",
-          "modified": "2026-12-04T00:17:04",
-          "ga_date": "December CY2026",
-          "preview_date": "September CY2026",
-          "products": [
-            "Microsoft Purview"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=561208"
         }
       ],
-      "total_updates": 88,
+      "total_updates": 47,
       "error": null
     }
   },
