@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-15T11:05:39.952836Z",
+  "generated_at": "2026-12-16T11:04:54.514896Z",
   "window_hours": 48,
   "sources": {
     "youtube": {
       "overlanding": [
         {
-          "creator": "Life Style Overland",
-          "handle": "@LifeStyleOverland",
-          "channel_id": "UCJSHfhZHP8-iChAVCrXWTyA",
+          "creator": "This Story Till Now",
+          "handle": "@ThisStoryTillNow",
+          "channel_id": "UC_QteyvNZKtK5qPWlPbrl-Q",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Ozark Overland Adventure",
+          "handle": "@OzarkOverlandAdventures",
+          "channel_id": "UCgbmZmCWIzOwKzAN-0UaWHg",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Casey 250",
+          "handle": "@Casey250",
+          "channel_id": "UCaE68iLdChFimyvhXy2XPWA",
           "videos": [],
           "error": null
         },
@@ -15,34 +29,6 @@
           "creator": "TrailRecon",
           "handle": "@TrailRecon",
           "channel_id": "UCEEgz9PD6iTRSB0VXNbWvRw",
-          "videos": [
-            {
-              "title": "Stopped Dead in Our Tracks",
-              "url": "https://www.youtube.com/watch?v=Q9FFnQ-4oXo",
-              "published": "2026-12-13T15:00:33Z",
-              "description": "Ten days across California, Arizona, and Nevada chasing the boom-and-bust history of the desert and it didn't take long for the trail to push back.\n\nIn Episode 1 of this Recon America series, my buddy Shaun from The Story Till Now and I kick things off in Anza-Borrego. Before we even finish lunch at the Impossible Railroad, we end up winching three college students' rental minivan off a rock. From there, we check out the old Dolomite Marble Mine, wind through the folded canyon walls of Canyon Si"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "LetsGetLost",
-          "handle": "@LetsGetLost",
-          "channel_id": "UCwiFE-kz0FZR8JJv3DTlocQ",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "VentureToRoam",
-          "handle": "@VentureToRoam",
-          "channel_id": "UCfAtRPIM8OOVhyVXWHnvaIQ",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "This Story Till Now",
-          "handle": "@ThisStoryTillNow",
-          "channel_id": "UC_QteyvNZKtK5qPWlPbrl-Q",
           "videos": [],
           "error": null
         },
@@ -61,16 +47,37 @@
           "error": null
         },
         {
-          "creator": "Ozark Overland Adventure",
-          "handle": "@OzarkOverlandAdventures",
-          "channel_id": "UCgbmZmCWIzOwKzAN-0UaWHg",
+          "creator": "Lil and Jake",
+          "handle": "@lilandjake",
+          "channel_id": "UCI5nuVPmxCt4VwSprm-gpAg",
+          "videos": [
+            {
+              "title": "Buying The Worlds Best Overlanding Vehicle",
+              "url": "https://www.youtube.com/watch?v=BAhhTRSYDX8",
+              "published": "2026-12-16T06:00:01Z",
+              "description": "We bought our DREAM touring rig!\n\nBuy a Bogged hat at https://www.lilandjake.com\nExplore Our Gear page at https://www.lilandjake.com/our-gear \n\nDon’t forget to LIKE, SUBSCRIBE and JOIN the Bogged Squad for exclusive videos if you enjoyed this and want to see more!\n\nLil & Jake ✌🏽✌🏽\n\nJoin the BOGGED SQUAD membership Join this channel at \nhttps://www.youtube.com/channel/UCI5nuVPmxCt4VwSprm-gpAg/join\n\nFOLLOW US ON OUR SOCIALS \nEMAIL • hello.lilandjake@gmail.com\nINSTAGRAM • https://www.instagram.com/"
+            }
+          ],
+          "error": null
+        },
+        {
+          "creator": "VentureToRoam",
+          "handle": "@VentureToRoam",
+          "channel_id": "UCfAtRPIM8OOVhyVXWHnvaIQ",
           "videos": [],
           "error": null
         },
         {
-          "creator": "Lil and Jake",
-          "handle": "@lilandjake",
-          "channel_id": "UCI5nuVPmxCt4VwSprm-gpAg",
+          "creator": "Life Style Overland",
+          "handle": "@LifeStyleOverland",
+          "channel_id": "UCJSHfhZHP8-iChAVCrXWTyA",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "LetsGetLost",
+          "handle": "@LetsGetLost",
+          "channel_id": "UCwiFE-kz0FZR8JJv3DTlocQ",
           "videos": [],
           "error": null
         },
@@ -78,13 +85,6 @@
           "creator": "Craving.Outdoors",
           "handle": "@Craving.Outdoors",
           "channel_id": "UCzHx4YhJTwZ_HG_D-Q1lpSA",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "Casey 250",
-          "handle": "@Casey250",
-          "channel_id": "UCaE68iLdChFimyvhXy2XPWA",
           "videos": [],
           "error": null
         }
@@ -98,9 +98,9 @@
           "error": null
         },
         {
-          "creator": "Matthew Devaney",
-          "handle": "@MatthewDevaney",
-          "channel_id": "UCuBK42yA0I1sfmsZTCL_t2w",
+          "creator": "Bright Ideas Agency",
+          "handle": "@brightideasagency",
+          "channel_id": "UCnv9vvr7tQVQ07iSe4rZgWQ",
           "videos": [],
           "error": null
         },
@@ -119,13 +119,6 @@
           "error": null
         },
         {
-          "creator": "April Dunnam",
-          "handle": "@AprilDunnam",
-          "channel_id": "UCz_x76EBX5UXsV27drGNh6w",
-          "videos": [],
-          "error": null
-        },
-        {
           "creator": "Reza Dorrani",
           "handle": "@RezaDorrani",
           "channel_id": "UCvBYTqRx-n_8KzFO0MJlUVw",
@@ -133,17 +126,10 @@
           "error": null
         },
         {
-          "creator": "Daniel Anderson",
-          "handle": "@DanielAndersonAU",
-          "channel_id": "UCsYYpxfrYrZaKwFPGM7shtQ",
-          "videos": [
-            {
-              "title": "Full Course: Build a Custom Copilot Agent for Your Staff Handbook",
-              "url": "https://www.youtube.com/watch?v=ZQUFrEJ8FPg",
-              "published": "2026-12-14T05:49:54Z",
-              "description": "Get the free Ask HQ kit with my agent instructions, call-out quote skill and build guide → https://danielanderson.io/askhq#kit\n\nI’ll show you how to build a custom Copilot agent for your staff handbook using the procedures, SOPs and price sheets you already have in SharePoint.\n\nI’ve seen this pitched to small businesses for $1,500 up front, plus $250 a month to keep it up to date. In this masterclass, I build Ask HQ from scratch in Microsoft 365 Copilot using Agent Builder.\n\nWhen I ask how to ap"
-            }
-          ],
+          "creator": "April Dunnam",
+          "handle": "@AprilDunnam",
+          "channel_id": "UCz_x76EBX5UXsV27drGNh6w",
+          "videos": [],
           "error": null
         },
         {
@@ -157,6 +143,20 @@
           "creator": "Sean Astrakhan",
           "handle": "@Untethered365",
           "channel_id": "UCEYgG-Fw0ghmP1Vnw_M3oGQ",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Daniel Anderson",
+          "handle": "@DanielAndersonAU",
+          "channel_id": "UCsYYpxfrYrZaKwFPGM7shtQ",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Matthew Devaney",
+          "handle": "@MatthewDevaney",
+          "channel_id": "UCuBK42yA0I1sfmsZTCL_t2w",
           "videos": [],
           "error": null
         },
@@ -194,20 +194,6 @@
           "channel_id": "UCoDxmKfgtkGeXezviLXUGIw",
           "videos": [],
           "error": null
-        },
-        {
-          "creator": "Bright Ideas Agency",
-          "handle": "@brightideasagency",
-          "channel_id": "UCnv9vvr7tQVQ07iSe4rZgWQ",
-          "videos": [
-            {
-              "title": "Work IQ or Microsoft Graph: Who Pays When AI Reads Your Data?",
-              "url": "https://www.youtube.com/watch?v=0stS1Z208WQ",
-              "published": "2026-12-14T11:00:37Z",
-              "description": "Work IQ gives Microsoft a billed route for AI tools like Claude and ChatGPT into your Microsoft 365 data, but Microsoft Graph is still open at no extra charge. Google, Salesforce and Atlassian have each put new rules or prices on that kind of access, and I look at what it means for your AI plans.\n\n➡️ Do you need help with your Microsoft 365 Copilot adoption or other digital transformation? Get in touch https://brightideasagency.com/engage?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign="
-            }
-          ],
-          "error": null
         }
       ],
       "fabric_powerbi": [
@@ -217,10 +203,10 @@
           "channel_id": "UCcfngi7_ASuo5jdWX0bNauQ",
           "videos": [
             {
-              "title": "Make Power BI Report on brand they said...",
-              "url": "https://www.youtube.com/shorts/_47DRtk5ImM",
-              "published": "2026-12-13T13:57:31Z",
-              "description": "And now, with AI skills and agents, you don't even need to execute the process yourself.\nYou only define the rules.  \n\n2 things necessary to make this work:\n- Resist the temptation to use default skills and put serious effort in the setup. The default skills are \"ok\" so they will result in \"ok\" reports. For many organizations that's good enough and (maybe) even better than what they had before. If you want truly valuable reports the majority of the work needs to go in the setup. \n- To build a go"
+              "title": "The Security Risk Behind Vibe-Coded Fabric Apps",
+              "url": "https://www.youtube.com/watch?v=bgGgQtLtLUs",
+              "published": "2026-12-15T12:07:02Z",
+              "description": "Fabric apps make it easy to build applications on top of your data, but is your data safe? In this video, I show how a simple vibe-coded app can send employee names, emails and salaries to an external service. We look at the code behind it, test outbound access protection, and explore why you should still watch out with vibe-coded fabric apps.\n\nSee Fabric Apps examples https://datatraining.io/fabric-apps\n\n👉 Need help with Fabric, AI or Power BI development? Talk to us: \nFabric: https://datatrain"
             }
           ],
           "error": null
@@ -240,10 +226,68 @@
           "error": null
         },
         {
+          "creator": "RADACAD",
+          "handle": "@RADACAD",
+          "channel_id": "UCsOfIwAXj1fT6LDqEDEAb4g",
+          "videos": [
+            {
+              "title": "Fabric IQ Explained: What It Is and Why You Should Care",
+              "url": "https://www.youtube.com/watch?v=T0dBHcBjybM",
+              "published": "2026-12-15T18:44:49Z",
+              "description": "Your data speaks in tables and columns. Your business speaks in customers, shipments and assets. Fabric IQ is how Microsoft Fabric bridges that gap, so people and AI agents can understand your data in the language of your business. In this video I explain what Fabric IQ is, how it fits into Microsoft IQ, what is inside it, and why you should care.\n\nThe main source for this video is the Microsoft Learn overview: https://learn.microsoft.com/en-us/fabric/iq/overview\nIf you work with Power BI, Fabri"
+            }
+          ],
+          "error": null
+        },
+        {
+          "creator": "Guy in a Cube",
+          "handle": "@GuyInACube",
+          "channel_id": "UCFp1vaKzpfvoGai0vE5VJ0w",
+          "videos": [
+            {
+              "title": "I Watched Excel HAMMER a Power BI Semantic Model",
+              "url": "https://www.youtube.com/watch?v=cpFDYr5E2hI",
+              "published": "2026-12-15T14:45:08Z",
+              "description": "If you've ever wondered why Excel users seem to hammer your Power BI capacity, this video is for you. I'll walk through what PivotTables, Connected Tables, and Cube formulas are actually doing behind the scenes against a Power BI semantic model, how MDX and DAX show up in query workloads, and where performance can start to break down. You'll also see how DAX Studio helps uncover what's happening and how a simple VBA-driven parameter experience can turn Excel into a report-like interface.\n\n✅ KEY "
+            }
+          ],
+          "error": null
+        },
+        {
           "creator": "Power BI Tips",
           "handle": "@PowerBITips",
           "channel_id": "UCPwPrIpZwlfIKcoUpRwl9OQ",
           "videos": [
+            {
+              "title": "F0 Change Capacity Planning - Ep.589 - Power BI tips",
+              "url": "https://www.youtube.com/watch?v=V-Kr6UN58LQ",
+              "published": "2026-12-16T02:47:21Z",
+              "description": "News\nGitHub Commits is out of Control - https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/\n\nhttps://grok.com/news/reinvent-the-sdlc-around-superintelligence\n\nhttps://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/agentic-analytics-launcher-from-power-bi-desktop-with-vs-code/5438369\n\nhttps://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/share-ontologies-across-organizations-with-iq-sharing-preview/"
+            },
+            {
+              "title": "586 - I scraped a site and the agent built the model",
+              "url": "https://www.youtube.com/shorts/_svYGHWeksY",
+              "published": "2026-12-15T18:32:50Z",
+              "description": "586 - I scraped the conference site and had the agent turn it into CSV and JSON. It built the semantic model with the relationships already in place. Then I asked it to put the session builder on top.\n\nhttps://buff.ly/36GxKq3\n\n#powerbi #semanticmodel #agents #fabric"
+            },
+            {
+              "title": "586 - Desktop Bridge and a simple prompt still fail",
+              "url": "https://www.youtube.com/shorts/IkSQg9ZWt-E",
+              "published": "2026-12-15T16:32:46Z",
+              "description": "586 - Desktop Bridge plus Skills for Fabric still falls flat on a one-line prompt. Neon or Opus won't save a thin ask. The real question is what you hand the agent before it builds.\n\nhttps://buff.ly/36GxKq3\n\n#powerbi #prompting #agents #fabric"
+            },
+            {
+              "title": "586 - We've had 7 months of agent-built Power BI reports",
+              "url": "https://www.youtube.com/shorts/fB7Sqy9cb9o",
+              "published": "2026-12-15T15:06:17Z",
+              "description": "586 - Only 7 months in with Desktop Bridge and Skills for Fabric. Two client calls this week both got the same warning: whatever we say today will look different soon. The report-building side is that new.\n\nhttps://buff.ly/36GxKq3\n\n#powerbi #desktopbridge #fabric #agents"
+            },
+            {
+              "title": "586 - The agent built a 4-page Power BI report",
+              "url": "https://www.youtube.com/shorts/V6hDYv14yrA",
+              "published": "2026-12-15T13:32:16Z",
+              "description": "586 - Talked the agent through background images and the scrim sizes. It wrote the layout coordinates and built a full 4-page Power BI report from that. Still needs a review, and the workflow already feels better.\n\nhttps://buff.ly/36GxKq3\n\n#powerbi #agents #reportbuilding #fabric"
+            },
             {
               "title": "586 - DAX Bench has models at 95 percent accuracy",
               "url": "https://www.youtube.com/shorts/2bR_ahM7KqU",
@@ -267,62 +311,89 @@
               "url": "https://www.youtube.com/shorts/v9yJBOiiUZE",
               "published": "2026-12-14T13:32:33Z",
               "description": "585 - The same general agent can build a Python notebook and a full web app. Mine has a skill router in the instructions. It decides when Project Osmos or fntk should run, so I never have to say use the modeling skill.\n\nhttps://buff.ly/WokK52N\n\n#aiagents #notebooks #projectosmos #webapps"
-            },
-            {
-              "title": "585 - My only chat prompt is Master sequence in Notion",
-              "url": "https://www.youtube.com/shorts/EJ0deHpwOP8",
-              "published": "2026-12-13T18:31:45Z",
-              "description": "585 - The only line in my chat is read Master sequence for Project X in Notion. It already knows the lakehouse schema to open and what work is finished. I type go, and it picks up from the last page.\n\nhttps://buff.ly/WokK52N\n\n#notion #prompts #lakehouse #aiagents"
-            },
-            {
-              "title": "585 - Ask your agent to document every notebook cell",
-              "url": "https://www.youtube.com/shorts/uvyZJfYlgEg",
-              "published": "2026-12-13T16:31:12Z",
-              "description": "585 - I had an old notebook with weak notes, so I told the agent to drop a markdown cell in front of every function. It rebuilt the headers so the outline stays readable. After that, losing the original prompts worries me a lot less.\n\nhttps://buff.ly/WokK52N\n\n#notebooks #markdown #documentation #aiagents"
-            },
-            {
-              "title": "585 - I never save the prompts that built the notebook",
-              "url": "https://www.youtube.com/shorts/uMtLlvCd9sU",
-              "published": "2026-12-13T15:04:19Z",
-              "description": "585 - I almost never save the original prompts anymore. Someone builds a notebook with an agent and then leaves. In app work and in data work, I keep finding the same answer sitting in the code.\n\nhttps://buff.ly/WokK52N\n\n#prompts #notebooks #documentation #aiagents"
-            },
-            {
-              "title": "585 - Who owns a notebook an agent built?",
-              "url": "https://www.youtube.com/shorts/ZLhPTgQZfqg",
-              "published": "2026-12-13T13:31:49Z",
-              "description": "585 - Who owns a notebook an agent built? I now expect the prompts and the project brief to come with it. If that person vanishes, the next one still needs to know whether Project Osmos did the work.\n\nhttps://buff.ly/WokK52N\n\n#notebooks #prompts #projectosmos #aiagents"
             }
           ],
-          "error": null
-        },
-        {
-          "creator": "Guy in a Cube",
-          "handle": "@GuyInACube",
-          "channel_id": "UCFp1vaKzpfvoGai0vE5VJ0w",
-          "videos": [
-            {
-              "title": "Power Query can now generate Excel dashboards directly from Dataflow Gen2 🤯 #powerquery #excel",
-              "url": "https://www.youtube.com/shorts/FLrMRMGF8-0",
-              "published": "2026-12-13T15:00:34Z",
-              "description": "📢 Join a community of data professionals: https://guyinacube.com/memberships\n\nLET'S CONNECT!\n- Official website: https://guyinacube.com\n- LinkedIn: https://www.linkedin.com/company/guyinacube\n- X: http://twitter.com/guyinacube\n- Facebook: http://www.facebook.com/guyinacube\n- Bluesky: https://bsky.app/profile/guyinacube.bsky.social\n\n#GuyInACube #PowerBI #MicrosoftFabric"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "RADACAD",
-          "handle": "@RADACAD",
-          "channel_id": "UCsOfIwAXj1fT6LDqEDEAb4g",
-          "videos": [],
           "error": null
         }
       ],
       "ai": [
         {
+          "creator": "NateBJones",
+          "handle": "@NateBJones",
+          "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+          "videos": [
+            {
+              "title": "Why The AI Your Company Gave You Feels So Bad.",
+              "url": "https://www.youtube.com/watch?v=oFqTwZolwws",
+              "published": "2026-12-15T15:00:03Z",
+              "description": "Using AI every day at work can still leave you far behind people with your job at other companies. Here's how to tell whether your company's Copilot, Gemini or Claude setup is limiting what you think AI can do, and how to keep learning anyway.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/ai-at-work-falling-behind?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=ai-at-work-falling-behind-launch&amp;utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the A"
+            },
+            {
+              "title": "Don't be an AI meat proxy 🤖 #ai #coding #tech",
+              "url": "https://www.youtube.com/shorts/yFzWBOODNLk",
+              "published": "2026-12-14T15:00:26Z",
+              "description": "Stop acting as a meat proxy between your AI agents and production code! Learn how to maintain human agency in your workflow.\n\nWhen you delegate development to autonomous systems, it is tempting to let the software run unchecked. However, becoming a meat proxy means you are simply rubber-stamping changes without true oversight. This video breaks down why you must retain control over system decisions to ensure your code remains secure and functional.\n\nWe explore the dangers of automated agent work"
+            }
+          ],
+          "error": null
+        },
+        {
+          "creator": "Chase AI",
+          "handle": "@ChaseAI",
+          "channel_id": "UCoy6cTJ7Tg0dqS-DI-_REsA",
+          "videos": [
+            {
+              "title": "Claude Just Gave Everyone Their Own Jarvis (Master It In 7 Minutes)",
+              "url": "https://www.youtube.com/watch?v=rhnN-UX8SOc",
+              "published": "2026-12-16T01:31:35Z",
+              "description": "⚡Master Codex + Claude Code: https://chaseai.io/plus\n🔥FREE community: https://chaseai.io/community\n💻Get 1:1 help: https://chaseai.io\n\nIn this video I test out Claude Code’s new voice mode and walk through five ways to use it. I ask Claude to build a website, an interactive game, and a one-pager in a single call, then switch tabs and talk through a redesign while I’m looking at the page. I also try interrupting Claude mid-sentence, change its voice and playback speed, and see how it handles a con"
+            },
+            {
+              "title": "I'm Begging You, Watch This Before You Switch AI Models",
+              "url": "https://www.youtube.com/watch?v=1I2_bRY01Cw",
+              "published": "2026-12-14T23:23:33Z",
+              "description": "⚡Master Codex + Claude Code: https://chaseai.io/plus\n🔥FREE community: https://chaseai.io/community\n💻Get 1:1 help: https://chaseai.io\n\nIn this video I put GPT-6.3 Astra, Claude Fable 5.2, and Gemini 4 Neon head to head in five blind tests, all on high effort. I pick a winner in each round before I see the model names, runtimes, or costs. I also break down the benchmarks and share which model I’d pay for after using all three every day.\n\n⏱️ Timestamps\n0:00 Intro\n1:11 API Pricing and Cached Tokens\n"
+            }
+          ],
+          "error": null
+        },
+        {
+          "creator": "Nate Herk",
+          "handle": "@NateHerk",
+          "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+          "videos": [
+            {
+              "title": "I Tested ChatGPT's Skydive. What You Need to Know.",
+              "url": "https://www.youtube.com/watch?v=eDxivJuAP6k",
+              "published": "2026-12-15T15:57:46Z",
+              "description": "FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=skydive&amp;sl=yt_skydive\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=skydive&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=skydive&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools💻\nFR"
+            },
+            {
+              "title": "Instant Outbound Campaigns That Actually Work (Here's Why...)",
+              "url": "https://www.youtube.com/shorts/jkyNtE7BXlc",
+              "published": "2026-12-14T18:35:15Z",
+              "description": "Build instant outbound campaigns for any industry, niche, or city here:\n\nhttps://clay.link/7mwj0gJ\n\nSponsored by Clay"
+            },
+            {
+              "title": "The AI Business I'd Start in 2027 With $0",
+              "url": "https://www.youtube.com/watch?v=A7vPE_5yWxE",
+              "published": "2026-12-14T17:02:39Z",
+              "description": "FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=ai-services-opportunity-2027&amp;sl=yt_ai-services-opportunity-2027\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=ai-services-opportunity-2027&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=ai-services-opp"
+            }
+          ],
+          "error": null
+        },
+        {
           "creator": "Alex Finn",
           "handle": "@AlexFinn",
           "channel_id": "UCfQNB91qRP_5ILeu_S_bSkg",
           "videos": [
+            {
+              "title": "It's over. ChatGPT Skydive is AGI.",
+              "url": "https://www.youtube.com/watch?v=8V-f9Eka0rM",
+              "published": "2026-12-15T23:43:34Z",
+              "description": "ChatGPT Skydive is AGI. Here's how it works\n\nJoin the Vibe Coding Academy: https://www.skool.com/vibe-coding-academy\n\nFollow my Instagram! http://instagram.com/alexfinnai\nMASSIVE database of AI agent use cases: https://agentusecases.ai/\nSign up for my free newsletter: https://www.shipitweekly.com/\nFollow my X: https://x.com/AlexFinn\nHenry Intelligent Machines (my new startup): https://meethenry.ai\nMy $300k/yr AI app: https://www.creatorbuddy.io/\n\nTimestamps:\n0:00 Intro\n1:52 What is Skydive\n2:32 "
+            },
             {
               "title": "ChatGPT Skydive is the insane product release ever",
               "url": "https://www.youtube.com/watch?v=SL9NDZG7K84",
@@ -333,23 +404,51 @@
           "error": null
         },
         {
-          "creator": "NateBJones",
-          "handle": "@NateBJones",
-          "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+          "creator": "Simon Scrapes",
+          "handle": "@SimonScrapes",
+          "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
           "videos": [
             {
-              "title": "Don't be an AI meat proxy 🤖 #ai #coding #tech",
-              "url": "https://www.youtube.com/shorts/yFzWBOODNLk",
-              "published": "2026-12-14T15:00:26Z",
-              "description": "Stop acting as a meat proxy between your AI agents and production code! Learn how to maintain human agency in your workflow.\n\nWhen you delegate development to autonomous systems, it is tempting to let the software run unchecked. However, becoming a meat proxy means you are simply rubber-stamping changes without true oversight. This video breaks down why you must retain control over system decisions to ensure your code remains secure and functional.\n\nWe explore the dangers of automated agent work"
-            },
-            {
-              "title": "Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)",
-              "url": "https://www.youtube.com/watch?v=AXOGHQcxBY0",
-              "published": "2026-12-13T17:00:19Z",
-              "description": "AI formal verification is moving fast, from a Lean proof of the Riemann hypothesis to AWS Project C2. Before it can check your business software, someone at your company has to state the rules it checks.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/ai-formal-verification?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=ai-formal-verification-launch&amp;utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjon"
+              "title": "Claude Just Made Video Editors Optional",
+              "url": "https://www.youtube.com/watch?v=TBDy_Wi40xw",
+              "published": "2026-12-14T16:30:37Z",
+              "description": "Sponsored by Higgsfield, grab my workflow for free: https://higgsfield.ai/ab/suapwq \n\nScale Your Output with AI: https://skool.com/scrapes\nDon't miss the next build - https://www.youtube.com/@simonscrapes?sub_confirmation=1\n\nHow to set up short-form templates for a personal brand and a product in one afternoon, using Claude and the Higgsfield MCP, then scale the ones that work. I set myself a test: one Higgsfield Ultra plan, 3,000 credits, a timer and two brands, Simon Scrapes and RankSpot. We g"
             }
           ],
+          "error": null
+        },
+        {
+          "creator": "AI Daily Brief",
+          "handle": "@AIDailyBrief",
+          "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
+          "videos": [
+            {
+              "title": "How OpenAI Astra 6.3 Changes AI Building",
+              "url": "https://www.youtube.com/watch?v=6pXrp2Kvqsw",
+              "published": "2026-12-15T19:00:09Z",
+              "description": "A cheaper and more capable OpenAI flagship shifts the conversation toward cost per outcome and native video and audio understanding. NLW explores GPT-6.3 Astra's benchmark results, the new persistent mode, and early reviews from Every, Matt Shumer, Theo, and Riley Brown. Topics along the way include the debate over how much token spend sits behind viral game demos, new usage limits, and what native video understanding means for creators.\n\nThe AI Daily Brief helps you understand the most importan"
+            },
+            {
+              "title": "An AI Pause is Getting More Likely",
+              "url": "https://www.youtube.com/watch?v=5VgrjHYNEqA",
+              "published": "2026-12-15T14:00:10Z",
+              "description": "Talk of pausing AI is moving from the margins to the center, with lab leaders now floating specific limits on the pace of the frontier. NLW breaks down Dario Amodei's pacing proposals, OpenAI's call for a stopping point based on perplexity, Microsoft's push for public sector control of frontier research, and Ben Horowitz's shift away from pure acceleration. Topics along the way include the history of pause debates since the 2023 open letter, new California safety bills, and why China's stance on"
+            }
+          ],
+          "error": null
+        },
+        {
+          "creator": "John Savill's Technical Training",
+          "handle": "@NTFAQGuy",
+          "channel_id": "UCpIn7ox7j7bH_OFj7tYouOQ",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Dewain Robinson",
+          "handle": "@DewainRobinson",
+          "channel_id": "UCSxb0EDb5vw4pRcgW0hQ8Ug",
+          "videos": [],
           "error": null
         },
         {
@@ -357,6 +456,12 @@
           "handle": "@PaulJLipsky",
           "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
           "videos": [
+            {
+              "title": "ChatGPT Skydive Is Truly Insane (How I’m Using It)",
+              "url": "https://www.youtube.com/watch?v=LWGo6K3vrM0",
+              "published": "2026-12-15T19:58:26Z",
+              "description": "Try Hyperagent for free: https://www.hyperagent.com/login?utm_source=youtube&amp;utm_medium=influencer&amp;utm_campaign=PAUL\n\n🔗 This video is sponsored by Hyperagent.\n@Hyperagentapp https://www.youtube.com/@Hyperagentapp\n\nOpenAI's new Skydive feature lets the ChatGPT desktop app control your computer with your voice at the speed of thought. I test it on Gmail, YouTube comment moderation, GarageBand, iPhone Mirroring and even a drone, then cover its limitations and cost.\n\n0:00 Intro\n0:48 Setup an"
+            },
             {
               "title": "Gemini’s Free Personal Agent Just Launched (100% Free)",
               "url": "https://www.youtube.com/watch?v=ne98MuoA4T4",
@@ -371,104 +476,126 @@
             }
           ],
           "error": null
-        },
-        {
-          "creator": "Simon Scrapes",
-          "handle": "@SimonScrapes",
-          "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-          "videos": [
-            {
-              "title": "Claude + Higgsfield Is the Best Way to Make AI Videos",
-              "url": "https://www.youtube.com/watch?v=TBDy_Wi40xw",
-              "published": "2026-12-14T16:30:37Z",
-              "description": "Sponsored by Higgsfield, grab my workflow for free: https://higgsfield.ai/ab/suapwq \n\nScale Your Output with AI: https://skool.com/scrapes\nDon't miss the next build - https://www.youtube.com/@simonscrapes?sub_confirmation=1\n\nHow to set up short-form templates for a personal brand and a product in one afternoon, using Claude and the Higgsfield MCP, then scale the ones that work. I set myself a test: one Higgsfield Ultra plan, 3,000 credits, a timer and two brands, Simon Scrapes and RankSpot. We g"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "Chase AI",
-          "handle": "@ChaseAI",
-          "channel_id": "UCoy6cTJ7Tg0dqS-DI-_REsA",
-          "videos": [
-            {
-              "title": "I'm Begging You, Watch This Before You Switch AI Models",
-              "url": "https://www.youtube.com/watch?v=1I2_bRY01Cw",
-              "published": "2026-12-14T23:23:33Z",
-              "description": "⚡Master Codex + Claude Code: https://chaseai.io/plus\n🔥FREE community: https://chaseai.io/community\n💻Get 1:1 help: https://chaseai.io\n\nIn this video I put GPT-6.3 Astra, Claude Fable 5.2, and Gemini 4 Neon head to head in five blind tests, all on high effort. I pick a winner in each round before I see the model names, runtimes, or costs. I also break down the benchmarks and share which model I’d pay for after using all three every day.\n\n⏱️ Timestamps\n0:00 Intro\n1:11 API Pricing and Cached Tokens\n"
-            },
-            {
-              "title": "GPT 6.3 Astra + C++ = Disgustingly Good AI Videos",
-              "url": "https://www.youtube.com/watch?v=ezoixH2YtUQ",
-              "published": "2026-12-14T02:16:51Z",
-              "description": "🎬Higgsfield: https://higgsfield.ai/ab/rsfbna (Get up to 75% off)\n⚡Master Codex + Claude Code: https://chaseai.io/plus\n🔥FREE community: https://chaseai.io/community\n💻Get 1:1 help: https://chaseai.io\n➡️ C++ starter kit: https://github.com/cth9191/cpp-motion-guide\n⭐ All Prompts: https://github.com/cth9191/cpp-motion-guide/blob/main/WHITEOUT.md\n\nI had GPT-6.3 Astra build me a 3D renderer in C++ for making AI videos. Then I put it up against Blender and Three.js.\n\nI gave Astra the same 12-shot brief "
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "John Savill's Technical Training",
-          "handle": "@NTFAQGuy",
-          "channel_id": "UCpIn7ox7j7bH_OFj7tYouOQ",
-          "videos": [
-            {
-              "title": "What is Hybrid Cryptography?",
-              "url": "https://www.youtube.com/watch?v=M9MIHR2L67s",
-              "published": "2026-12-13T20:59:05Z",
-              "description": "In this video I walk through what hybrid cryptography is and what we need to do!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:26 - Importance of digital trust\n01:08 - Types of cryptography\n02:32 - Importance of math\n03:32 - Quantum computing challenge\n05:53 - The challenge of AI\n06:56 - Hybrid post-quantum cryptography\n08:57 - Crypto-agility\n10:28 - Harvest now, decrypt later\n13:09 - Importance of digital trust\n14:15 - TLS negotiation\n16:02 - Actions to take now\n21:02 - Y2Q, don't "
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "AI Daily Brief",
-          "handle": "@AIDailyBrief",
-          "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "Nate Herk",
-          "handle": "@NateHerk",
-          "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-          "videos": [
-            {
-              "title": "Instant Outbound Campaigns That Actually Work (Here's Why...)",
-              "url": "https://www.youtube.com/shorts/jkyNtE7BXlc",
-              "published": "2026-12-14T18:35:15Z",
-              "description": "Build instant outbound campaigns for any industry, niche, or city here:\n\nhttps://clay.link/7mwj0gJ\n\nSponsored by Clay"
-            },
-            {
-              "title": "The AI Business I'd Start in 2027 With $0",
-              "url": "https://www.youtube.com/watch?v=A7vPE_5yWxE",
-              "published": "2026-12-14T17:02:39Z",
-              "description": "FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=ai-services-opportunity-2027&amp;sl=yt_ai-services-opportunity-2027\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=ai-services-opportunity-2027&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=ai-services-opp"
-            },
-            {
-              "title": "15 Mind Blowing Ways to Use Claude in 2027",
-              "url": "https://www.youtube.com/watch?v=8ccw0DznyRQ",
-              "published": "2026-12-13T15:15:57Z",
-              "description": "6 FREE Clay skills to land your first clients: https://dub.sh/4HTmLIR\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=15-claude-use-cases&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=15-claude-use-cases&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools💻\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "Dewain Robinson",
-          "handle": "@DewainRobinson",
-          "channel_id": "UCSxb0EDb5vw4pRcgW0hQ8Ug",
-          "videos": [],
-          "error": null
         }
       ]
     },
     "newsletters": {
+      "power_platform_dev_weekly": {
+        "name": "Power Platform Dev Weekly",
+        "issue_number": 305,
+        "issue_date": "2026-12-09",
+        "url": "https://www.ppdevweekly.com/p/305",
+        "is_new": false,
+        "sections": {
+          "🥇 Cover Story": [
+            {
+              "title": "Copilot Answer to Action with Interactive UI: Bridge Copilot connector and MCP Apps",
+              "url": "https://suparnatechbasket.wordpress.com/2026/12/04/copilot-connctor-n-mcp-apps/"
+            }
+          ],
+          "💎 Model Driven Apps & Dataverse": [
+            {
+              "title": "Dataverse Ask APIs: Query Your Data in Natural Language",
+              "url": "https://debajmecrm.com/dataverse-ask-api-natural-language-query/?utm_source=feedly&utm_medium=rss&utm_campaign=dataverse-ask-api-natural-language-query"
+            },
+            {
+              "title": "Getting Started with Microsoft Contact Center Intelligence (CCI) and the New Customer Assist Agent",
+              "url": "https://carldesouza.com/getting-started-with-microsoft-contact-center-intelligence-cci-and-the-new-customer-assist-agent/"
+            }
+          ],
+          "🌎 Power Pages": [
+            {
+              "title": "Server Logic in Practice: The Good, the Bad, the Ugly",
+              "url": "https://olashyn.dev/server-logic-the-good-the-bad-the-ugly/"
+            },
+            {
+              "title": "How to Display Party List Fields",
+              "url": "https://himbap.com/blog/?p=4845"
+            }
+          ],
+          "🤖 Copilot": [
+            {
+              "title": "Copilot Studio MCP Apps – Build an Interactive UI",
+              "url": "https://rajeevpentyala.com/2026/11/30/copilot-studio-mcp-apps-build-an-interactive-ui/"
+            },
+            {
+              "title": "How to create Copilot Studio agents with Copilot Cowork",
+              "url": "https://sharepoint247.com/ai/how-to-create-copilot-studio-agents-with-copilot-cowork/"
+            },
+            {
+              "title": "Step by Step | Create and test Dataverse business skills",
+              "url": "https://rajeevpentyala.com/2026/12/04/step-by-step-create-and-test-dataverse-business-skills/"
+            }
+          ],
+          "😎 Power Automate": [
+            {
+              "title": "User or service principal? Choosing the identity for your Power Automate flows",
+              "url": "https://chrisharper.net/user-or-service-principal/"
+            },
+            {
+              "title": "Access Flow Run History within a Record, Revisited with Cloud Flow Run History in Dataverse",
+              "url": "https://linnzawwin.blogspot.com/2026/12/aflow-run-history-within-record-revisited.html"
+            }
+          ],
+          "🔨 Tools & Components": [
+            {
+              "title": "How AI Can Help You Develop Power Platform ToolBox Tools",
+              "url": "https://xrm.al/blog/pptb-tool-development-ai"
+            }
+          ],
+          "👍 Everything else in Power Platform": [
+            {
+              "title": "Building Secure Power Apps Code Apps for Dynamics 365 with Dataverse",
+              "url": "https://www.inogic.com/blog/2026/11/building-secure-power-apps-code-apps-for-dynamics-365-with-dataverse/"
+            }
+          ],
+          "🎮 Other Interesting Articles": [
+            {
+              "title": "How to Create and Use Segment Templates in Dynamics 365 Customer Insights – Journeys",
+              "url": "https://www.inogic.com/blog/2026/11/how-to-create-and-use-segment-templates-in-dynamics-365-customer-insights-journeys/"
+            },
+            {
+              "title": "How to Control Which Dynamics 365 Appointments Sync to Outlook Using XrmToolBox Sync Filter Manager",
+              "url": "https://nishantrana.me/2026/12/08/how-to-control-which-dynamics-365-appointments-sync-to-outlook-using-xrmtoolbox-sync-filter-manager/"
+            }
+          ],
+          "📢 Call for Speakers": [
+            {
+              "title": "Global Power Platform Bootcamp Germany - Online",
+              "url": "https://sessionize.com/global-power-platform-bootcamp-germany-2027/"
+            },
+            {
+              "title": "Global Power Platform & Agent Bootcamp Polish Edition - Online",
+              "url": "https://sessionize.com/gppb2027pl"
+            },
+            {
+              "title": "European Power Platform Conference - Ireland",
+              "url": "https://sessionize.com/eppc27/"
+            }
+          ],
+          "📺 Videos": [
+            {
+              "title": "Turn Your Model-Driven App into a Copilot Agent in Just a Few Clicks",
+              "url": "https://www.youtube.com/watch?v=GGCNaC4unLU"
+            },
+            {
+              "title": "Admin Changes to Managed Apps Built in Cowork!",
+              "url": "https://www.youtube.com/watch?v=XOzeK5L6a34"
+            },
+            {
+              "title": "How to Upload Files with Power Apps Modern Attachments Control",
+              "url": "https://www.youtube.com/watch?v=Jj9SiXSqbJc"
+            }
+          ]
+        },
+        "error": null
+      },
       "power_platform_weekly": {
         "name": "Power Platform Weekly",
         "issue_number": 288,
         "issue_date": "2026-12-14",
         "url": "https://www.ppweekly.com/p/power-platform-weekly-issue-288",
-        "is_new": true,
+        "is_new": false,
         "sections": {
           "📰 Articles": [
             {
@@ -606,116 +733,6 @@
             {
               "title": "Automate Excel With Power Automate — Add, Update & Read Rows",
               "url": "https://www.youtube.com/watch?v=eP8rck5o66E"
-            }
-          ]
-        },
-        "error": null
-      },
-      "power_platform_dev_weekly": {
-        "name": "Power Platform Dev Weekly",
-        "issue_number": 305,
-        "issue_date": "2026-12-09",
-        "url": "https://www.ppdevweekly.com/p/305",
-        "is_new": false,
-        "sections": {
-          "🥇 Cover Story": [
-            {
-              "title": "Copilot Answer to Action with Interactive UI: Bridge Copilot connector and MCP Apps",
-              "url": "https://suparnatechbasket.wordpress.com/2026/12/04/copilot-connctor-n-mcp-apps/"
-            }
-          ],
-          "💎 Model Driven Apps & Dataverse": [
-            {
-              "title": "Dataverse Ask APIs: Query Your Data in Natural Language",
-              "url": "https://debajmecrm.com/dataverse-ask-api-natural-language-query/?utm_source=feedly&utm_medium=rss&utm_campaign=dataverse-ask-api-natural-language-query"
-            },
-            {
-              "title": "Getting Started with Microsoft Contact Center Intelligence (CCI) and the New Customer Assist Agent",
-              "url": "https://carldesouza.com/getting-started-with-microsoft-contact-center-intelligence-cci-and-the-new-customer-assist-agent/"
-            }
-          ],
-          "🌎 Power Pages": [
-            {
-              "title": "Server Logic in Practice: The Good, the Bad, the Ugly",
-              "url": "https://olashyn.dev/server-logic-the-good-the-bad-the-ugly/"
-            },
-            {
-              "title": "How to Display Party List Fields",
-              "url": "https://himbap.com/blog/?p=4845"
-            }
-          ],
-          "🤖 Copilot": [
-            {
-              "title": "Copilot Studio MCP Apps – Build an Interactive UI",
-              "url": "https://rajeevpentyala.com/2026/11/30/copilot-studio-mcp-apps-build-an-interactive-ui/"
-            },
-            {
-              "title": "How to create Copilot Studio agents with Copilot Cowork",
-              "url": "https://sharepoint247.com/ai/how-to-create-copilot-studio-agents-with-copilot-cowork/"
-            },
-            {
-              "title": "Step by Step | Create and test Dataverse business skills",
-              "url": "https://rajeevpentyala.com/2026/12/04/step-by-step-create-and-test-dataverse-business-skills/"
-            }
-          ],
-          "😎 Power Automate": [
-            {
-              "title": "User or service principal? Choosing the identity for your Power Automate flows",
-              "url": "https://chrisharper.net/user-or-service-principal/"
-            },
-            {
-              "title": "Access Flow Run History within a Record, Revisited with Cloud Flow Run History in Dataverse",
-              "url": "https://linnzawwin.blogspot.com/2026/12/aflow-run-history-within-record-revisited.html"
-            }
-          ],
-          "🔨 Tools & Components": [
-            {
-              "title": "How AI Can Help You Develop Power Platform ToolBox Tools",
-              "url": "https://xrm.al/blog/pptb-tool-development-ai"
-            }
-          ],
-          "👍 Everything else in Power Platform": [
-            {
-              "title": "Building Secure Power Apps Code Apps for Dynamics 365 with Dataverse",
-              "url": "https://www.inogic.com/blog/2026/11/building-secure-power-apps-code-apps-for-dynamics-365-with-dataverse/"
-            }
-          ],
-          "🎮 Other Interesting Articles": [
-            {
-              "title": "How to Create and Use Segment Templates in Dynamics 365 Customer Insights – Journeys",
-              "url": "https://www.inogic.com/blog/2026/11/how-to-create-and-use-segment-templates-in-dynamics-365-customer-insights-journeys/"
-            },
-            {
-              "title": "How to Control Which Dynamics 365 Appointments Sync to Outlook Using XrmToolBox Sync Filter Manager",
-              "url": "https://nishantrana.me/2026/12/08/how-to-control-which-dynamics-365-appointments-sync-to-outlook-using-xrmtoolbox-sync-filter-manager/"
-            }
-          ],
-          "📢 Call for Speakers": [
-            {
-              "title": "Global Power Platform Bootcamp Germany - Online",
-              "url": "https://sessionize.com/global-power-platform-bootcamp-germany-2027/"
-            },
-            {
-              "title": "Global Power Platform & Agent Bootcamp Polish Edition - Online",
-              "url": "https://sessionize.com/gppb2027pl"
-            },
-            {
-              "title": "European Power Platform Conference - Ireland",
-              "url": "https://sessionize.com/eppc27/"
-            }
-          ],
-          "📺 Videos": [
-            {
-              "title": "Turn Your Model-Driven App into a Copilot Agent in Just a Few Clicks",
-              "url": "https://www.youtube.com/watch?v=GGCNaC4unLU"
-            },
-            {
-              "title": "Admin Changes to Managed Apps Built in Cowork!",
-              "url": "https://www.youtube.com/watch?v=XOzeK5L6a34"
-            },
-            {
-              "title": "How to Upload Files with Power Apps Modern Attachments Control",
-              "url": "https://www.youtube.com/watch?v=Jj9SiXSqbJc"
             }
           ]
         },
@@ -891,6 +908,701 @@
       "source_url": "https://www.microsoft.com/microsoft-365/roadmap",
       "data_url": "https://www.microsoft.com/releasecommunications/api/v1/m365",
       "items": [
+        {
+          "id": 583100,
+          "title": "Microsoft Agent 365: FinOps - Agent value metrics",
+          "description": "Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:25:33",
+          "modified": "2026-12-16T00:25:33",
+          "ga_date": "April CY2027",
+          "preview_date": "February CY2027",
+          "products": [
+            "Microsoft 365 admin center",
+            "Microsoft Copilot (Microsoft 365)",
+            "Microsoft Copilot Studio",
+            "Microsoft Agent 365"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583100"
+        },
+        {
+          "id": 472031,
+          "title": "Data Loss Prevention- DLP Policy Change Insights with Security Copilot",
+          "description": "Copilot for Security in DLP can summarize DLP policies. This enhancement enables DLP admins to gain insights on coverage of policies viz. location, classifiers and notifications, and more.\nDLP admins can get these insights on all the policies or on few selected policies. They will be able to use prompts to gain deeper level view of how a policy is configured for their digital landscape. This helps them align their data posture on a regular basis and make corrections to policy posture as needed.\n",
+          "status": "Cancelled",
+          "change_type": "updated",
+          "created": "2024-12-20T00:00:02",
+          "modified": "2026-12-16T00:24:58",
+          "ga_date": "September CY2027",
+          "preview_date": "",
+          "products": [
+            "Microsoft Purview"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "GCC",
+            "GCC High",
+            "DoD"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=472031"
+        },
+        {
+          "id": 557180,
+          "title": "Microsoft Teams: Consecutive interpretation in Interpreter",
+          "description": "Consecutive interpretation enables turn-based interpretation for everyone in the meeting. Interpretation happens after each speaker finishes talking, creating a turn-based flow that supports interactive discussions across two languages.",
+          "status": "Launched",
+          "change_type": "updated",
+          "created": "2026-02-13T00:15:26",
+          "modified": "2026-12-16T00:24:48",
+          "ga_date": "May CY2026",
+          "preview_date": "",
+          "products": [
+            "Microsoft Teams",
+            "Microsoft Copilot (Microsoft 365)"
+          ],
+          "platforms": [
+            "Android",
+            "Desktop",
+            "iOS",
+            "Mac"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Targeted Release"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=557180"
+        },
+        {
+          "id": 559609,
+          "title": "Microsoft Teams: Audio announcement for recording and transcription",
+          "description": "Admins can enable a policy that\nplays an audio announcement when recording or transcription starts. This can be\napplied tenant-wide or to specific groups. The announcement helps ensure all\nparticipants are informed and improves accessibility awareness.",
+          "status": "Rolling out",
+          "change_type": "updated",
+          "created": "2026-10-19T23:15:15",
+          "modified": "2026-12-16T00:24:35",
+          "ga_date": "December CY2026",
+          "preview_date": "",
+          "products": [
+            "Microsoft Teams"
+          ],
+          "platforms": [
+            "Android",
+            "Desktop",
+            "iOS",
+            "Mac",
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Targeted Release"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)",
+            "GCC",
+            "GCC High",
+            "DoD"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=559609"
+        },
+        {
+          "id": 560541,
+          "title": "SharePoint: Governance Hub for Site Owners",
+          "description": "Site owners have a critical role to play in ensuring accuracy of site information, including the site's necessity, its owners, members, permissions, and sharing settings. We’re introducing the Governance Hub in Private Preview, a centralized view where site owners can see all pending site governance reviews (inactivity, ownership, attestation) across the sites they own.\nThe dashboard shows required actions, due timelines, and site enforcement status and allows site owners to take action directly",
+          "status": "In development",
+          "change_type": "updated",
+          "created": "2026-04-21T23:00:01",
+          "modified": "2026-12-16T00:24:26",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "SharePoint"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Targeted Release"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=560541"
+        },
+        {
+          "id": 568371,
+          "title": "Microsoft Purview: Data Loss Prevention - Rule-based tagging and auto-resolution of alerts based on business needs of the customer.",
+          "description": "Alert auto-resolution &amp; tagging rules let you tell DLP, in advance, how to handle predictable alerts. You define a rule once, and from then on DLP applies it automatically to every new alert:\n● Resolve alerts you don't need to see - e.g., Low-severity alerts for mail sent only to your trusted partner domains, so they never reach your triage queue.\n● Tag alerts so you can find and route them - e.g., label every alert from your Legal department as a “Business Process”.",
+          "status": "In development",
+          "change_type": "updated",
+          "created": "2026-07-28T22:43:45",
+          "modified": "2026-12-16T00:19:05",
+          "ga_date": "March CY2027",
+          "preview_date": "January CY2027",
+          "products": [
+            "Microsoft Purview"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=568371"
+        },
+        {
+          "id": 571394,
+          "title": "Microsoft Copilot (Microsoft 365): Use Dataverse Business Skills in Sales Agent",
+          "description": "Business Skills are natural language instructions authored and stored in Microsoft Dataverse that teach Sales Agent how work gets done within a specific organization. Business Skills enable organizations to create natural language instructions for Sales Agent to follow, which represent their business processes, policies, and business knowledge. Business skills can represent common sales workflows such as lead qualification, pipeline reviews, account planning, opportunity scoring, account brief c",
+          "status": "Launched",
+          "change_type": "updated",
+          "created": "2026-10-02T22:01:21",
+          "modified": "2026-12-16T00:18:55",
+          "ga_date": "December CY2026",
+          "preview_date": "September CY2026",
+          "products": [
+            "Microsoft Copilot (Microsoft 365)"
+          ],
+          "platforms": [
+            "Desktop",
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=571394"
+        },
+        {
+          "id": 583101,
+          "title": "SharePoint: Prompt Gallery in Copilot",
+          "description": "The Prompt Gallery in Copilot in SharePoint offers ready-to-use prompts for common SharePoint tasks. It helps users get started quickly, discover what Copilot can do across sites, pages, lists, and libraries, and customize prompts to fit their needs.\nUsers can open the Prompt Gallery from the Copilot button in the bottom-right corner of SharePoint or the + button in the Copilot chat pane, then explore prompts across categories such as Create, Edit, Organize, Automate, Find, and Analyze.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:15:09",
+          "modified": "2026-12-16T00:15:09",
+          "ga_date": "January CY2026",
+          "preview_date": "",
+          "products": [
+            "SharePoint",
+            "Microsoft Copilot (Microsoft 365)"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583101"
+        },
+        {
+          "id": 571887,
+          "title": "Microsoft Copilot (Microsoft 365): Copilot Code",
+          "description": "Copilot Code is a new AI-powered coding experience in Microsoft Copilot that helps people turn ideas into working software, starting from the work they already do and building through natural language, grounded in their work by Work IQ. Projects can be published as managed apps on Copilot Managed Runtime with IT in control, and can optionally extend when connected to GitHub repositories and pull requests for review and further development.",
+          "status": "Rolling out",
+          "change_type": "updated",
+          "created": "2026-11-17T18:36:41",
+          "modified": "2026-12-16T00:12:30",
+          "ga_date": "December CY2026",
+          "preview_date": "October CY2026",
+          "products": [
+            "Microsoft Copilot (Microsoft 365)"
+          ],
+          "platforms": [
+            "Android",
+            "Desktop",
+            "iOS",
+            "Mac",
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=571887"
+        },
+        {
+          "id": 576304,
+          "title": "Dynamics 365 Contact Center: Human assist ",
+          "description": "Empower contact center representatives with AI-powered assistance during customer conversations. Human assist analyzes the ongoing interaction and uses your configured knowledge, instructions, and tools to provide contextual suggested responses, resolution guidance, and recommended actions directly within the representative experience.\nRepresentatives can review and modify suggestions before acting, helping them resolve customer needs efficiently while maintaining control of the interaction.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:12:24",
+          "modified": "2026-12-16T00:12:24",
+          "ga_date": "December CY2026",
+          "preview_date": "November CY2026",
+          "products": [
+            "Dynamics 365 Contact Center"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=576304"
+        },
+        {
+          "id": 577175,
+          "title": "Microsoft Viva: Glint - Teams notification customization",
+          "description": "Viva Glint admins can now customize the Microsoft Teams notifications sent for surveys. Admins can edit the title, message, and button label in each survey language and see their changes in a live preview. Teams and email messages stay consistent and match your organization's voice, which helps more employees see the survey and take part.",
+          "status": "Rolling out",
+          "change_type": "updated",
+          "created": "2026-10-21T23:02:10",
+          "modified": "2026-12-16T00:11:29",
+          "ga_date": "December CY2026",
+          "preview_date": "",
+          "products": [
+            "Microsoft Viva"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=577175"
+        },
+        {
+          "id": 579864,
+          "title": "Microsoft Teams: Focus on the conversation while Facilitator in Teams mobile takes the notes, now with speaker attribution",
+          "description": "Use Facilitator in Teams mobile to turn in-person conversations into useful notes and follow-ups with speaker attribution. Start note-taking from your phone and let Facilitator capture and transcribe the ad hoc discussion, with speaker attribution helping distinguish who said what. Facilitator uses the conversation to generate notes, summaries, and follow-up actions, giving you a richer record of the discussion while letting you stay more present in the moment.",
+          "status": "Rolling out",
+          "change_type": "updated",
+          "created": "2026-11-19T00:35:27",
+          "modified": "2026-12-16T00:11:24",
+          "ga_date": "December CY2026",
+          "preview_date": "",
+          "products": [
+            "Microsoft Teams"
+          ],
+          "platforms": [
+            "Android",
+            "iOS"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=579864"
+        },
+        {
+          "id": 579904,
+          "title": "Microsoft Copilot (Microsoft 365): Learning Agent personalization updates",
+          "description": "Learning Agent now personalizes learning for each user. Based on the memory across Teams, chats, emails, meeting transcripts, it provides a personalized homepage and learning experience in the agent.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:11:17",
+          "modified": "2026-12-16T00:11:17",
+          "ga_date": "December CY2026",
+          "preview_date": "November CY2026",
+          "products": [
+            "Microsoft Copilot (Microsoft 365)"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=579904"
+        },
+        {
+          "id": 579908,
+          "title": "Power Automate: Built-in Power Automate credential vault",
+          "description": "Power Automate will introduce a secure, built-in credential store for desktop flows, providing a first-party option for storing and using credentials directly within Power Automate. Makers can securely manage credentials without setting up or maintaining an external credential store, while organizations can continue using existing integrations such as Azure Key Vault and CyberArk.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:11:06",
+          "modified": "2026-12-16T00:11:06",
+          "ga_date": "March CY2027",
+          "preview_date": "January CY2026",
+          "products": [
+            "Power Automate"
+          ],
+          "platforms": [
+            "Desktop"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=579908"
+        },
+        {
+          "id": 579909,
+          "title": "Power Automate: Remote monitoring and controlling of unattended machine runs",
+          "description": "Power Automate will enable users to remotely monitor and control unattended desktop flow runs directly from Power Automate. Users can view the live execution of a desktop flow and remotely interact with the machine when needed, making it easier to troubleshoot issues and manage unattended automations without requiring direct access to the machine.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:10:56",
+          "modified": "2026-12-16T00:10:56",
+          "ga_date": "March CY2027",
+          "preview_date": "January CY2027",
+          "products": [
+            "Power Automate"
+          ],
+          "platforms": [
+            "Desktop"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=579909"
+        },
+        {
+          "id": 580452,
+          "title": "Microsoft Teams: Chat for organizers and presenters in structured meetings and webinars in GCC High and DoD",
+          "description": "Organizers, co-organizers, and presenters can chat privately in a separate chat from attendees. This chat is available to access before, during, and after the event.",
+          "status": "Rolling out",
+          "change_type": "updated",
+          "created": "2026-11-13T23:01:18",
+          "modified": "2026-12-16T00:10:48",
+          "ga_date": "December CY2026",
+          "preview_date": "",
+          "products": [
+            "Microsoft Teams"
+          ],
+          "platforms": [
+            "Desktop",
+            "Mac"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "GCC High",
+            "DoD"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=580452"
+        },
+        {
+          "id": 580459,
+          "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
+          "description": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file content reaches the model, and files containing sensitive information are excluded from external web search. This applies to local uploads, OneDrive and SharePoint files, file links, and cloud attachments, and supports out-of-box and custom ",
+          "status": "In development",
+          "change_type": "updated",
+          "created": "2026-12-11T23:02:19",
+          "modified": "2026-12-16T00:09:13",
+          "ga_date": "March CY2027",
+          "preview_date": "January CY2027",
+          "products": [
+            "Microsoft Purview"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=580459"
+        },
+        {
+          "id": 580463,
+          "title": "Microsoft Dataverse: Support Customer Managed Key (CMK) in Sovereign Clouds",
+          "description": "Customer-managed key (CMK) for Microsoft Dataverse and Power Platform environments will be supported in sovereign clouds. Admins in these clouds can encrypt environment data with their own key, stored in Azure Key Vault, and keep control of key lifecycle operations, including rotation and revocation.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:09:07",
+          "modified": "2026-12-16T00:09:07",
+          "ga_date": "June CY2027",
+          "preview_date": "January CY2027",
+          "products": [
+            "Microsoft Dataverse"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "GCC",
+            "DoD"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=580463"
+        },
+        {
+          "id": 580467,
+          "title": "Dynamics 365 Customer Insights: Enhanced security controls for Customer Insights - Data administrators",
+          "description": "Customer Insights - Data introduces additional administrative controls that allow super administrators to disable selected product features at the environment level. These controls help organizations tailor the capabilities available to users based on their security policies and organizational requirements.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:08:57",
+          "modified": "2026-12-16T00:08:57",
+          "ga_date": "February CY2027",
+          "preview_date": "",
+          "products": [
+            "Dynamics 365 Customer Insights - Data"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=580467"
+        },
+        {
+          "id": 580469,
+          "title": "Dynamics 365 Customer Insights: Make a copy of a Customer Insights - Data environment",
+          "description": "Dynamics 365 Customer Insights - Data introduces application lifecycle management capabilities that enable administrators to copy an existing Customer Insights - Data environment, and edit data sources to keep development, pre-production and production environment configurations aligned while allowing each to use their own appropriate data sources.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:05:39",
+          "modified": "2026-12-16T00:05:39",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "Dynamics 365 Customer Insights - Data"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=580469"
+        },
+        {
+          "id": 580471,
+          "title": "Dynamics 365 Customer Insights: Compare configurations across Customer Insights - Data environments",
+          "description": "Dynamics 365 Customer Insights - Data introduces a configuration comparison report that enables administrators to identify differences between two Customer Insights - Data instances. The report provides a clear view of configuration differences, helping organizations understand and manage consistency across environments.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:05:28",
+          "modified": "2026-12-16T00:05:28",
+          "ga_date": "March CY2027",
+          "preview_date": "",
+          "products": [
+            "Dynamics 365 Customer Insights - Data"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=580471"
+        },
+        {
+          "id": 581736,
+          "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
+          "description": "Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat in their work. The enhanced categories replace the four legacy prompt categories in the Microsoft Copilot Dashboard: \"Ask and find,\" \"Catch up,\" \"Draft and brainstorm\" and \"Other.\"",
+          "status": "Rolling out",
+          "change_type": "updated",
+          "created": "2026-11-30T23:56:15",
+          "modified": "2026-12-16T00:04:06",
+          "ga_date": "December CY2026",
+          "preview_date": "",
+          "products": [
+            "Microsoft Viva",
+            "Microsoft Copilot (Microsoft 365)"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=581736"
+        },
+        {
+          "id": 581738,
+          "title": "Planner: Manual task dependencies for unified plans",
+          "description": "Microsoft Planner is adding manual task dependencies to unified plans, enabling users to define relationships between tasks and understand how work is connected across a plan. Users can create the four standard dependency types: Finish-to-Start, Start-to-Start, Start-to-Finish, and Finish-to-Finish, and visualize dependencies in the Timeline view. In this initial release, task dates do not automatically shift when predecessor dates change. Planner will identify and highlight tasks that violate t",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:03:58",
+          "modified": "2026-12-16T00:03:58",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "Planner"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=581738"
+        },
+        {
+          "id": 581894,
+          "title": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account ",
+          "description": "Organizations can securely deploy AI agents to access and interact with Dataverse data by using enterprise‑managed Microsoft Entra agent identities. This feature enables Entra agent applications  to be provisioned as Dataverse agent application users with dedicated, least‑privileged security roles based on their intended capabilities. This feature ensures agents have only the access required to perform tasks autonomously or on behalf of users.\nBy using identity‑based role assignment and full aud",
+          "status": "Launched",
+          "change_type": "new",
+          "created": "2026-12-16T00:03:35",
+          "modified": "2026-12-16T00:03:35",
+          "ga_date": "March CY2027",
+          "preview_date": "January CY2026",
+          "products": [
+            "Microsoft Copilot (Microsoft 365)",
+            "Microsoft Dataverse"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "GCC",
+            "GCC High",
+            "DoD"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=581894"
+        },
+        {
+          "id": 582055,
+          "title": "Dynamics 365 Contact Center: Orchestrate conversation distribution with natural language playbooks",
+          "description": "Conversation orchestration in Dynamics 365 Contact Center keeps every conversation actively managed throughout its lifecycle, from initiation through resolution. Instead of applying fixed rules at different stages of a conversation journey, conversation orchestration monitors each conversation as conditions evolve, like wait time increases, fast-filling queues, or service representatives going offline, and responds automatically with the right action. For example, administrators can define the i",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:03:16",
+          "modified": "2026-12-16T00:03:16",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "Microsoft Copilot (Microsoft 365)",
+            "Dynamics 365 Contact Center"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "GCC"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582055"
+        },
+        {
+          "id": 582559,
+          "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
+          "description": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot &amp; Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content that has already been classified with matching SITs is excluded from Cowork grounding, even when i",
+          "status": "In development",
+          "change_type": "updated",
+          "created": "2026-12-04T00:17:04",
+          "modified": "2026-12-16T00:03:07",
+          "ga_date": "February CY2027",
+          "preview_date": "January CY2027",
+          "products": [
+            "Microsoft Purview"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582559"
+        },
+        {
+          "id": 583068,
+          "title": "Outlook: Status bar in Outlook for Windows and web ",
+          "description": "Get key information at a glance with the new status bar at the bottom of Outlook. View item and unread counts for the current folder, see your reminder count, and quickly adjust your zoom level—all without leaving your inbox.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-16T00:02:55",
+          "modified": "2026-12-16T00:02:55",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "Outlook"
+          ],
+          "platforms": [
+            "Desktop",
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583068"
+        },
         {
           "id": 579195,
           "title": "Microsoft Purview: Improved Microsoft Purview built-in classifiers",
@@ -1814,7 +2526,7 @@
           "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=577548"
         }
       ],
-      "total_updates": 35,
+      "total_updates": 62,
       "error": null
     }
   },
