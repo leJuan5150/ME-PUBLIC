@@ -1,14 +1,21 @@
 {
-  "generated_at": "2026-12-23T17:42:22.170728Z",
+  "generated_at": "2026-12-24T17:30:53.451846Z",
   "window_hours": 48,
   "sources": {
     "youtube": {
       "overlanding": [
         {
-          "creator": "Life Style Overland",
-          "handle": "@LifeStyleOverland",
-          "channel_id": "UCJSHfhZHP8-iChAVCrXWTyA",
-          "videos": [],
+          "creator": "Ozark Overland Adventure",
+          "handle": "@OzarkOverlandAdventures",
+          "channel_id": "UCgbmZmCWIzOwKzAN-0UaWHg",
+          "videos": [
+            {
+              "title": "What Gear Survived 2026 and What's Changing in 2027",
+              "url": "https://www.youtube.com/watch?v=FvM8n5v5qcw",
+              "published": "2026-12-22T23:00:19Z",
+              "description": "It's time to take a look at what overlanding gear survived 2026 and what changes we are making in 2027.\n\nItems in this video...\nDevos: https://www.devosoutdoor.com/ Use Code OZARKADV for 10% off\n\nMidland: https://midlandradiocorporation.pxf.io/OYqyPZ\n\nCliq Chair: https://link.amazon/B07IgINL4\n\nThor's Lightening: https://thorslightningairsystems.com/discount/MATTCARAMCCLELL?ref=beagfvwt\n\nRollerCam: https://link.amazon/B00rhwVZh\n\n3W Floorliners: https://link.amazon/B0367o8gV\n\nIceCo: https://icecof"
+            }
+          ],
           "error": null
         },
         {
@@ -23,6 +30,12 @@
           "handle": "@ThisStoryTillNow",
           "channel_id": "UC_QteyvNZKtK5qPWlPbrl-Q",
           "videos": [
+            {
+              "title": "Caught in a storm in the Sherp",
+              "url": "https://www.youtube.com/shorts/GfY6lFCum-s",
+              "published": "2026-12-23T21:02:36Z",
+              "description": "The lake looked calm from shore. Halfway across in the Sherp, I was looking for calmer water on the other side. Full Narnia trip on YouTube at The Story Till Now. #Sherp #Narnia #OffRoad"
+            },
             {
               "title": "I spotted someone on the drone",
               "url": "https://www.youtube.com/shorts/2Fw-JVkYJmg",
@@ -40,20 +53,6 @@
           "error": null
         },
         {
-          "creator": "Ozark Overland Adventure",
-          "handle": "@OzarkOverlandAdventures",
-          "channel_id": "UCgbmZmCWIzOwKzAN-0UaWHg",
-          "videos": [
-            {
-              "title": "What Gear Survived 2026 and What's Changing in 2027",
-              "url": "https://www.youtube.com/watch?v=FvM8n5v5qcw",
-              "published": "2026-12-22T23:00:19Z",
-              "description": "It's time to take a look at what overlanding gear survived 2026 and what changes we are making in 2027.\n\nItems in this video...\nDevos: https://www.devosoutdoor.com/ Use Code OZARKADV for 10% off\n\nMidland: https://midlandradiocorporation.pxf.io/OYqyPZ\n\nCliq Chair: https://link.amazon/B07IgINL4\n\nThor's Lightening: https://thorslightningairsystems.com/discount/MATTCARAMCCLELL?ref=beagfvwt\n\nRollerCam: https://link.amazon/B00rhwVZh\n\n3W Floorliners: https://link.amazon/B0367o8gV\n\nIceCo: https://icecof"
-            }
-          ],
-          "error": null
-        },
-        {
           "creator": "LetsGetLost",
           "handle": "@LetsGetLost",
           "channel_id": "UCwiFE-kz0FZR8JJv3DTlocQ",
@@ -61,23 +60,30 @@
           "error": null
         },
         {
-          "creator": "Epic Adventure Outfitters",
-          "handle": "@EpicAdventureOutfitters",
-          "channel_id": "UCjtrDgtexm4QwKkxI8frtFA",
+          "creator": "Casey 250",
+          "handle": "@Casey250",
+          "channel_id": "UCaE68iLdChFimyvhXy2XPWA",
           "videos": [
             {
-              "title": "The First All-New Hemi in 20 Years Is Coming",
-              "url": "https://www.youtube.com/watch?v=OJKHOKN5ZFk",
-              "published": "2026-12-21T21:16:41Z",
-              "description": "In today's episode Paul and The Ginger dig into the Hemi: the one they've owned, swapped, and loved, and the reported all-new Gen 4 Hemi that's on the way. Plus why Ram buyers basically refused to buy a truck without one.\n\n#2Dudes1Wrench #Hemi #HemiV8 #392 #Jeep\n\nHere's what's on the table. According to reports, Stellantis is developing a next-gen Hemi codenamed A10, the first all-new Hemi in over 20 years, with an aluminum block to shave weight. No firm date yet, but reports point to the end of"
+              "title": "I Had to Cut My Ranger Raptor to Fit 35s. Was It Worth It?",
+              "url": "https://www.youtube.com/watch?v=YmxTaDvclwU",
+              "published": "2026-12-23T23:00:39Z",
+              "description": "I bent both running boards on the Whipsaw Trail. Lifting my Ford Ranger Raptor gave me more room under the doors. Guess how much extra clearance I got under the rear axle?\n\nI went from the factory 33s to 35s. We cut out the crash bars behind the front tires and fitted replacements. We figured we could leave the bars in front alone. Then we went for a drive.\n\nI’m running 315/70R17 Nitto Terra Grappler G3s on Black Rhino Bastion wheels. We measured the tires, weighed both setups and found out just"
             }
           ],
           "error": null
         },
         {
-          "creator": "Casey 250",
-          "handle": "@Casey250",
-          "channel_id": "UCaE68iLdChFimyvhXy2XPWA",
+          "creator": "Life Style Overland",
+          "handle": "@LifeStyleOverland",
+          "channel_id": "UCJSHfhZHP8-iChAVCrXWTyA",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Epic Adventure Outfitters",
+          "handle": "@EpicAdventureOutfitters",
+          "channel_id": "UCjtrDgtexm4QwKkxI8frtFA",
           "videos": [],
           "error": null
         },
@@ -105,9 +111,9 @@
           "error": null
         },
         {
-          "creator": "DamoBird365",
-          "handle": "@DamoBird365",
-          "channel_id": "UC-NCKrEw6CM8fidaIk-yrUQ",
+          "creator": "Lisa Crosbie",
+          "handle": "@LisaCrosbie",
+          "channel_id": "UCvxCGKv4WSq49LfNIfZEEtg",
           "videos": [],
           "error": null
         },
@@ -119,16 +125,30 @@
           "error": null
         },
         {
-          "creator": "Lisa Crosbie",
-          "handle": "@LisaCrosbie",
-          "channel_id": "UCvxCGKv4WSq49LfNIfZEEtg",
+          "creator": "DamoBird365",
+          "handle": "@DamoBird365",
+          "channel_id": "UC-NCKrEw6CM8fidaIk-yrUQ",
           "videos": [],
           "error": null
         },
         {
-          "creator": "April Dunnam",
-          "handle": "@AprilDunnam",
-          "channel_id": "UCz_x76EBX5UXsV27drGNh6w",
+          "creator": "Daniel Anderson",
+          "handle": "@DanielAndersonAU",
+          "channel_id": "UCsYYpxfrYrZaKwFPGM7shtQ",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Andrew Hess",
+          "handle": "@andrewhess123",
+          "channel_id": "UCH7RJ4zXEjFpfsm-6VZI8vw",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Sean Astrakhan",
+          "handle": "@Untethered365",
+          "channel_id": "UCEYgG-Fw0ghmP1Vnw_M3oGQ",
           "videos": [],
           "error": null
         },
@@ -140,31 +160,10 @@
           "error": null
         },
         {
-          "creator": "Power Squared",
-          "handle": "@PowerSquared",
-          "channel_id": "UCoDxmKfgtkGeXezviLXUGIw",
-          "videos": [
-            {
-              "title": "Are the Power Platform AI Plugins Ready for Real Solutions?",
-              "url": "https://www.youtube.com/watch?v=eNWmBN9oiFw",
-              "published": "2026-12-23T12:00:39Z",
-              "description": "We asked the Power Platform plugins and GitHub Copilot to build a whole solution: Dataverse tables, a model-driven app, a canvas app and Power Automate flows. The brief was a Secret Santa app, so nothing complicated. It ran so long that Josh had to drop off the call, and I told it to stop and went to bed.\n\nIn this video, Josh and I open the result together for the first time. The Dataverse tables made sense and the model-driven app was decent enough. Then we tried the canvas app, where the menu "
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "Daniel Anderson",
-          "handle": "@DanielAndersonAU",
-          "channel_id": "UCsYYpxfrYrZaKwFPGM7shtQ",
-          "videos": [
-            {
-              "title": "Skydive vs. Manual SharePoint Setup: Which Wins?",
-              "url": "https://www.youtube.com/watch?v=kVPQPelC3dg",
-              "published": "2026-12-22T13:03:56Z",
-              "description": "I built a SharePoint contract management site with my voice, using OpenAI's Skydive in the ChatGPT desktop app. I talked, and Skydive clicked and typed its way through SharePoint while I watched.\n\nIn this video:\n- Creating a team site and a supplier register by voice\n- Building a contract register with a site column, supplier lookup, currency, date and person columns\n- Creating two content types, contract agreement and contract amendment, that inherit from Document\n- Uploading files from OneDriv"
-            }
-          ],
+          "creator": "April Dunnam",
+          "handle": "@AprilDunnam",
+          "channel_id": "UCz_x76EBX5UXsV27drGNh6w",
+          "videos": [],
           "error": null
         },
         {
@@ -189,17 +188,17 @@
           "error": null
         },
         {
-          "creator": "Andrew Hess",
-          "handle": "@andrewhess123",
-          "channel_id": "UCH7RJ4zXEjFpfsm-6VZI8vw",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "Sean Astrakhan",
-          "handle": "@Untethered365",
-          "channel_id": "UCEYgG-Fw0ghmP1Vnw_M3oGQ",
-          "videos": [],
+          "creator": "Power Squared",
+          "handle": "@PowerSquared",
+          "channel_id": "UCoDxmKfgtkGeXezviLXUGIw",
+          "videos": [
+            {
+              "title": "Are the Power Platform AI Plugins Ready for Real Solutions?",
+              "url": "https://www.youtube.com/watch?v=eNWmBN9oiFw",
+              "published": "2026-12-23T12:00:39Z",
+              "description": "We asked the Power Platform plugins and GitHub Copilot to build a whole solution: Dataverse tables, a model-driven app, a canvas app and Power Automate flows. The brief was a Secret Santa app, so nothing complicated. It ran so long that Josh had to drop off the call, and I told it to stop and went to bed.\n\nIn this video, Josh and I open the result together for the first time. The Dataverse tables made sense and the model-driven app was decent enough. Then we tried the canvas app, where the menu "
+            }
+          ],
           "error": null
         }
       ],
@@ -208,28 +207,14 @@
           "creator": "Guy in a Cube",
           "handle": "@GuyInACube",
           "channel_id": "UCFp1vaKzpfvoGai0vE5VJ0w",
-          "videos": [
-            {
-              "title": "Microsoft Fabric Mirroring vs. SLOW SQL Queries",
-              "url": "https://www.youtube.com/watch?v=x5QN_5SomTM",
-              "published": "2026-12-22T15:00:11Z",
-              "description": "Running reports directly against an operational database can slow down the systems your business depends on. In this video, we're joined by Microsoft Data Platform MVPs John Morehouse and Monica Morehouse to explore how Microsoft Fabric Database Mirroring can offload reporting workloads, replicate Azure SQL data into OneLake, and improve report performance. Along the way, we also dig into execution plans, SQL tuning basics, and a common query mistake that can make reports run much slower than th"
-            }
-          ],
+          "videos": [],
           "error": null
         },
         {
-          "creator": "RADACAD",
-          "handle": "@RADACAD",
-          "channel_id": "UCsOfIwAXj1fT6LDqEDEAb4g",
-          "videos": [
-            {
-              "title": "Free Power BI Full Course for Beginners 2027 | Part 1: Power BI Desktop, Your First Report in 1 Hour",
-              "url": "https://www.youtube.com/watch?v=SYUMTMC7rN4",
-              "published": "2026-12-21T20:11:33Z",
-              "description": "Welcome to Power BI for Beginners 2027, a free, step-by-step course with full demos and clear explanations, built on the most up-to-date Power BI features. This is Part 1, and it is the course I wish I had when I started learning Power BI.\n\nIn about 50 minutes, you will go from zero to your first report and dashboard, entirely in Power BI Desktop. No jumping between tools. Just open Power BI Desktop and follow along with me.\n\nDEMO DATA FOR THIS VIDEO\nI used a sample Excel file for every demo in "
-            }
-          ],
+          "creator": "Fernan (Solutions Abroad)",
+          "handle": "@SolutionsAbroad",
+          "channel_id": "UCpbgBx--a_H9LL69A1Uz9yg",
+          "videos": [],
           "error": null
         },
         {
@@ -237,6 +222,48 @@
           "handle": "@PowerBITips",
           "channel_id": "UCPwPrIpZwlfIKcoUpRwl9OQ",
           "videos": [
+            {
+              "title": "587 - I should be building much bigger projects",
+              "url": "https://www.youtube.com/shorts/ybNuooCJeME",
+              "published": "2026-12-24T17:08:29Z",
+              "description": "587 - I should be building much bigger projects. This Ignite kept pointing at agents that build the app with you, so the work can get harder. The stuff I used to ship is starting to look too small.\n\nhttps://buff.ly/oMJB5Q9\n\n#ignite #agents #microsoft #builders"
+            },
+            {
+              "title": "587 - Database Hub lists your whole data estate",
+              "url": "https://www.youtube.com/shorts/Kp3AtS-wXqw",
+              "published": "2026-12-24T16:57:52Z",
+              "description": "587 - Database Hub puts your whole data estate on one screen. Azure and Fabric show up together, Cosmos included. It feels relevant because so much of the next job lives in databases.\n\nhttps://buff.ly/oMJB5Q9\n\n#databasehub #azure #cosmos #fabric"
+            },
+            {
+              "title": "587 - You can build Power BI reports on Postgres",
+              "url": "https://www.youtube.com/shorts/KUKMBKag298",
+              "published": "2026-12-24T16:57:41Z",
+              "description": "587 - Do not put your Power BI reports on Horizon DB. Tommy held that line, and the room paused. The other Microsoft databases in that list are already SQL you can query.\n\nhttps://buff.ly/oMJB5Q9\n\n#horizondb #powerbi #sql #postgres"
+            },
+            {
+              "title": "587 - Fabric apps are the new five minutes to wow",
+              "url": "https://www.youtube.com/shorts/o9YjeeN2XkE",
+              "published": "2026-12-24T16:57:41Z",
+              "description": "587 - Five minutes to wow just moved. Look how polished a Fabric app can get in the same window people used for a simple Power BI report. That app can also build the report for you.\n\nhttps://buff.ly/oMJB5Q9\n\n#fabric #powerbi #apps #analytics"
+            },
+            {
+              "title": "Secret Santa - Ep.592 - Power BI tips",
+              "url": "https://www.youtube.com/watch?v=TRoO3cZegEU",
+              "published": "2026-12-23T21:09:43Z",
+              "description": "Tommy Gifts\n1. https://github.com/pugliabi/dicarlo-skill-pack\n2. https://github.com/pugliabi/fabric-agent-ops\n3. https://github.com/pugliabi/powerbi-visual-forge\n\nMike Gifts\n1. Total Control - Idea only\n2. https://mikecarlo.github.io/fabCraft/\n3. https://mikecarlo.github.io/Mirotion/\n\n\nFollow Us\nMike: https://www.linkedin.com/in/michaelcarlo/\nTommy: https://www.linkedin.com/in/tommypuglia/"
+            },
+            {
+              "title": "587 - Horizon DB can run on a single core",
+              "url": "https://www.youtube.com/shorts/bMlcFpPPJf4",
+              "published": "2026-12-24T01:03:51Z",
+              "description": "587 - On Horizon DB, the max can be set at one core. The smallest max they mentioned for SQL is already two. They want the same workloads run on both so the Fabric CU bill can be compared.\n\nhttps://buff.ly/oMJB5Q9\n\n#horizondb #fabric #sql #capacity"
+            },
+            {
+              "title": "587 - Horizon DB is changing operational data and AI",
+              "url": "https://www.youtube.com/shorts/2AFTRwZtVU4",
+              "published": "2026-12-23T21:04:30Z",
+              "description": "587 - Horizon DB is pushing on the line between operational data and intelligence. The same trusted records can sit next to semantic retrieval. Most BI people have never had to know RAG, and this may pull them in.\n\nhttps://buff.ly/oMJB5Q9\n\n#horizondb #rag #bi #data"
+            },
             {
               "title": "587 - Agents default to Postgres because it's open source",
               "url": "https://www.youtube.com/shorts/SuNsgAGKuJU",
@@ -260,24 +287,6 @@
               "url": "https://www.youtube.com/shorts/hzO0r2v0EHc",
               "published": "2026-12-22T21:03:26Z",
               "description": "587 - If the BI team owns the pipeline, why should they only own the report? Fabric as the backend is the claim that stuck. OneLake is what lets the app and the old BI work share one source.\n\nhttps://buff.ly/oMJB5Q9\n\n#fabric #onelake #powerbi #bi"
-            },
-            {
-              "title": "587 - A Power BI report can fire 14 data queries",
-              "url": "https://www.youtube.com/shorts/JQrMOB8E3X8",
-              "published": "2026-12-22T17:09:09Z",
-              "description": "587 - About 14 data queries can fire inside one Power BI report, and each visual still gets a single table. Alex Dupler made that the comparison. A Fabric app can let one visual query again as you zoom.\n\nhttps://buff.ly/oMJB5Q9\n\n#powerbi #fabric #data #analytics"
-            },
-            {
-              "title": "587 - 100,000 Fabric apps are already out there",
-              "url": "https://www.youtube.com/shorts/gNc8Kl_ocps",
-              "published": "2026-12-22T01:03:54Z",
-              "description": "587 - 100,000 Fabric apps already exist, and they just became generally available. The database under them is serverless Postgres, called Horizon DB. Agents are supposed to consume that thing directly.\n\nhttps://buff.ly/oMJB5Q9\n\n#fabric #horizondb #postgres #agents"
-            },
-            {
-              "title": "587 - Do you need 128 gigs of VRAM at Starbucks?",
-              "url": "https://www.youtube.com/shorts/aqe8eLZqyfs",
-              "published": "2026-12-21T21:05:05Z",
-              "description": "587 - Do you need 128 gigs of VRAM at Starbucks today? People are already flying with these Surface laptops and finishing real work on a local model. Give it two years and that starts to sound normal.\n\nhttps://buff.ly/oMJB5Q9\n\n#vram #surface #starbucks #localai"
             }
           ],
           "error": null
@@ -297,10 +306,17 @@
           "error": null
         },
         {
-          "creator": "Fernan (Solutions Abroad)",
-          "handle": "@SolutionsAbroad",
-          "channel_id": "UCpbgBx--a_H9LL69A1Uz9yg",
-          "videos": [],
+          "creator": "RADACAD",
+          "handle": "@RADACAD",
+          "channel_id": "UCsOfIwAXj1fT6LDqEDEAb4g",
+          "videos": [
+            {
+              "title": "Fabric Capacity Explained: Smoothing, Bursting & Throttling | Sanjay Raut | Fabric Insider Ep. 34",
+              "url": "https://www.youtube.com/watch?v=kPq8USNzfmg",
+              "published": "2026-12-24T02:32:18Z",
+              "description": "Your past is not your savings account. In this Fabric Insider episode, I sit down with Sanjay Rawat from the Microsoft Fabric Customer Advisory Team to explain Fabric capacity management: what a capacity really is, how CU seconds, smoothing and throttling work, and how to read the Capacity Metrics app.\n\n⭐ Why it matters\nIf you manage a Fabric or Power BI environment, capacity is where performance, cost and user complaints meet. A capacity is an accounting mechanism, not a physical machine, and o"
+            }
+          ],
           "error": null
         }
       ],
@@ -310,6 +326,12 @@
           "handle": "@NateBJones",
           "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
           "videos": [
+            {
+              "title": "What happens when millions of AI agents go rogue? #ai #futurology #tech",
+              "url": "https://www.youtube.com/shorts/wDkeDFXHNvE",
+              "published": "2026-12-24T15:00:31Z",
+              "description": "Analyzing AI risks using the latest METR report. Learn how to manage agent-level data and compute resources for your own projects.\n\nMETR has gained access to significant compute resources and employee-level data from Anthropic, providing a rare look at how millions of agents behave in the wild. This report exposes the technical hurdles of monitoring automated systems at scale and why current oversight methods are struggling to keep up with the complexity of modern agentic workflows.\n\nWe break do"
+            },
             {
               "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
               "url": "https://www.youtube.com/watch?v=we5kyHc751I",
@@ -321,32 +343,6 @@
               "url": "https://www.youtube.com/shorts/6CEVQkafDY0",
               "published": "2026-12-23T00:14:36Z",
               "description": "Install iOS security update 27.3.1 immediately to keep your phone protected. Apple released this patch on December 22nd.\n\nThis video covers the urgent release of iOS security update 27.3.1 and why you should prioritize installing it today. Apple is keeping the specific details of these phone safety improvements quiet, but the speed of the rollout suggests a high-priority fix for a vulnerability that could impact any user.\n\nWhether you are managing personal data or enterprise assets, updating you"
-            },
-            {
-              "title": "SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else",
-              "url": "https://www.youtube.com/watch?v=70YpX7Tc2Hk",
-              "published": "2026-12-22T15:00:34Z",
-              "description": "Is SaaS dead now that Claude Code and Codex lead AI coding? Companies still spend about $10 billion a year on the AI coding tools that aren't those two, and I'd still start a software company in 2027.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/is-saas-dead?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=is-saas-dead-launch&amp;utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-co"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "Nate Herk",
-          "handle": "@NateHerk",
-          "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-          "videos": [
-            {
-              "title": "I Tested Opus 5.6. What You Need to Know.",
-              "url": "https://www.youtube.com/watch?v=e_7gMyGeM1Q",
-              "published": "2026-12-22T04:24:37Z",
-              "description": "Sign up for Higgsfied and get 7 FREE days of Muse 2: https://higgsfield.ai/ab/hhpjmt\nFREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=opus-5-6-tested&amp;sl=yt_opus-5-6-tested\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=opus-5-6-tested&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/"
-            },
-            {
-              "title": "Claude Just Revealed How They ACTUALLY Use Opus 5.6",
-              "url": "https://www.youtube.com/watch?v=4dgCIiKzS8Q",
-              "published": "2026-12-22T02:51:57Z",
-              "description": "FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=opus-5-6-guide&amp;sl=yt_opus-5-6-guide\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=opus-5-6-guide&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=opus-5-6-guide&amp;hcategory=youtube-videos&amp;utm_campaign=free-grou"
             }
           ],
           "error": null
@@ -356,6 +352,12 @@
           "handle": "@AlexFinn",
           "channel_id": "UCfQNB91qRP_5ILeu_S_bSkg",
           "videos": [
+            {
+              "title": "I just bought a $25,000 Mac Studio. Here’s why (local AI)",
+              "url": "https://www.youtube.com/shorts/Hrri-LShpeY",
+              "published": "2026-12-24T01:42:56Z",
+              "description": ""
+            },
             {
               "title": "What’s happening at Anthropic is scary",
               "url": "https://www.youtube.com/shorts/MwCwFZX6z3g",
@@ -367,12 +369,6 @@
               "url": "https://www.youtube.com/watch?v=MeaWfjXJyiI",
               "published": "2026-12-23T00:19:04Z",
               "description": "Check out the Hubspot Build Your Second Brain guide: https://clickhubspot.com/22b086\n\nGrok Bot can now run autonomous businesses\n\nJoin the Vibe Coding Academy: https://www.skool.com/vibe-coding-academy\n\nFollow my Instagram! http://instagram.com/alexfinnai\nMASSIVE database of AI agent use cases: https://agentusecases.ai/\nSign up for my free newsletter: https://www.shipitweekly.com/\nFollow my X: https://x.com/AlexFinn\nHenry Intelligent Machines (my new startup): https://meethenry.ai\nMy $300k/yr AI"
-            },
-            {
-              "title": "🔴 Claude Opus 5.6 is the scariest model ever",
-              "url": "https://www.youtube.com/watch?v=VXsC700A3RM",
-              "published": "2026-12-22T01:07:22Z",
-              "description": "FOLLOW THE TWITCH: https://www.twitch.tv/thealexfinn\n\nLet's test Claude Opus 5.6 for the first time"
             }
           ],
           "error": null
@@ -383,16 +379,48 @@
           "channel_id": "UCoy6cTJ7Tg0dqS-DI-_REsA",
           "videos": [
             {
+              "title": "I Blind Tested The World's BEST AI Models",
+              "url": "https://www.youtube.com/watch?v=sJKr_hRTdeg",
+              "published": "2026-12-23T17:46:57Z",
+              "description": "⚡Master Claude Code: https://chaseai.io/plus\n🔥FREE community: https://chaseai.io/community\n💻Get 1:1 help: https://chaseai.io\n\n4 AI models. 5 builds. Over 10 hours of run time and about $110 in estimated API costs.\nAnd I had no idea which model made what until I'd picked a winner.\n\nIn this video I put Claude Opus 5.6 head to head against Claude Sonnet 5.6, GPT-6.3 Astra and Gemini 4 Neon in a blind test. First we look at the numbers: API pricing, benchmark scores and what each model costs per tas"
+            },
+            {
               "title": "Opus 5.6 + 3D Builds Just Reinvented Web Design (Full Breakdown)",
               "url": "https://www.youtube.com/watch?v=JAK_xEmRack",
               "published": "2026-12-23T02:55:56Z",
               "description": "📽️Higgsfield: https://higgsfield.ai/ab/lzdldb\n⚡Master Claude Code: https://chaseai.io/plus\n🔥FREE community: https://chaseai.io/community\n💻Get 1:1 help: https://chaseai.io\n\nClaude built me a deep-sea drone with 401 parts and 47 moving joints.\nThen we turned it into a 3D website you can take apart as you scroll.\n\nIn this video I break down my exact five-step workflow for building 3D websites with Opus 5.6 and the brand new 3D Builds feature, which is essentially CAD inside of Claude. You'll see th"
+            }
+          ],
+          "error": null
+        },
+        {
+          "creator": "Nate Herk",
+          "handle": "@NateHerk",
+          "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+          "videos": [
+            {
+              "title": "How Claude Code's Creator ACTUALLY Uses It",
+              "url": "https://www.youtube.com/shorts/-_oJISSTDUU",
+              "published": "2026-12-23T21:45:07Z",
+              "description": ""
             },
             {
-              "title": "Databricks Unity Gateway | 8 ways to manage your company’s AI",
-              "url": "https://www.youtube.com/shorts/2fBcXePYLlY",
-              "published": "2026-12-21T21:41:13Z",
-              "description": "Databricks Unity Gateway \nTry it through the Databricks link on my channel profile.\n\nPicking an AI lab is only the first problem. Then come the real questions: who gets access to which models, what happens when a provider goes down, and who's spending what.\n\nUnity Gateway from @databricksinc puts all of your company's AI traffic through one place:\n• Model access controlled through Unity Catalog\n• Automatic failover to backup models\n• Every request logged, with per-user budgets\n• Coding agents li"
+              "title": "Stop Building Claude Skills. Run Skill Loops Instead.",
+              "url": "https://www.youtube.com/shorts/yZc4JE444FM",
+              "published": "2026-12-23T21:42:07Z",
+              "description": ""
+            },
+            {
+              "title": "Claude Code's Creator Just Revealed How He ACTUALLY Uses It",
+              "url": "https://www.youtube.com/watch?v=vtI-k9Zt_LI",
+              "published": "2026-12-23T21:29:39Z",
+              "description": "FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=boris-how-he-uses-claude&amp;sl=yt_boris-how-he-uses-claude\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=boris-how-he-uses-claude&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=boris-how-he-uses-claude&amp;hcategory=y"
+            },
+            {
+              "title": "Stop Building Claude Skills. Run Skill Loops Instead.",
+              "url": "https://www.youtube.com/watch?v=79WJ0YNDY6E",
+              "published": "2026-12-23T20:58:18Z",
+              "description": "FREE Skill Loop skill: https://www.skool.com/ai-automation-society/classroom/2f7c4aea?md=e2f9e894d2254400984e45b145ddfdad&amp;el=skill-loop&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\nFREE Discovery Call Cheat Sheet: https://app.aiautomationsociety.ai/optin/discovery-call-cheat-sheet/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=skill-loop&amp;sl=yt_skill-loop\n\nMy Tools💻\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): h"
             }
           ],
           "error": null
@@ -403,44 +431,10 @@
           "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
           "videos": [
             {
-              "title": "Claude Duet Finally Clicked When I Learned This",
-              "url": "https://www.youtube.com/watch?v=KIZbmH_1LY8",
-              "published": "2026-12-22T14:00:12Z",
-              "description": "Try HubSpot's new Smart CRM: https://clickhubspot.com/ff42\n\n🔗 This video is sponsored by HubSpot.\n\nClaude Duet finally clicked for me once I understood it's a proactive assistant built around tasks. Here's how I use the Everything tab, channels, and the Tasks view to get real work done, plus where Duet still falls short.\n\n0:00 Intro\n0:44 What is Duet\n1:56 The Everything Tab\n4:40 HubSpot Sponsor\n5:36 Channels as Roles\n8:54 Understanding Tasks\n14:19 My Tasks Workflow\n16:03 The Make Section\n17:34 D"
-            },
-            {
-              "title": "Opus 5.6 Is Blowing My Mind (Tested)",
-              "url": "https://www.youtube.com/watch?v=nBIWhEUmnzw",
-              "published": "2026-12-22T00:08:55Z",
-              "description": "Anthropic just released Claude Opus 5.6, and its vision, spatial awareness and code-made visuals are blowing my mind. I walk through what's new, the benchmarks and cost, and my own tests, including where it still falls short for everyday knowledge work.\n\n0:00 Intro\n0:19 What's New\n2:06 Benchmarks and Cost\n3:13 Vision and Spatial Demos\n5:05 Sad Old Man Test\n6:01 Wolf Chase Video\n8:02 Coffee Website Test\n9:59 Bouncing Ball Video\n12:40 Knowledge Work Weaknesses"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "John Savill's Technical Training",
-          "handle": "@NTFAQGuy",
-          "channel_id": "UCpIn7ox7j7bH_OFj7tYouOQ",
-          "videos": [
-            {
-              "title": "Tech in Five - What is Hybrid Cryptography?",
-              "url": "https://www.youtube.com/watch?v=VGdqcYlykN0",
-              "published": "2026-12-22T16:49:57Z",
-              "description": "A look at hybrid cryptography and crypto-agility!\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:12 - Types of cryptography\n01:05 - Why math matters\n01:46 - Quantum computing and PQC\n02:46 - AI as a factor\n03:30 - Hybrid cryptography\n04:12 - Crypto-agility\n04:53 - What you need to do\n06:33 - Close\n\nCorrection: \n1:18 - I meant 3 x 5 lol. Doh\n\n▬▬▬▬▬▬  Want to learn more? 🚀  ▬▬▬▬▬▬ \n📖"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "Simon Scrapes",
-          "handle": "@SimonScrapes",
-          "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-          "videos": [
-            {
-              "title": "Unfortunately, Claude Code really is this simple (ignore Opus 5.6)",
-              "url": "https://www.youtube.com/watch?v=s7VmuWUpl-M",
-              "published": "2026-12-22T18:02:57Z",
-              "description": "🚀 Scale Your Output with AI: https://skool.com/scrapes\n🔍 SEO & AI search execution layer for agents: https://dub.sh/rankspot-yt\nDon't miss the next build - https://www.youtube.com/@simonscrapes?sub_confirmation=1\n\nAll of Claude Code is one loop you can draw on a whiteboard: gather context, take action, check the work. We run one real job and stop at each step to see which box it's in, then fix the two places most results go wrong, a CLAUDE.md that's too long and a Claude that says it's done with"
+              "title": "ChatGPT’s New Sound Gen Is Here (BIG Upgrades)",
+              "url": "https://www.youtube.com/watch?v=w_tgf08Ci8o",
+              "published": "2026-12-24T14:00:22Z",
+              "description": "Try Fieldy: https://www.fieldy.ai/go/paul15\nUse code Paul15 for 15% off.\n\n🔗 This video is sponsored by Fieldy.\n\nOpenAI brings better sound generation to ChatGPT and Codex, Claude Opus 5.6 turns out to be one of the most impressive and frustrating models yet, Meta's Muse Network lets AI agents talk to other agents, and OpenAI's Voyager program debuts GPT-Ada. Plus holiday usage boosts, GPT-Live-1.2, Gemini Helium, and quick updates from Claude, Grok Bot, and Google.\n\nChatGPT and Codex Sound Gener"
             }
           ],
           "error": null
@@ -461,12 +455,34 @@
               "url": "https://www.youtube.com/watch?v=37IV_gAraek",
               "published": "2026-12-22T20:30:10Z",
               "description": "Real people across schools, trades, hospitals, and small studios are building their own AI tools, and the mistakes made along the way carry the most useful lessons. NLW breaks down 12 case studies from the AIDB community, from a school superintendent's behavior app to a renovation company run with Claude as chief of staff. Topics along the way include overbuilding, compliance and IT approval hurdles, and the backlash against AI-made games.\n\nThe AI Daily Brief helps you understand the most import"
-            },
+            }
+          ],
+          "error": null
+        },
+        {
+          "creator": "John Savill's Technical Training",
+          "handle": "@NTFAQGuy",
+          "channel_id": "UCpIn7ox7j7bH_OFj7tYouOQ",
+          "videos": [
             {
-              "title": "Outrage at Anthropic's Newest Policy",
-              "url": "https://www.youtube.com/watch?v=0zBgjItYKOI",
-              "published": "2026-12-22T13:35:04Z",
-              "description": "The AI Daily Brief helps you understand the most important news and discussions in AI. \nSubscribe to the podcast version of The AI Daily Brief wherever you listen: https://pod.link/1680633614\nGet it ad free at http://patreon.com/aidailybrief\nLearn more about the show https://aidailybrief.ai/"
+              "title": "The Christmas 2026 Song",
+              "url": "https://www.youtube.com/watch?v=QjVR2dA4Ha0",
+              "published": "2026-12-23T17:31:27Z",
+              "description": "Because no one wanted it :-) You can sing along though!!!\n\n#fun"
+            }
+          ],
+          "error": null
+        },
+        {
+          "creator": "Simon Scrapes",
+          "handle": "@SimonScrapes",
+          "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
+          "videos": [
+            {
+              "title": "Unfortunately, Claude Code really is this simple (ignore Opus 5.6)",
+              "url": "https://www.youtube.com/watch?v=s7VmuWUpl-M",
+              "published": "2026-12-22T18:02:57Z",
+              "description": "🚀 Scale Your Output with AI: https://skool.com/scrapes\n🔍 SEO & AI search execution layer for agents: https://dub.sh/rankspot-yt\nDon't miss the next build - https://www.youtube.com/@simonscrapes?sub_confirmation=1\n\nAll of Claude Code is one loop you can draw on a whiteboard: gather context, take action, check the work. We run one real job and stop at each step to see which box it's in, then fix the two places most results go wrong, a CLAUDE.md that's too long and a Claude that says it's done with"
             }
           ],
           "error": null
@@ -481,6 +497,296 @@
       ]
     },
     "newsletters": {
+      "power_platform_weekly": {
+        "name": "Power Platform Weekly",
+        "issue_number": 289,
+        "issue_date": "2026-12-21",
+        "url": "https://www.ppweekly.com/p/power-platform-weekly-issue-289",
+        "is_new": false,
+        "sections": {
+          "📰 Articles": [
+            {
+              "title": "MCP Events and the Business Central MCP server",
+              "url": "https://demiliani.com/2026/12/15/mcp-events-and-the-business-central-mcp-server/"
+            },
+            {
+              "title": "Power Platform Managed Identity for Dataverse Plug-ins",
+              "url": "https://aidevme.com/power-platform-managed-identity-dataverse-plugins/"
+            },
+            {
+              "title": "When Developer Environments Retire: Understanding the Change and Protecting What Matters",
+              "url": "https://carstengroth.wordpress.com/2026/12/15/when-developer-environments-retire-understanding-the-change-and-protecting-what-matters/"
+            },
+            {
+              "title": "Logic Apps Standard MCP Server for Copilot Studio: Low-Code Guide",
+              "url": "https://aidevme.com/copilot-studio-custom-mcp-server-logic-apps/"
+            },
+            {
+              "title": "Building No-Code AI Agents: A Power Platform Architect’s Review",
+              "url": "https://aidevme.com/building-no-code-ai-agents-review/"
+            },
+            {
+              "title": "GitLab issues from code app errors in Application Insights",
+              "url": "https://recursion.no/blogs/code-app-errors-application-insights-gitlab-issues/"
+            },
+            {
+              "title": "My OWASP review skill for Copilot Studio agents",
+              "url": "https://www.cloudappie.nl/owasp-review-skill-copilot-studio-agents/"
+            },
+            {
+              "title": "Journey Creation Agent in Customer Insights – Journeys: What It Builds and What It Skips",
+              "url": "https://paulinekolde.info/customer-insights-journey-creation-agent"
+            },
+            {
+              "title": "msagent CLI: Copilot Studio agents as code, from the terminal",
+              "url": "https://www.dynamics-chronicles.com/article/msagent-cli-copilot-studio-agents-as-code-from-the-terminal"
+            },
+            {
+              "title": "The Signal in the Noise",
+              "url": "https://xrm.dev/field-notes/the-signal-in-the-noise"
+            },
+            {
+              "title": "Power Automate Hidden Gem: Build Dynamic OData Filter Queries with Expressions",
+              "url": "https://www.flyingpolymath.com/post/power-automate-hidden-gem-dynamic-odata-filter-queries-with-expressions"
+            }
+          ],
+          "🎙️ Podcasts": [
+            {
+              "title": "Power Platform Boost Podcast",
+              "url": "https://www.buzzsprout.com/2147912/episodes/20283286-boost-rewind-the-human-side-of-ai"
+            },
+            {
+              "title": "Mondays at Microsoft Podcast",
+              "url": "https://www.youtube.com/watch?v=einQxyasBRc"
+            },
+            {
+              "title": "Message Center Show Podcast",
+              "url": "https://www.messagecentershow.com/e/memory-for-copilot-workspaces-live-updates-to-powerpoint-live-ep-451/"
+            }
+          ],
+          "📅 Events & Webinars": [
+            {
+              "title": "M365Con",
+              "url": "https://m365con.net/"
+            },
+            {
+              "title": "Cloud Tech Tallinn",
+              "url": "https://cloudtechtallinn.com/"
+            },
+            {
+              "title": "ColorCloud 2027",
+              "url": "https://colorcloud.rocks/"
+            },
+            {
+              "title": "DynamicsMinds 2027",
+              "url": "https://dynamicsminds.com/"
+            },
+            {
+              "title": "ECS 2027",
+              "url": "https://ecs.events/"
+            },
+            {
+              "title": "EPPC 2027",
+              "url": "https://espc.tech/conference/eppc-2027/"
+            }
+          ],
+          "💙 Out of the Blue": [
+            {
+              "title": "Available today: OpenAI’s GPT-6.3 Astra in Microsoft Copilot",
+              "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376"
+            },
+            {
+              "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot",
+              "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112"
+            },
+            {
+              "title": "Your plugins, available across all apps",
+              "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/your-plugins-available-across-all-apps/4582076"
+            },
+            {
+              "title": "Now available: Work IQ context enhancements for agents",
+              "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/4583052"
+            },
+            {
+              "title": "GitHub Copilot meets Microsoft IQ!",
+              "url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/"
+            },
+            {
+              "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+              "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415"
+            },
+            {
+              "title": "Ignite 2026 recap: building AI agents that work with your team",
+              "url": "https://devblogs.microsoft.com/microsoft365dev/ignite-2026-recap-building-ai-agents-that-work-with-your-team/"
+            },
+            {
+              "title": "Make space for smarter AI: curate, clean, and optimize your Dataverse data",
+              "url": "https://www.microsoft.com/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/"
+            },
+            {
+              "title": "Secure by design: Stay in control of ISV app access – Part 2",
+              "url": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/"
+            },
+            {
+              "title": "Introducing near real-time data refresh for Power Pages",
+              "url": "https://www.microsoft.com/power-platform/blog/power-pages/introducing-near-real-time-data-refresh-for-power-pages/"
+            },
+            {
+              "title": "Power Platform Git integration support for Power Pages",
+              "url": "https://www.microsoft.com/power-platform/blog/power-pages/power-platform-git-integration-support-for-power-pages/"
+            },
+            {
+              "title": "Designing model-driven apps for ALM from day one",
+              "url": "https://devblogs.microsoft.com/powerplatform/designing-model-driven-apps-for-alm-from-day-one/"
+            },
+            {
+              "title": "Find the right people, expertise, context, and decisions with Copilot",
+              "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with-copilot/4582460"
+            },
+            {
+              "title": "Use Application Insights for Monitoring Power Pages Server Activity (Preview)",
+              "url": "https://www.microsoft.com/power-platform/blog/power-pages/use-application-insights-for-monitoring-power-pages-server-activity-preview/"
+            },
+            {
+              "title": "Every word counts: Capturing agent conversations at runtime",
+              "url": "https://microsoft.github.io/mcscatblog/posts/capture-conversation-transcript-at-runtime/"
+            },
+            {
+              "title": "Power Query Corner: Understand how your Power Query query runs",
+              "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785"
+            },
+            {
+              "title": "Power BI December 2026 feature summary",
+              "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242"
+            }
+          ],
+          "📺 Videos": [
+            {
+              "title": "Microsoft Power Apps Team Reveals What’s Coming Next for Canvas Apps",
+              "url": "https://www.youtube.com/watch?v=z0hTFZ9L3uQ"
+            },
+            {
+              "title": "Power Platform Solutions Explained: Managed vs Unmanaged",
+              "url": "https://www.youtube.com/watch?v=yz6UgalHEn0"
+            },
+            {
+              "title": "Stop Building Power Automate Flows by Hand?",
+              "url": "https://www.youtube.com/watch?v=ZoZVafGtxwY"
+            }
+          ]
+        },
+        "error": null
+      },
+      "power_platform_dev_weekly": {
+        "name": "Power Platform Dev Weekly",
+        "issue_number": 305,
+        "issue_date": "2026-12-09",
+        "url": "https://www.ppdevweekly.com/p/305",
+        "is_new": false,
+        "sections": {
+          "🥇 Cover Story": [
+            {
+              "title": "Copilot Answer to Action with Interactive UI: Bridge Copilot connector and MCP Apps",
+              "url": "https://suparnatechbasket.wordpress.com/2026/12/04/copilot-connctor-n-mcp-apps/"
+            }
+          ],
+          "💎 Model Driven Apps & Dataverse": [
+            {
+              "title": "Dataverse Ask APIs: Query Your Data in Natural Language",
+              "url": "https://debajmecrm.com/dataverse-ask-api-natural-language-query/?utm_source=feedly&utm_medium=rss&utm_campaign=dataverse-ask-api-natural-language-query"
+            },
+            {
+              "title": "Getting Started with Microsoft Contact Center Intelligence (CCI) and the New Customer Assist Agent",
+              "url": "https://carldesouza.com/getting-started-with-microsoft-contact-center-intelligence-cci-and-the-new-customer-assist-agent/"
+            }
+          ],
+          "🌎 Power Pages": [
+            {
+              "title": "Server Logic in Practice: The Good, the Bad, the Ugly",
+              "url": "https://olashyn.dev/server-logic-the-good-the-bad-the-ugly/"
+            },
+            {
+              "title": "How to Display Party List Fields",
+              "url": "https://himbap.com/blog/?p=4845"
+            }
+          ],
+          "🤖 Copilot": [
+            {
+              "title": "Copilot Studio MCP Apps – Build an Interactive UI",
+              "url": "https://rajeevpentyala.com/2026/11/30/copilot-studio-mcp-apps-build-an-interactive-ui/"
+            },
+            {
+              "title": "How to create Copilot Studio agents with Copilot Cowork",
+              "url": "https://sharepoint247.com/ai/how-to-create-copilot-studio-agents-with-copilot-cowork/"
+            },
+            {
+              "title": "Step by Step | Create and test Dataverse business skills",
+              "url": "https://rajeevpentyala.com/2026/12/04/step-by-step-create-and-test-dataverse-business-skills/"
+            }
+          ],
+          "😎 Power Automate": [
+            {
+              "title": "User or service principal? Choosing the identity for your Power Automate flows",
+              "url": "https://chrisharper.net/user-or-service-principal/"
+            },
+            {
+              "title": "Access Flow Run History within a Record, Revisited with Cloud Flow Run History in Dataverse",
+              "url": "https://linnzawwin.blogspot.com/2026/12/aflow-run-history-within-record-revisited.html"
+            }
+          ],
+          "🔨 Tools & Components": [
+            {
+              "title": "How AI Can Help You Develop Power Platform ToolBox Tools",
+              "url": "https://xrm.al/blog/pptb-tool-development-ai"
+            }
+          ],
+          "👍 Everything else in Power Platform": [
+            {
+              "title": "Building Secure Power Apps Code Apps for Dynamics 365 with Dataverse",
+              "url": "https://www.inogic.com/blog/2026/11/building-secure-power-apps-code-apps-for-dynamics-365-with-dataverse/"
+            }
+          ],
+          "🎮 Other Interesting Articles": [
+            {
+              "title": "How to Create and Use Segment Templates in Dynamics 365 Customer Insights – Journeys",
+              "url": "https://www.inogic.com/blog/2026/11/how-to-create-and-use-segment-templates-in-dynamics-365-customer-insights-journeys/"
+            },
+            {
+              "title": "How to Control Which Dynamics 365 Appointments Sync to Outlook Using XrmToolBox Sync Filter Manager",
+              "url": "https://nishantrana.me/2026/12/08/how-to-control-which-dynamics-365-appointments-sync-to-outlook-using-xrmtoolbox-sync-filter-manager/"
+            }
+          ],
+          "📢 Call for Speakers": [
+            {
+              "title": "Global Power Platform Bootcamp Germany - Online",
+              "url": "https://sessionize.com/global-power-platform-bootcamp-germany-2027/"
+            },
+            {
+              "title": "Global Power Platform & Agent Bootcamp Polish Edition - Online",
+              "url": "https://sessionize.com/gppb2027pl"
+            },
+            {
+              "title": "European Power Platform Conference - Ireland",
+              "url": "https://sessionize.com/eppc27/"
+            }
+          ],
+          "📺 Videos": [
+            {
+              "title": "Turn Your Model-Driven App into a Copilot Agent in Just a Few Clicks",
+              "url": "https://www.youtube.com/watch?v=GGCNaC4unLU"
+            },
+            {
+              "title": "Admin Changes to Managed Apps Built in Cowork!",
+              "url": "https://www.youtube.com/watch?v=XOzeK5L6a34"
+            },
+            {
+              "title": "How to Upload Files with Power Apps Modern Attachments Control",
+              "url": "https://www.youtube.com/watch?v=Jj9SiXSqbJc"
+            }
+          ]
+        },
+        "error": null
+      },
       "power_bi_weekly": {
         "name": "Power BI Weekly",
         "issue_number": 388,
@@ -666,296 +972,6 @@
           ]
         },
         "error": null
-      },
-      "power_platform_dev_weekly": {
-        "name": "Power Platform Dev Weekly",
-        "issue_number": 305,
-        "issue_date": "2026-12-09",
-        "url": "https://www.ppdevweekly.com/p/305",
-        "is_new": false,
-        "sections": {
-          "🥇 Cover Story": [
-            {
-              "title": "Copilot Answer to Action with Interactive UI: Bridge Copilot connector and MCP Apps",
-              "url": "https://suparnatechbasket.wordpress.com/2026/12/04/copilot-connctor-n-mcp-apps/"
-            }
-          ],
-          "💎 Model Driven Apps & Dataverse": [
-            {
-              "title": "Dataverse Ask APIs: Query Your Data in Natural Language",
-              "url": "https://debajmecrm.com/dataverse-ask-api-natural-language-query/?utm_source=feedly&utm_medium=rss&utm_campaign=dataverse-ask-api-natural-language-query"
-            },
-            {
-              "title": "Getting Started with Microsoft Contact Center Intelligence (CCI) and the New Customer Assist Agent",
-              "url": "https://carldesouza.com/getting-started-with-microsoft-contact-center-intelligence-cci-and-the-new-customer-assist-agent/"
-            }
-          ],
-          "🌎 Power Pages": [
-            {
-              "title": "Server Logic in Practice: The Good, the Bad, the Ugly",
-              "url": "https://olashyn.dev/server-logic-the-good-the-bad-the-ugly/"
-            },
-            {
-              "title": "How to Display Party List Fields",
-              "url": "https://himbap.com/blog/?p=4845"
-            }
-          ],
-          "🤖 Copilot": [
-            {
-              "title": "Copilot Studio MCP Apps – Build an Interactive UI",
-              "url": "https://rajeevpentyala.com/2026/11/30/copilot-studio-mcp-apps-build-an-interactive-ui/"
-            },
-            {
-              "title": "How to create Copilot Studio agents with Copilot Cowork",
-              "url": "https://sharepoint247.com/ai/how-to-create-copilot-studio-agents-with-copilot-cowork/"
-            },
-            {
-              "title": "Step by Step | Create and test Dataverse business skills",
-              "url": "https://rajeevpentyala.com/2026/12/04/step-by-step-create-and-test-dataverse-business-skills/"
-            }
-          ],
-          "😎 Power Automate": [
-            {
-              "title": "User or service principal? Choosing the identity for your Power Automate flows",
-              "url": "https://chrisharper.net/user-or-service-principal/"
-            },
-            {
-              "title": "Access Flow Run History within a Record, Revisited with Cloud Flow Run History in Dataverse",
-              "url": "https://linnzawwin.blogspot.com/2026/12/aflow-run-history-within-record-revisited.html"
-            }
-          ],
-          "🔨 Tools & Components": [
-            {
-              "title": "How AI Can Help You Develop Power Platform ToolBox Tools",
-              "url": "https://xrm.al/blog/pptb-tool-development-ai"
-            }
-          ],
-          "👍 Everything else in Power Platform": [
-            {
-              "title": "Building Secure Power Apps Code Apps for Dynamics 365 with Dataverse",
-              "url": "https://www.inogic.com/blog/2026/11/building-secure-power-apps-code-apps-for-dynamics-365-with-dataverse/"
-            }
-          ],
-          "🎮 Other Interesting Articles": [
-            {
-              "title": "How to Create and Use Segment Templates in Dynamics 365 Customer Insights – Journeys",
-              "url": "https://www.inogic.com/blog/2026/11/how-to-create-and-use-segment-templates-in-dynamics-365-customer-insights-journeys/"
-            },
-            {
-              "title": "How to Control Which Dynamics 365 Appointments Sync to Outlook Using XrmToolBox Sync Filter Manager",
-              "url": "https://nishantrana.me/2026/12/08/how-to-control-which-dynamics-365-appointments-sync-to-outlook-using-xrmtoolbox-sync-filter-manager/"
-            }
-          ],
-          "📢 Call for Speakers": [
-            {
-              "title": "Global Power Platform Bootcamp Germany - Online",
-              "url": "https://sessionize.com/global-power-platform-bootcamp-germany-2027/"
-            },
-            {
-              "title": "Global Power Platform & Agent Bootcamp Polish Edition - Online",
-              "url": "https://sessionize.com/gppb2027pl"
-            },
-            {
-              "title": "European Power Platform Conference - Ireland",
-              "url": "https://sessionize.com/eppc27/"
-            }
-          ],
-          "📺 Videos": [
-            {
-              "title": "Turn Your Model-Driven App into a Copilot Agent in Just a Few Clicks",
-              "url": "https://www.youtube.com/watch?v=GGCNaC4unLU"
-            },
-            {
-              "title": "Admin Changes to Managed Apps Built in Cowork!",
-              "url": "https://www.youtube.com/watch?v=XOzeK5L6a34"
-            },
-            {
-              "title": "How to Upload Files with Power Apps Modern Attachments Control",
-              "url": "https://www.youtube.com/watch?v=Jj9SiXSqbJc"
-            }
-          ]
-        },
-        "error": null
-      },
-      "power_platform_weekly": {
-        "name": "Power Platform Weekly",
-        "issue_number": 289,
-        "issue_date": "2026-12-21",
-        "url": "https://www.ppweekly.com/p/power-platform-weekly-issue-289",
-        "is_new": false,
-        "sections": {
-          "📰 Articles": [
-            {
-              "title": "MCP Events and the Business Central MCP server",
-              "url": "https://demiliani.com/2026/12/15/mcp-events-and-the-business-central-mcp-server/"
-            },
-            {
-              "title": "Power Platform Managed Identity for Dataverse Plug-ins",
-              "url": "https://aidevme.com/power-platform-managed-identity-dataverse-plugins/"
-            },
-            {
-              "title": "When Developer Environments Retire: Understanding the Change and Protecting What Matters",
-              "url": "https://carstengroth.wordpress.com/2026/12/15/when-developer-environments-retire-understanding-the-change-and-protecting-what-matters/"
-            },
-            {
-              "title": "Logic Apps Standard MCP Server for Copilot Studio: Low-Code Guide",
-              "url": "https://aidevme.com/copilot-studio-custom-mcp-server-logic-apps/"
-            },
-            {
-              "title": "Building No-Code AI Agents: A Power Platform Architect’s Review",
-              "url": "https://aidevme.com/building-no-code-ai-agents-review/"
-            },
-            {
-              "title": "GitLab issues from code app errors in Application Insights",
-              "url": "https://recursion.no/blogs/code-app-errors-application-insights-gitlab-issues/"
-            },
-            {
-              "title": "My OWASP review skill for Copilot Studio agents",
-              "url": "https://www.cloudappie.nl/owasp-review-skill-copilot-studio-agents/"
-            },
-            {
-              "title": "Journey Creation Agent in Customer Insights – Journeys: What It Builds and What It Skips",
-              "url": "https://paulinekolde.info/customer-insights-journey-creation-agent"
-            },
-            {
-              "title": "msagent CLI: Copilot Studio agents as code, from the terminal",
-              "url": "https://www.dynamics-chronicles.com/article/msagent-cli-copilot-studio-agents-as-code-from-the-terminal"
-            },
-            {
-              "title": "The Signal in the Noise",
-              "url": "https://xrm.dev/field-notes/the-signal-in-the-noise"
-            },
-            {
-              "title": "Power Automate Hidden Gem: Build Dynamic OData Filter Queries with Expressions",
-              "url": "https://www.flyingpolymath.com/post/power-automate-hidden-gem-dynamic-odata-filter-queries-with-expressions"
-            }
-          ],
-          "🎙️ Podcasts": [
-            {
-              "title": "Power Platform Boost Podcast",
-              "url": "https://www.buzzsprout.com/2147912/episodes/20283286-boost-rewind-the-human-side-of-ai"
-            },
-            {
-              "title": "Mondays at Microsoft Podcast",
-              "url": "https://www.youtube.com/watch?v=einQxyasBRc"
-            },
-            {
-              "title": "Message Center Show Podcast",
-              "url": "https://www.messagecentershow.com/e/memory-for-copilot-workspaces-live-updates-to-powerpoint-live-ep-451/"
-            }
-          ],
-          "📅 Events & Webinars": [
-            {
-              "title": "M365Con",
-              "url": "https://m365con.net/"
-            },
-            {
-              "title": "Cloud Tech Tallinn",
-              "url": "https://cloudtechtallinn.com/"
-            },
-            {
-              "title": "ColorCloud 2027",
-              "url": "https://colorcloud.rocks/"
-            },
-            {
-              "title": "DynamicsMinds 2027",
-              "url": "https://dynamicsminds.com/"
-            },
-            {
-              "title": "ECS 2027",
-              "url": "https://ecs.events/"
-            },
-            {
-              "title": "EPPC 2027",
-              "url": "https://espc.tech/conference/eppc-2027/"
-            }
-          ],
-          "💙 Out of the Blue": [
-            {
-              "title": "Available today: OpenAI’s GPT-6.3 Astra in Microsoft Copilot",
-              "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376"
-            },
-            {
-              "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot",
-              "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112"
-            },
-            {
-              "title": "Your plugins, available across all apps",
-              "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/your-plugins-available-across-all-apps/4582076"
-            },
-            {
-              "title": "Now available: Work IQ context enhancements for agents",
-              "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/4583052"
-            },
-            {
-              "title": "GitHub Copilot meets Microsoft IQ!",
-              "url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/"
-            },
-            {
-              "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
-              "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415"
-            },
-            {
-              "title": "Ignite 2026 recap: building AI agents that work with your team",
-              "url": "https://devblogs.microsoft.com/microsoft365dev/ignite-2026-recap-building-ai-agents-that-work-with-your-team/"
-            },
-            {
-              "title": "Make space for smarter AI: curate, clean, and optimize your Dataverse data",
-              "url": "https://www.microsoft.com/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/"
-            },
-            {
-              "title": "Secure by design: Stay in control of ISV app access – Part 2",
-              "url": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/"
-            },
-            {
-              "title": "Introducing near real-time data refresh for Power Pages",
-              "url": "https://www.microsoft.com/power-platform/blog/power-pages/introducing-near-real-time-data-refresh-for-power-pages/"
-            },
-            {
-              "title": "Power Platform Git integration support for Power Pages",
-              "url": "https://www.microsoft.com/power-platform/blog/power-pages/power-platform-git-integration-support-for-power-pages/"
-            },
-            {
-              "title": "Designing model-driven apps for ALM from day one",
-              "url": "https://devblogs.microsoft.com/powerplatform/designing-model-driven-apps-for-alm-from-day-one/"
-            },
-            {
-              "title": "Find the right people, expertise, context, and decisions with Copilot",
-              "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with-copilot/4582460"
-            },
-            {
-              "title": "Use Application Insights for Monitoring Power Pages Server Activity (Preview)",
-              "url": "https://www.microsoft.com/power-platform/blog/power-pages/use-application-insights-for-monitoring-power-pages-server-activity-preview/"
-            },
-            {
-              "title": "Every word counts: Capturing agent conversations at runtime",
-              "url": "https://microsoft.github.io/mcscatblog/posts/capture-conversation-transcript-at-runtime/"
-            },
-            {
-              "title": "Power Query Corner: Understand how your Power Query query runs",
-              "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785"
-            },
-            {
-              "title": "Power BI December 2026 feature summary",
-              "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242"
-            }
-          ],
-          "📺 Videos": [
-            {
-              "title": "Microsoft Power Apps Team Reveals What’s Coming Next for Canvas Apps",
-              "url": "https://www.youtube.com/watch?v=z0hTFZ9L3uQ"
-            },
-            {
-              "title": "Power Platform Solutions Explained: Managed vs Unmanaged",
-              "url": "https://www.youtube.com/watch?v=yz6UgalHEn0"
-            },
-            {
-              "title": "Stop Building Power Automate Flows by Hand?",
-              "url": "https://www.youtube.com/watch?v=ZoZVafGtxwY"
-            }
-          ]
-        },
-        "error": null
       }
     },
     "release_plans": {
@@ -969,6 +985,104 @@
       "source_url": "https://www.microsoft.com/microsoft-365/roadmap",
       "data_url": "https://www.microsoft.com/releasecommunications/api/v1/m365",
       "items": [
+        {
+          "id": 583239,
+          "title": "Microsoft Edge: Modernized network error pages",
+          "description": "Microsoft Edge is modernizing its built-in network error pages with updated visual styling and accessibility improvements using the latest Edge UI design system.\nExisting error page functionality, offline behavior, and enterprise policies remain unchanged.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-24T00:00:52",
+          "modified": "2026-12-24T00:00:52",
+          "ga_date": "February CY2027",
+          "preview_date": "",
+          "products": [
+            "Microsoft Edge"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583239"
+        },
+        {
+          "id": 506743,
+          "title": "Microsoft 365: PAYGO consumption-based meter for your extra SharePoint storage needs",
+          "description": "Use the new PAYGO consumption-based meter to pay for your extra SharePoint storage needs. This reduces the operational overhead associated with purchasing extra storage packs and more seamlessly integrates with Microsoft 365 Archive.",
+          "status": "Rolling out",
+          "change_type": "updated",
+          "created": "2025-09-26T22:15:02",
+          "modified": "2026-12-23T23:59:36",
+          "ga_date": "January CY2027",
+          "preview_date": "June CY2026",
+          "products": [
+            "Microsoft 365"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=506743"
+        },
+        {
+          "id": 580473,
+          "title": "Power Automate: Auto-recovery of desktop flows",
+          "description": "Power Automate will automatically recover desktop flows after unexpected failures, helping preserve work in progress and minimize the loss of unsaved changes. Makers can quickly resume their work without having to recreate changes made before the failure.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-23T23:59:08",
+          "modified": "2026-12-23T23:59:08",
+          "ga_date": "March CY2027",
+          "preview_date": "",
+          "products": [
+            "Power Automate"
+          ],
+          "platforms": [
+            "Desktop"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=580473"
+        },
+        {
+          "id": 573362,
+          "title": "Dynamics 365 Business Central: Copilot and agents - Enable Microsoft Copilot chat experience",
+          "description": "The updated Microsoft Copilot chat experience introduces a modern, consistent, and intuitive interface that aligns Business Central with the broader Microsoft Copilot ecosystem. The enhancement modernizes the chat panel, streamlines navigation, and improves user workflows by adopting familiar interaction patterns from Microsoft Copilot.\nThis update benefits users who regularly interact with Copilot to accelerate daily tasks - especially operations managers, accountants, sales representatives, an",
+          "status": "In development",
+          "change_type": "updated",
+          "created": "2026-09-30T23:31:03",
+          "modified": "2026-12-23T17:53:21",
+          "ga_date": "January CY2027",
+          "preview_date": "October CY2026",
+          "products": [
+            "Dynamics 365 Business Central"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=573362"
+        },
         {
           "id": 577899,
           "title": "Dynamics 365 Sales: Customer Context",
@@ -1377,92 +1491,9 @@
             "GCC High"
           ],
           "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583108"
-        },
-        {
-          "id": 566523,
-          "title": "Microsoft Teams: Facilitator follow-up mode",
-          "description": "Chat naturally with Facilitator without tagging it each time.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-11-06T23:04:41",
-          "modified": "2026-12-22T00:09:31",
-          "ga_date": "April CY2027",
-          "preview_date": "April CY2027",
-          "products": [
-            "Microsoft Teams",
-            "Microsoft Copilot (Microsoft 365)"
-          ],
-          "platforms": [
-            "Android",
-            "Desktop",
-            "iOS",
-            "Mac",
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability",
-            "Preview"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=566523"
-        },
-        {
-          "id": 576275,
-          "title": "Planner: Custom Views for plans",
-          "description": "Custom views lets users save a custom view of a plan and return to it later without re-applying filters, sorting, grouping, and other view customizations. A team can reuse saved views for triage, prioritization, work tracking, and more.",
-          "status": "In development",
-          "change_type": "updated",
-          "created": "2026-10-23T21:59:27",
-          "modified": "2026-12-22T00:03:32",
-          "ga_date": "January CY2027",
-          "preview_date": "",
-          "products": [
-            "Planner"
-          ],
-          "platforms": [
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "Worldwide (Standard Multi-Tenant)",
-            "GCC",
-            "GCC High",
-            "DoD"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=576275"
-        },
-        {
-          "id": 583099,
-          "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
-          "description": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data.",
-          "status": "In development",
-          "change_type": "new",
-          "created": "2026-12-22T00:03:26",
-          "modified": "2026-12-22T00:03:26",
-          "ga_date": "January CY2027",
-          "preview_date": "",
-          "products": [
-            "Microsoft Copilot (Microsoft 365)"
-          ],
-          "platforms": [
-            "Android",
-            "iOS",
-            "Web"
-          ],
-          "release_phase": [
-            "General Availability"
-          ],
-          "cloud_instances": [
-            "GCC High"
-          ],
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583099"
         }
       ],
-      "total_updates": 19,
+      "total_updates": 20,
       "error": null
     }
   },
