@@ -1,37 +1,19 @@
 {
-  "generated_at": "2026-12-28T21:19:29.388700Z",
+  "generated_at": "2026-12-29T18:29:07.452455Z",
   "window_hours": 48,
   "sources": {
     "youtube": {
       "overlanding": [
         {
-          "creator": "This Story Till Now",
-          "handle": "@ThisStoryTillNow",
-          "channel_id": "UC_QteyvNZKtK5qPWlPbrl-Q",
+          "creator": "TrailRecon",
+          "handle": "@TrailRecon",
+          "channel_id": "UCEEgz9PD6iTRSB0VXNbWvRw",
           "videos": [
             {
-              "title": "The view from inside the mine",
-              "url": "https://www.youtube.com/shorts/pGyfY5TfpC4",
-              "published": "2026-12-28T21:02:42Z",
-              "description": "We found a rope disappearing into the darkness. Brad wanted to know if I could imagine working in there. I had a pretty quick answer. Full episode on YouTube at The Story Till Now. #AbandonedMine #GhostTowns"
-            },
-            {
-              "title": "10 DAYS Pushing The Limits Of My Overland Truck! (DAMAGED!)",
-              "url": "https://www.youtube.com/watch?v=55u9E3KrXaM",
-              "published": "2026-12-28T00:00:11Z",
-              "description": "#bluetti #BluettiElite30mini #BluettiBoxingDaySale #SolarGenerator #HomeBackupPower #PortablePowerStation\n\n⚡BLUETTI Elite 30 mini: https://bit.ly/4fTYRHf\n\n🎁 Celebrate the season with BLUETTI’s Boxing Day Power Sale, with up to 63% OFF! Find the perfect power station to keep you powered through the winter👉 http://bit.ly/3IZOtjP\nUse my code Thestorytillnow to save an extra 5% OFF\n\nSign up with my link and save 20% on OnX Off-Road: https://bit.ly/onxoffroadtstn\n\nSUBSCRIBE TO TSTN MAGAZINE ($11.40 a"
-            },
-            {
-              "title": "10 Days Overlanding With Brad",
-              "url": "https://www.youtube.com/shorts/kzgI6hVHS7Y",
-              "published": "2026-12-27T21:53:51Z",
-              "description": "Ten days overlanding through California, Nevada and Arizona with @trailrecon. Our four-part series on The Story Till Now. #Overlanding #OffRoad"
-            },
-            {
-              "title": "The resort Brad promised",
-              "url": "https://www.youtube.com/shorts/Z37EDX___T8",
-              "published": "2026-12-27T02:02:06Z",
-              "description": "Brad told me he knew a great resort town on the Salton Sea. Apparently there was no lifeguard on duty. Full trip on YouTube Sunday. #BombayBeach #SaltonSea @TrailRecon"
+              "title": "We Camped in an Abandoned Mining Town",
+              "url": "https://www.youtube.com/shorts/JBGRaaoCmmU",
+              "published": "2026-12-29T16:52:05Z",
+              "description": ""
             }
           ],
           "error": null
@@ -51,9 +33,62 @@
           "error": null
         },
         {
-          "creator": "TrailRecon",
-          "handle": "@TrailRecon",
-          "channel_id": "UCEEgz9PD6iTRSB0VXNbWvRw",
+          "creator": "This Story Till Now",
+          "handle": "@ThisStoryTillNow",
+          "channel_id": "UC_QteyvNZKtK5qPWlPbrl-Q",
+          "videos": [
+            {
+              "title": "Did we lose a tooth?",
+              "url": "https://www.youtube.com/shorts/4ppFasIcoXM",
+              "published": "2026-12-29T02:01:38Z",
+              "description": "That little piece of metal was the last thing I wanted to find in the diff. Turns out we had just enough tools to get rolling again. Full repair on YouTube at The Story Till Now. #TrailRepair #4x4"
+            },
+            {
+              "title": "The view from inside the mine",
+              "url": "https://www.youtube.com/shorts/pGyfY5TfpC4",
+              "published": "2026-12-28T21:02:42Z",
+              "description": "We found a rope disappearing into the darkness. Brad wanted to know if I could imagine working in there. I had a pretty quick answer. Full episode on YouTube at The Story Till Now. #AbandonedMine #GhostTowns"
+            },
+            {
+              "title": "10 DAYS Pushing The Limits Of My Overland Truck! (DAMAGED!)",
+              "url": "https://www.youtube.com/watch?v=55u9E3KrXaM",
+              "published": "2026-12-28T00:00:11Z",
+              "description": "#bluetti #BluettiElite30mini #BluettiBoxingDaySale #SolarGenerator #HomeBackupPower #PortablePowerStation\n\n⚡BLUETTI Elite 30 mini: https://bit.ly/4fTYRHf\n\n🎁 Celebrate the season with BLUETTI’s Boxing Day Power Sale, with up to 63% OFF! Find the perfect power station to keep you powered through the winter👉 http://bit.ly/3IZOtjP\nUse my code Thestorytillnow to save an extra 5% OFF\n\nSign up with my link and save 20% on OnX Off-Road: https://bit.ly/onxoffroadtstn\n\nSUBSCRIBE TO TSTN MAGAZINE ($11.40 a"
+            },
+            {
+              "title": "10 Days Overlanding With Brad",
+              "url": "https://www.youtube.com/shorts/kzgI6hVHS7Y",
+              "published": "2026-12-27T21:53:51Z",
+              "description": "Ten days overlanding through California, Nevada and Arizona with @trailrecon. Our four-part series on The Story Till Now. #Overlanding #OffRoad"
+            }
+          ],
+          "error": null
+        },
+        {
+          "creator": "VentureToRoam",
+          "handle": "@VentureToRoam",
+          "channel_id": "UCfAtRPIM8OOVhyVXWHnvaIQ",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Casey 250",
+          "handle": "@Casey250",
+          "channel_id": "UCaE68iLdChFimyvhXy2XPWA",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Lil and Jake",
+          "handle": "@lilandjake",
+          "channel_id": "UCI5nuVPmxCt4VwSprm-gpAg",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Craving.Outdoors",
+          "handle": "@Craving.Outdoors",
+          "channel_id": "UCzHx4YhJTwZ_HG_D-Q1lpSA",
           "videos": [],
           "error": null
         },
@@ -61,13 +96,6 @@
           "creator": "LetsGetLost",
           "handle": "@LetsGetLost",
           "channel_id": "UCwiFE-kz0FZR8JJv3DTlocQ",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "VentureToRoam",
-          "handle": "@VentureToRoam",
-          "channel_id": "UCfAtRPIM8OOVhyVXWHnvaIQ",
           "videos": [],
           "error": null
         },
@@ -83,27 +111,6 @@
               "description": "Armageddon is outside, the lights are flickering, and The Ginger has officially hit the age where chrome starts looking good. Perfect time to talk about the truck people have been begging for since the early 2000s.\n\nIn today's episode Paul and The Ginger break down the 2027 Ram 2500 Power Wagon with the Cummins diesel. Everyone asked for it. Ram delivered. But was it worth what they took away?\n\n#PowerWagon #RamPowerWagon #Cummins #Ram2500\n\nHere's what you get: the 6.7L High-Output Cummins with 4"
             }
           ],
-          "error": null
-        },
-        {
-          "creator": "Lil and Jake",
-          "handle": "@lilandjake",
-          "channel_id": "UCI5nuVPmxCt4VwSprm-gpAg",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "Casey 250",
-          "handle": "@Casey250",
-          "channel_id": "UCaE68iLdChFimyvhXy2XPWA",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "Craving.Outdoors",
-          "handle": "@Craving.Outdoors",
-          "channel_id": "UCzHx4YhJTwZ_HG_D-Q1lpSA",
-          "videos": [],
           "error": null
         }
       ],
@@ -130,30 +137,9 @@
           "error": null
         },
         {
-          "creator": "Daniel Anderson",
-          "handle": "@DanielAndersonAU",
-          "channel_id": "UCsYYpxfrYrZaKwFPGM7shtQ",
-          "videos": [],
-          "error": null
-        },
-        {
           "creator": "Matthew Devaney",
           "handle": "@MatthewDevaney",
           "channel_id": "UCuBK42yA0I1sfmsZTCL_t2w",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "April Dunnam",
-          "handle": "@AprilDunnam",
-          "channel_id": "UCz_x76EBX5UXsV27drGNh6w",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "Reza Dorrani",
-          "handle": "@RezaDorrani",
-          "channel_id": "UCvBYTqRx-n_8KzFO0MJlUVw",
           "videos": [],
           "error": null
         },
@@ -165,23 +151,16 @@
           "error": null
         },
         {
+          "creator": "Reza Dorrani",
+          "handle": "@RezaDorrani",
+          "channel_id": "UCvBYTqRx-n_8KzFO0MJlUVw",
+          "videos": [],
+          "error": null
+        },
+        {
           "creator": "DamoBird365",
           "handle": "@DamoBird365",
           "channel_id": "UC-NCKrEw6CM8fidaIk-yrUQ",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "Bright Ideas Agency",
-          "handle": "@brightideasagency",
-          "channel_id": "UCnv9vvr7tQVQ07iSe4rZgWQ",
-          "videos": [],
-          "error": null
-        },
-        {
-          "creator": "Power Squared",
-          "handle": "@PowerSquared",
-          "channel_id": "UCoDxmKfgtkGeXezviLXUGIw",
           "videos": [],
           "error": null
         },
@@ -200,17 +179,45 @@
           "error": null
         },
         {
+          "creator": "April Dunnam",
+          "handle": "@AprilDunnam",
+          "channel_id": "UCz_x76EBX5UXsV27drGNh6w",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Daniel Anderson",
+          "handle": "@DanielAndersonAU",
+          "channel_id": "UCsYYpxfrYrZaKwFPGM7shtQ",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Bright Ideas Agency",
+          "handle": "@brightideasagency",
+          "channel_id": "UCnv9vvr7tQVQ07iSe4rZgWQ",
+          "videos": [
+            {
+              "title": "Achieve More with Copilot in 2027 by Doing Less",
+              "url": "https://www.youtube.com/watch?v=8CI-jOJyTGs",
+              "published": "2026-12-29T11:00:33Z",
+              "description": "Copilot was sold as a way to clear the digital debt of too many emails, meetings and notifications, but in most businesses I work with it has mostly been pointed at producing more. In this video I look at why, the traps I see people falling into, and how to make 2027 about doing less with more.\n\n➡️ Do you need help with your Microsoft 365 Copilot adoption or other digital transformation? Get in touch https://brightideasagency.com/engage?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=20"
+            }
+          ],
+          "error": null
+        },
+        {
+          "creator": "Power Squared",
+          "handle": "@PowerSquared",
+          "channel_id": "UCoDxmKfgtkGeXezviLXUGIw",
+          "videos": [],
+          "error": null
+        },
+        {
           "creator": "Steve Corey",
           "handle": "@stevecorey365",
           "channel_id": "UCOZthH-jESHnUuH2HDyYONg",
-          "videos": [
-            {
-              "title": "Why Your Copilot Strategy is Failing (And How to Fix It)",
-              "url": "https://www.youtube.com/watch?v=x-8J2uYbuKw",
-              "published": "2026-12-27T18:00:17Z",
-              "description": "Your team uses Microsoft 365 Copilot, but is work getting better? Here's how to turn Copilot usage into real value. 🔴 Want Copilot to actually improve how your team works? Book a 30-minute strategy call ➡️ https://go.stevecorey.com/beyond\n\n⭐️ Stay up to date on the latest Copilot features and changes ➡️ https://stevecorey.com/insights\n\n⁉️ Need help picking the right AI technology for your needs? https://www.videotec.io/copilot-solution-finder\n\n\n=============================\nResources mentioned i"
-            }
-          ],
+          "videos": [],
           "error": null
         }
       ],
@@ -220,6 +227,20 @@
           "handle": "@GuyInACube",
           "channel_id": "UCFp1vaKzpfvoGai0vE5VJ0w",
           "videos": [],
+          "error": null
+        },
+        {
+          "creator": "RADACAD",
+          "handle": "@RADACAD",
+          "channel_id": "UCsOfIwAXj1fT6LDqEDEAb4g",
+          "videos": [
+            {
+              "title": "Free Power BI Full Course for Beginners 2027 | Part 2: Power BI Service, Publish and Share Reports",
+              "url": "https://www.youtube.com/watch?v=8P5E5_pBs8o",
+              "published": "2026-12-28T21:23:18Z",
+              "description": "Your report is built. Now it is time to get it in front of people. In Part 2 of this free Power BI course for beginners (2027 version), I walk you through the Power BI service: how to publish a report from Power BI Desktop, how the report and the semantic model work as two separate items, how to share the report with your users, how to schedule the refresh, and how to share it through an Org App.\n\nThis is a full demo with explanation, from the very first click on Publish to sharing the finished "
+            }
+          ],
           "error": null
         },
         {
@@ -234,6 +255,30 @@
           "handle": "@PowerBITips",
           "channel_id": "UCPwPrIpZwlfIKcoUpRwl9OQ",
           "videos": [
+            {
+              "title": "588 - Excel Canvas turns your spreadsheet into HTML",
+              "url": "https://www.youtube.com/shorts/DT9tujzNeHc",
+              "published": "2026-12-29T17:12:55Z",
+              "description": "588 - Ever heard of Excel Canvas? It is a Copilot feature that turns a spreadsheet into HTML, so one of your tabs becomes a report visual. Describe what you want, and an agent builds the page.\n\nhttps://buff.ly/2HCyO5E\n\n#excel #copilot #powerbi #html"
+            },
+            {
+              "title": "Certified, and Agent Built - Ep.593 - Power BI tips",
+              "url": "https://www.youtube.com/watch?v=V4BRnrLIhgQ",
+              "published": "2026-12-29T13:32:35Z",
+              "description": "Follow Us\nMike: https://www.linkedin.com/in/michaelcarlo/\nTommy: https://www.linkedin.com/in/tommypuglia/"
+            },
+            {
+              "title": "588 - Power BI Desktop just did a cell divide",
+              "url": "https://www.youtube.com/shorts/AFqw7iuTxAI",
+              "published": "2026-12-29T13:00:13Z",
+              "description": "588 - Power BI Desktop just split like a dividing cell. The new cell is called apps, and it stays tied to the semantic model and to Copilot. You build by talking to it.\n\nhttps://buff.ly/2HCyO5E\n\n#powerbi #fabric #copilot #apps"
+            },
+            {
+              "title": "588 - A Power BI report is opinionated HTML",
+              "url": "https://www.youtube.com/shorts/rTqZTMs4aUI",
+              "published": "2026-12-29T01:04:54Z",
+              "description": "588 - A Power BI report is opinionated HTML, and once you publish it, the page is just a website. The semantic model under that page is still the fast part. The open question is who writes the HTML, Power BI or an agent.\n\nhttps://buff.ly/2HCyO5E\n\n#powerbi #semanticmodel #aiagents #html"
+            },
             {
               "title": "588 - I had a Cursor dashboard in 5 minutes",
               "url": "https://www.youtube.com/shorts/FJlpzKdbMFc",
@@ -263,24 +308,6 @@
               "url": "https://www.youtube.com/shorts/FZA4BzYXfQQ",
               "published": "2026-12-27T21:04:04Z",
               "description": "588 - Topics and templates just landed for data agents. If someone asks about freight and freight is a topic, the agent grabs the notes you attached to that word. Copilot can route straight to that sub-agent.\n\nhttps://buff.ly/2HCyO5E\n\n#dataagents #fabric #copilot #powerbi"
-            },
-            {
-              "title": "588 - Pro workspaces get 1GB of Horizon DB",
-              "url": "https://www.youtube.com/shorts/v3m8utXFKdw",
-              "published": "2026-12-27T17:08:18Z",
-              "description": "588 - A Pro workspace now gets 1GB of Horizon DB. That is basically Postgres, which means writeback inside Power BI Pro. They said for now, and they also said this one stays.\n\nhttps://buff.ly/2HCyO5E\n\n#powerbi #fabric #horizondb #postgres"
-            },
-            {
-              "title": "588 - People are now the bottleneck for agents",
-              "url": "https://www.youtube.com/shorts/EunDTnAKD6Q",
-              "published": "2026-12-27T13:00:27Z",
-              "description": "588 - People are the bottleneck now. Spend months with agents and the mystery fades. A handful of prompts can then make the API call and build the whole report.\n\nhttps://buff.ly/2HCyO5E\n\n#aiagents #powerbi #fabric #copilot"
-            },
-            {
-              "title": "588 - This is Power BI Desktop all over again",
-              "url": "https://www.youtube.com/shorts/PygdX7zlLIw",
-              "published": "2026-12-27T01:04:01Z",
-              "description": "588 - This sounds oddly familiar if you were around when Power BI Desktop launched. Drag and drop meant a spouse with no Power BI experience could build a dashboard in a day. Agentic apps are hitting that same moment.\n\nhttps://buff.ly/2HCyO5E\n\n#powerbi #aiagents #fabric #analytics"
             }
           ],
           "error": null
@@ -298,16 +325,29 @@
             }
           ],
           "error": null
-        },
-        {
-          "creator": "RADACAD",
-          "handle": "@RADACAD",
-          "channel_id": "UCsOfIwAXj1fT6LDqEDEAb4g",
-          "videos": [],
-          "error": null
         }
       ],
       "ai": [
+        {
+          "creator": "NateBJones",
+          "handle": "@NateBJones",
+          "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+          "videos": [
+            {
+              "title": "I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model",
+              "url": "https://www.youtube.com/watch?v=zoQIBh8mDkA",
+              "published": "2026-12-29T15:00:13Z",
+              "description": "I tested Anthropic's new Claude models, Sonnet 5.6 and Opus 5.6, on the same jobs to see which work goes to the cheaper Sonnet, when Opus earns its price, and how to tell whether a second AI is worth paying for. The test kit is in the full post.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/claude-sonnet-vs-opus-5-6?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=claude-sonnet-vs-opus-5-6-launch&amp;utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the"
+            },
+            {
+              "title": "Why your PM job might vanish by 2027 #ai #productmanagement",
+              "url": "https://www.youtube.com/shorts/DgbWsJM1eY8",
+              "published": "2026-12-28T15:00:33Z",
+              "description": "Use AI for product job interviews to turn messy requirements into clean, engineer-readable documentation. This workflow makes your prototyping process more predictable.\n\nIn 2027, the daily use of AI in product development goes beyond simple generation. We look at how to process chaotic input into structured technical requirements that actually guide your engineers. By documenting your initial requirements clearly, you create a prototype that reflects your exact intent rather than guessing at cus"
+            }
+          ],
+          "error": null
+        },
         {
           "creator": "Alex Finn",
           "handle": "@AlexFinn",
@@ -318,12 +358,6 @@
               "url": "https://www.youtube.com/shorts/huWq6Kc0xIk",
               "published": "2026-12-28T01:00:39Z",
               "description": ""
-            },
-            {
-              "title": "Claude Duet just released a MASSIVE update",
-              "url": "https://www.youtube.com/watch?v=qtJetymEFl4",
-              "published": "2026-12-26T23:13:20Z",
-              "description": "This new Claude Duet update makes it incredible\n\nJoin the Vibe Coding Academy: https://www.skool.com/vibe-coding-academy\n\nFollow my Instagram! http://instagram.com/alexfinnai\nMASSIVE database of AI agent use cases: https://agentusecases.ai/\nSign up for my free newsletter: https://www.shipitweekly.com/\nFollow my X: https://x.com/AlexFinn\nHenry Intelligent Machines (my new startup): https://meethenry.ai\nMy $300k/yr AI app: https://www.creatorbuddy.io/\n\nTimestamps:\n0:00 Why Claude Duet Is So Good N"
             }
           ],
           "error": null
@@ -336,6 +370,32 @@
           "error": null
         },
         {
+          "creator": "Nate Herk",
+          "handle": "@NateHerk",
+          "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+          "videos": [
+            {
+              "title": "These 5 Claude Skills Are the New SEO",
+              "url": "https://www.youtube.com/watch?v=koGxM6asj0U",
+              "published": "2026-12-29T17:55:37Z",
+              "description": "Try Blotato: https://www.blotato.com/?ref=nate\nUse code NATE30 for 30% off\nFREE AEO skills for Claude Code: https://www.skool.com/ai-automation-society/classroom/2f7c4aea?md=85f0e2eb9ed64bb6a5b936532cfad72c&amp;el=claude-code-geo&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\nFREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=claude-code-geo&amp;sl=yt_claude-code-geo\n\nMy Tools💻\nFREE MONTH voice to text: https:/"
+            },
+            {
+              "title": "People Are Using Claude to Fix Their WiFi?!",
+              "url": "https://www.youtube.com/shorts/_f9BfYdYLFU",
+              "published": "2026-12-29T12:20:23Z",
+              "description": ""
+            },
+            {
+              "title": "How Anthropic Uses Claude to Prevent Crashes",
+              "url": "https://www.youtube.com/shorts/UTdLYCysIFE",
+              "published": "2026-12-28T12:20:04Z",
+              "description": ""
+            }
+          ],
+          "error": null
+        },
+        {
           "creator": "Paul J Lipsky",
           "handle": "@PaulJLipsky",
           "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
@@ -345,60 +405,6 @@
               "url": "https://www.youtube.com/watch?v=WdiKD6jwyPc",
               "published": "2026-12-28T14:00:05Z",
               "description": "Try Fish Audio Drama 3, the open-weight voice model: https://fish.audio/?fpr=paulj\n🔗 This video is sponsored by Fish Audio.\n\nGoogle has released a flood of Gemini updates, but after spending over 100 hours with it this past month, I think only five really matter. I'll show you how I use the new Gemini Agent, which model to pick, and how to change one part of a photo without touching the rest.\n\nGoogle's New Antigravity For Knowledge Work: https://youtu.be/QjbubjsKqYc\n\n0:00 Intro\n0:31 Agent\n1:45 P"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "Nate Herk",
-          "handle": "@NateHerk",
-          "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-          "videos": [
-            {
-              "title": "How Anthropic Uses Claude to Prevent Crashes",
-              "url": "https://www.youtube.com/shorts/UTdLYCysIFE",
-              "published": "2026-12-28T12:20:04Z",
-              "description": ""
-            },
-            {
-              "title": "Ask Claude This Before Your Next Pitch",
-              "url": "https://www.youtube.com/shorts/WWBsqfzVfUo",
-              "published": "2026-12-27T12:20:01Z",
-              "description": ""
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "NateBJones",
-          "handle": "@NateBJones",
-          "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
-          "videos": [
-            {
-              "title": "Why your PM job might vanish by 2027 #ai #productmanagement",
-              "url": "https://www.youtube.com/shorts/DgbWsJM1eY8",
-              "published": "2026-12-28T15:00:33Z",
-              "description": "Use AI for product job interviews to turn messy requirements into clean, engineer-readable documentation. This workflow makes your prototyping process more predictable.\n\nIn 2027, the daily use of AI in product development goes beyond simple generation. We look at how to process chaotic input into structured technical requirements that actually guide your engineers. By documenting your initial requirements clearly, you create a prototype that reflects your exact intent rather than guessing at cus"
-            },
-            {
-              "title": "People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?",
-              "url": "https://www.youtube.com/watch?v=wtEzkMzKj1A",
-              "published": "2026-12-27T17:00:10Z",
-              "description": "How to protect your family and your business from AI scams in 2027, with five AI skills that help you rehearse the moments scammers count on.\n\nExecutive Circle members get the household and business security checkups, plus all 5 skills, each in a home and a work version, with the full post: https://natesnewsletter.substack.com/p/protect-family-business-ai-scams?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=protect-family-business-ai-scams-launch&amp;utm_content=description\n\nNate's Lib"
-            }
-          ],
-          "error": null
-        },
-        {
-          "creator": "Simon Scrapes",
-          "handle": "@SimonScrapes",
-          "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-          "videos": [
-            {
-              "title": "Every Life-Changing Claude Cheat Code That ACTUALLY Works",
-              "url": "https://www.youtube.com/watch?v=eNxW99ua70Y",
-              "published": "2026-12-27T15:57:43Z",
-              "description": "🚀 Grab the social media studio for video content: https://skool.com/scrapes\nDon't miss the next build - https://www.youtube.com/@simonscrapes?sub_confirmation=1\n\nEight Claude skills you install with one command, each doing a job a normal Claude chat can't, tested live on real work. We start with how to install a skill and check it's safe, then go through skills that help you understand what you've already got (graphify, codebase-to-course, book-to-skill), skills that make things (archify, hallma"
             }
           ],
           "error": null
@@ -433,6 +439,13 @@
           "creator": "Dewain Robinson",
           "handle": "@DewainRobinson",
           "channel_id": "UCSxb0EDb5vw4pRcgW0hQ8Ug",
+          "videos": [],
+          "error": null
+        },
+        {
+          "creator": "Simon Scrapes",
+          "handle": "@SimonScrapes",
+          "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
           "videos": [],
           "error": null
         },
@@ -933,8 +946,459 @@
     "m365_roadmap": {
       "source_url": "https://www.microsoft.com/microsoft-365/roadmap",
       "data_url": "https://www.microsoft.com/releasecommunications/api/v1/m365",
-      "items": [],
-      "total_updates": 0,
+      "items": [
+        {
+          "id": 583881,
+          "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+          "description": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it.\n\nShare from the workflows page or the designer.\nReview the connections the workflow uses and their permissions before sharing.\nSee who the workflow is shared with when reopening Share.\nCo-owners can edit and run the workflow.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:15:13",
+          "modified": "2026-12-29T00:15:13",
+          "ga_date": "February CY2027",
+          "preview_date": "",
+          "products": [
+            "Microsoft Copilot Studio"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "GCC High"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583881"
+        },
+        {
+          "id": 583880,
+          "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+          "description": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it.\n\nShare from the workflows page or the designer.\nReview the connections the workflow uses and their permissions before sharing.\nSee who the workflow is shared with when reopening Share.\nCo-owners can edit and run the workflow.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:15:13",
+          "modified": "2026-12-29T00:15:13",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "Microsoft Copilot Studio"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "GCC"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583880"
+        },
+        {
+          "id": 583879,
+          "title": "Copilot Studio: Service principal owner for workflows in GCC High",
+          "description": "Workflows can now be owned by a service principal (a Microsoft Entra app registration) instead of a named user account.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:15:13",
+          "modified": "2026-12-29T00:15:13",
+          "ga_date": "February CY2027",
+          "preview_date": "",
+          "products": [
+            "Microsoft Copilot Studio"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "GCC High"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583879"
+        },
+        {
+          "id": 583878,
+          "title": "Copilot Studio: Service principal owner for workflows in GCC",
+          "description": "In GCC, workflows can now be owned by a service principal, a Microsoft Entra app registration, instead of a named user account.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:15:13",
+          "modified": "2026-12-29T00:15:13",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "Microsoft Copilot Studio"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "GCC"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583878"
+        },
+        {
+          "id": 583497,
+          "title": "Viva Glint: View and export deleted users",
+          "description": "Glint service admins can view and export a list of eligible deleted users, including deletion details, to support user management, auditing, and reconciliation.\nThe view is read-only and does not restore users.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:15:13",
+          "modified": "2026-12-29T00:15:13",
+          "ga_date": "February CY2027",
+          "preview_date": "",
+          "products": [
+            "Microsoft Viva"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)",
+            "GCC"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583497"
+        },
+        {
+          "id": 583235,
+          "title": "Outlook: Select a range of cells in a table column in received email on Outlook on the web and new Outlook for Windows",
+          "description": "When you receive a table in an email on Outlook Web or New Outlook for Windows, your ability to select content will be much improved.\nSoon, you will be able to use your mouse to select content in a column, not just content across a row or the whole table.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:15:13",
+          "modified": "2026-12-29T00:15:13",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "Outlook"
+          ],
+          "platforms": [
+            "Desktop",
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)",
+            "GCC"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=583235"
+        },
+        {
+          "id": 513284,
+          "title": "Microsoft Copilot (Microsoft 365): Enable Microsoft 365 Copilot Integration with SharePoint Server",
+          "description": "Customers can now connect Microsoft 365 Copilot to SharePoint Server with Copilot connectors to query and manage enterprise documents.",
+          "status": "Launched",
+          "change_type": "updated",
+          "created": "2025-10-24T22:00:49",
+          "modified": "2026-12-29T00:09:44",
+          "ga_date": "December CY2025",
+          "preview_date": "",
+          "products": [
+            "Microsoft Copilot (Microsoft 365)"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=513284"
+        },
+        {
+          "id": 515161,
+          "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector",
+          "description": "Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector.",
+          "status": "Launched",
+          "change_type": "updated",
+          "created": "2025-10-23T23:00:40",
+          "modified": "2026-12-29T00:08:39",
+          "ga_date": "December CY2025",
+          "preview_date": "",
+          "products": [
+            "Microsoft Copilot (Microsoft 365)"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=515161"
+        },
+        {
+          "id": 516043,
+          "title": "Microsoft Edge: PDF Viewer Performance Improvement and Minor Visual Updates",
+          "description": "The PDF Viewer in Microsoft Edge is enhancing responsiveness and introducing a series of subtle visual upgrades aimed at improving overall usability and utility. This migration ensures UI coherence with the rest of the browser while maintaining the same user experience.\nThe update focuses on improving underlying performance, consistency in design elements, and a smoother interaction without altering any existing workflows for users.",
+          "status": "In development",
+          "change_type": "updated",
+          "created": "2025-10-16T23:15:52",
+          "modified": "2026-12-29T00:08:27",
+          "ga_date": "February CY2027",
+          "preview_date": "",
+          "products": [
+            "Microsoft Edge"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=516043"
+        },
+        {
+          "id": 558565,
+          "title": "Microsoft Purview: Data Loss Prevention – Inline DLP for Prompts for Microsoft Foundry apps and agents ",
+          "description": "With Purview enabled in Microsoft Foundry, Purview admins can setup inline DLP policies to prompts on Foundry built apps and agents to ensure data loss prevention of sensitive data. Updated December 28, 2026: We have decided not to move forward with this change at this time. We apologize for any inconvenience.",
+          "status": "Cancelled",
+          "change_type": "updated",
+          "created": "2026-04-02T23:15:15",
+          "modified": "2026-12-29T00:08:18",
+          "ga_date": "October CY2026",
+          "preview_date": "May CY2026",
+          "products": [
+            "Microsoft Purview"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=558565"
+        },
+        {
+          "id": 570662,
+          "title": "Microsoft Edge: Select Password from the context menu",
+          "description": "Users can now manually access saved credentials when password suggestions don't appear automatically. When a user right-clicks a recognized username or password field, a new Select Password option appears in the context menu. This provides a reliable fallback path for sign-in scenarios where autofill suggestions are not surfaced, reducing the need for users to copy credentials manually. No configuration is required, and existing password management policies continue to apply.",
+          "status": "In development",
+          "change_type": "updated",
+          "created": "2026-10-30T22:08:34",
+          "modified": "2026-12-29T00:07:43",
+          "ga_date": "March CY2027",
+          "preview_date": "",
+          "products": [
+            "Microsoft Edge"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=570662"
+        },
+        {
+          "id": 580878,
+          "title": "Dynamics 365 Contact Center: Personalized overflow and transfer experiences for DID overflows",
+          "description": "Enhance DID overflow with more flexible, context-aware actions when a dialed-in user is unable to accept a call. Using Conversation Orchestration playbooks, organizations can tailor the overflow experience based on the dialed user and give callers multiple paths to continue their interaction.\nKey capabilities:\nUser-aware overflow: Configure different overflow actions based on the presence of the dialed-in user.\nTransfer to Teams: Redirect the call to the user’s Teams application when they are un",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:07:22",
+          "modified": "2026-12-29T00:07:22",
+          "ga_date": "April CY2027",
+          "preview_date": "February CY2027",
+          "products": [
+            "Dynamics 365 Contact Center"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=580878"
+        },
+        {
+          "id": 582577,
+          "title": "Dynamics 365 Project Operations: Enable Scheduled Vendor Invoices Auto-Matching and Confirmation",
+          "description": "This feature supports reliable subcontract vendor invoice processing in environments that use asynchronous dual-write. When the feature is enabled, vendor invoice line matching and vendor invoice confirmation are performed through scheduled processing instead of being triggered immediately when records are created in Dataverse. The process validates that all expected actuals and vendor invoice lines are available and that the invoice lines are matched before confirming the vendor invoice.\n\n\n\nFie",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:05:42",
+          "modified": "2026-12-29T00:05:42",
+          "ga_date": "March CY2027",
+          "preview_date": "",
+          "products": [
+            "Dynamics 365 Project Operations"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582577"
+        },
+        {
+          "id": 582580,
+          "title": "Outlook: Quick Actions for Calendar Events",
+          "description": "Enable users to quickly edit, duplicate, RSVP to, and manage events directly from the calendar grid without opening event details. Simply long-press an event when viewing your calendar, and select the action from the context menu.",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:05:34",
+          "modified": "2026-12-29T00:05:34",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "Outlook"
+          ],
+          "platforms": [
+            "Android",
+            "iOS"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)",
+            "GCC",
+            "GCC High"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582580"
+        },
+        {
+          "id": 582581,
+          "title": " Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+          "description": "We're introducing the Power Automate for desktop MCP server in public preview, enabling makers to create, troubleshoot, and maintain desktop flows using their preferred AI coding assistants, including GitHub Copilot CLI, Claude Code, Codex, Cursor, and OpenCode.\nBy connecting AI coding assistants to Power Automate for desktop through the Model Context Protocol (MCP), makers can describe what they want to automate in natural language and use AI to build or modify desktop flows.\nWhat's new\n\nAI-ass",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:04:11",
+          "modified": "2026-12-29T00:04:11",
+          "ga_date": "March CY2027",
+          "preview_date": "February CY2027",
+          "products": [
+            "Power Automate"
+          ],
+          "platforms": [
+            "Desktop"
+          ],
+          "release_phase": [
+            "General Availability",
+            "Preview"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)",
+            "GCC",
+            "GCC High",
+            "DoD"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582581"
+        },
+        {
+          "id": 582582,
+          "title": " Power Automate: Replay desktop flow runs in the designer",
+          "description": "We're introducing a new debugging experience in Power Automate for desktop that enables makers to open previously executed desktop flow runs directly from the Power Automate portal and replay them in the designer.\nInstead of investigating execution logs separately, makers can now examine the flow's actions, execution logs, and variable values together in a synchronized view. When video logging is enabled for unattended runs, recorded video can also be replayed alongside the flow execution.\nWhat'",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:03:59",
+          "modified": "2026-12-29T00:03:59",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "Power Automate"
+          ],
+          "platforms": [
+            "Desktop"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)",
+            "GCC",
+            "GCC High",
+            "DoD"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582582"
+        },
+        {
+          "id": 582583,
+          "title": "Power Automate: Access desktop flow execution logs from external logging systems",
+          "description": "We're introducing a new capability that allows organizations to access desktop flow execution logs stored in their own external logging systems directly from Power Automate.\nOrganizations can configure an external logging URL at the environment level. When users investigate a desktop flow run, Power Automate provides a link to the corresponding logs in the configured external system.\nWhat's new\n\nExternal logging integration:\nConnect Power Automate environments to an external logging system where",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:03:53",
+          "modified": "2026-12-29T00:03:53",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "Power Automate"
+          ],
+          "platforms": [
+            "Desktop"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)",
+            "GCC",
+            "GCC High",
+            "DoD"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582583"
+        },
+        {
+          "id": 582958,
+          "title": "Dynamics 365 Contact Center: Enhanced conversation supervision",
+          "description": "Conversation supervision and actions are now built into the new supervisor application. Supervisors can see what is happening in any ongoing conversation and take action without switching to another app.\nKey capabilities include:\n•\tConversation details: Open any ongoing or closed conversation from the Conversations view to see customer details and journey, conversation timeline, duration, and transcript (for closed conversations).\n•\tConversation actions: Assign, transfer, or force close conversa",
+          "status": "In development",
+          "change_type": "new",
+          "created": "2026-12-29T00:03:36",
+          "modified": "2026-12-29T00:03:36",
+          "ga_date": "January CY2027",
+          "preview_date": "",
+          "products": [
+            "Dynamics 365 Contact Center"
+          ],
+          "platforms": [
+            "Web"
+          ],
+          "release_phase": [
+            "General Availability"
+          ],
+          "cloud_instances": [
+            "Worldwide (Standard Multi-Tenant)"
+          ],
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?searchterms=582958"
+        }
+      ],
+      "total_updates": 18,
       "error": null
     }
   },
